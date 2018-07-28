@@ -1,5 +1,4 @@
-***
-**NZBGET**
+
 
 Recommended Unpack Options:
 
