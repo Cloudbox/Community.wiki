@@ -11,7 +11,7 @@ ExtCleanupDisk Recommended Options:
 
 `.par2, .sfv, .url, .txt, .jpg, .idx, .sfv.1, .rar.1, .jpg, .png, .htm, .html, _brokenlog.txt, *duplicate1.rar, .duplicate1.rar, .srs, .info, .md5, .1, .nfo, .srr, .exe, .sh, .rar, .gif, .wmv`
 
-Script Recommendations:
+Extension Script Recommendations:
 
 [NZB-Notify - Push Notifications to a large number of supported services for NZBGet and SABnzbd (based on Apprise)](https://github.com/caronc/nzb-notify)
 
