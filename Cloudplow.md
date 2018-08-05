@@ -16,6 +16,7 @@ If all checks out...
 
 **Quick solution:**
 * `sudo systemctl restart cloudplow`
+* Wait for next upload check to pass.
 
 This option clears up lock-files located in `/opt/cloudplow/locks/`
 
