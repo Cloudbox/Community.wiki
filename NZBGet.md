@@ -9,7 +9,7 @@
 ## **DEVELOP BRANCH REQUIRED FOR BELOW STEPS** 
 (Will be merged to master at some point in future)
 ***
-**Upgrading your NZBGet experience:**
+**Upgrading your NZBGet experience with Cloudbox:**
 
 Cloudbox can install a handful of useful NZBGet extension scripts to help your get your files in order by running the following...
 
