@@ -1,17 +1,35 @@
-
-
-Recommended Unpack Options:
-
-![](https://i.imgur.com/fVuDce1.png)
-
-ExtCleanupDisk Recommended Options:
+**Recommended Unpack Options:**
+-
+![](https://i.imgur.com/fVuDce1.png) 
+***
+**ExtCleanupDisk Recommended Options:**
 
 `.par2, .sfv, .url, .txt, .jpg, .idx, .sfv.1, .rar.1, .jpg, .png, .htm, .html, _brokenlog.txt, *duplicate1.rar, .duplicate1.rar, .srs, .info, .md5, .1, .nfo, .srr, .exe, .sh, .rar, .gif, .wmv`
+***
+## **DEVELOP BRANCH REQUIRED FOR BELOW STEPS** 
+***
+**Upgrading your NZBGet experience:**
 
-Extension Script Recommendations:
+Cloudbox can install a bunch of useful NZBGet scripts to help your get your files in order by running the following...
 
-[NZB-Notify - Push Notifications to a large number of supported services for NZBGet and SABnzbd (based on Apprise)](https://github.com/caronc/nzb-notify)
+`sudo ansible-playbook cloudbox.yml --tags nzbget`
+***
+**Scripts installed as a result of using the `--tags nzbget`**
 
-[GetScripts flatten.py - This will remove subdirectories and put all downloaded files into the root download directory. You can specify a unique directory and append category sub directory if wanted.](https://github.com/clinton-hall/GetScripts/blob/master/flatten.py)
+[Clinton-hall's flatten.py](https://github.com/clinton-hall/GetScripts/blob/master/flatten.py)
 
-[GetScripts DeleteSamples.py - This will delete "-sample" files from Video Downloads.](https://github.com/clinton-hall/GetScripts/blob/master/DeleteSamples.py)
+This will remove subdirectories and put all downloaded files into the root download directory. You can specify a unique directory and append category sub directory if wanted.
+
+[Clinton-hall's DeleteSamples.py](https://github.com/clinton-hall/GetScripts/blob/master/DeleteSamples.py)
+
+This will delete "-sample" files found alongside downloaded files.
+
+[Prinz23's DeleteSamples.py](https://github.com/Prinz23/nzbget-pp-reverse)
+
+This extension script for NZBGet will reverse Filenames.
+***
+**Other notable potential additions:**
+
+[Caronc's NZB-Notify](https://github.com/caronc/nzb-notify)
+
+Push Notifications to a large number of supported services for NZBGet and SABnzbd. Push notifications to Boxcar, Discord, Emby, Faast, Growl, IFTTT, Join, Kodi, Mattermost, Prowl, Pushalot, PushBullet, Pushjet, Pushover, Rocket.Chat, Slack, Stride, Super Toasty, Telegram, Twitter, XBMC, Windows Notications & many more...
