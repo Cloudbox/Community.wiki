@@ -1,6 +1,6 @@
 ## Space filling up in `/mnt/local/Media` but not uploading?
 
-**Check for any incomplete / broken download files using:**
+**Check for any incomplete / broken download files using ncdu:**
 
 `ncdu /mnt/local/downloads/nzbs/nzbget/complete`
 `ncdu /mnt/local/downloads/nzbs/nzbget/incomplete`
