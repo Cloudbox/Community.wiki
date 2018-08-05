@@ -1,5 +1,9 @@
 ## Space filling up in `/mnt/local/Media` but not uploading?
 
+Check for any incomplete / broken download files in:
+`ncdu /mnt/local/downloads/nzbs/nzbget/incomplete`
+`ncdu /mnt/local/downloads/nzbs/sabnzbd/incomplete`
+
 **Quick solution:**
 * `sudo systemctl restart cloudplow`
 
