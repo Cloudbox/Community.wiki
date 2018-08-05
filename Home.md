@@ -7,3 +7,4 @@ A place for crowdsourced guides, that may make it's way into official one.
 Pages:
 - [[NZBGet]]
 - [[IPTV]]
+- [[Cloudplow]]
