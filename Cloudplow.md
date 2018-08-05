@@ -10,6 +10,8 @@
 
 `ncdu /mnt/local/Media`
 
+If all checks out...
+
 **Quick solution:**
 * `sudo systemctl restart cloudplow`
 
