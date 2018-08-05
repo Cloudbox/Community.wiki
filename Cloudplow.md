@@ -2,4 +2,4 @@
 
 * `cd /opt/cloudplow/locks`
 * `rm -rf /opt/cloudplow/locks/*`
-* Start a manual upload if you want with `cloudplow upload`
+* Optional step (start a manual upload to free up space) `cloudplow upload`
