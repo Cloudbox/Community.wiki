@@ -1,4 +1,4 @@
-# Space filling up in `/mnt/local/Media` but not uploading?
+## Space filling up in `/mnt/local/Media` but not uploading?
 
 * `cd /opt/cloudplow/locks`
 * `rm -rf /opt/cloudplow/locks/*`
