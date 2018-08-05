@@ -1,6 +1,6 @@
 ## Space filling up in `/mnt/local/Media` but not uploading?
 
-Easy way:
+Quick way:
 * `sudo systemctl restart cloudplow`
 
 This option clears up lock-files located in `/opt/cloudplow/locks/`
