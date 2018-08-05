@@ -8,6 +8,8 @@
 `ncdu /mnt/local/downloads/nzbs/sabnzbd/complete`
 `ncdu /mnt/local/downloads/nzbs/sabnzbd/incomplete`
 
+Top tip: if you're having consistent lack of imports into Sonarr / Radarr due to poorly named files, consider using `sudo ansible-playbook cloudbox.yml --tags` scripts to install a bunch of useful NZBGet extension scripts. 
+
 **Check you are over the 200GB default upload amount:**
 
 `ncdu /mnt/local/Media`
