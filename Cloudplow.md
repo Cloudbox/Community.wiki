@@ -2,8 +2,10 @@
 
 **Check for any incomplete / broken download files using:**
 
+`ncdu /mnt/local/downloads/nzbs/nzbget/complete`
 `ncdu /mnt/local/downloads/nzbs/nzbget/incomplete`
 
+`ncdu /mnt/local/downloads/nzbs/sabnzbd/complete`
 `ncdu /mnt/local/downloads/nzbs/sabnzbd/incomplete`
 
 **Check you are over the 200GB default upload amount:**
