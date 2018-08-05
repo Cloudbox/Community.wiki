@@ -6,6 +6,10 @@
 
 `ncdu /mnt/local/downloads/nzbs/sabnzbd/incomplete`
 
+**Check you are over the 200GB default upload amount:**
+
+`ncdu /mnt/local/Media`
+
 **Quick solution:**
 * `sudo systemctl restart cloudplow`
 
