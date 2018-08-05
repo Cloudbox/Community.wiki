@@ -7,6 +7,7 @@
 `.par2, .sfv, .url, .txt, .jpg, .idx, .sfv.1, .rar.1, .jpg, .png, .htm, .html, _brokenlog.txt, *duplicate1.rar, .duplicate1.rar, .srs, .info, .md5, .1, .nfo, .srr, .exe, .sh, .rar, .gif, .wmv`
 ***
 ## **DEVELOP BRANCH REQUIRED FOR BELOW STEPS** 
+(Will be merged to master at some point in future)
 ***
 **Upgrading your NZBGet experience:**
 
@@ -28,7 +29,7 @@ This will delete "-sample" files found alongside downloaded files.
 
 This extension script for NZBGet will reverse Filenames.
 ***
-**Other scripts worth using:**
+**Other notable scripts worth mentioning:**
 
 [Caronc's NZB-Notify](https://github.com/caronc/nzb-notify)
 
