@@ -1,4 +1,4 @@
-## Space filling up in `/mnt/local/Media` but not uploading?
+## Space filling up in `/mnt/local/` but not uploading?
 
 **Check for any incomplete / broken download files using ncdu:**
 
