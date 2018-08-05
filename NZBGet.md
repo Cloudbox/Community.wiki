@@ -28,7 +28,7 @@ This will delete "-sample" files found alongside downloaded files.
 
 This extension script for NZBGet will reverse Filenames.
 ***
-**Other notable potential additions:**
+**Other scripts worth using:**
 
 [Caronc's NZB-Notify](https://github.com/caronc/nzb-notify)
 
