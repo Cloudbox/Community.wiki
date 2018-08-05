@@ -10,7 +10,7 @@
 ***
 **Upgrading your NZBGet experience:**
 
-Cloudbox can install a bunch of useful NZBGet scripts to help your get your files in order by running the following...
+Cloudbox can install a handful of useful NZBGet extension scripts to help your get your files in order by running the following...
 
 `sudo ansible-playbook cloudbox.yml --tags nzbget`
 ***
