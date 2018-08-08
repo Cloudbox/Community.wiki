@@ -8,5 +8,5 @@ Pages:
 - [[NZBGet]]
 - [[IPTV]]
 - [[Cloudplow]]
-- [[Helpful bash tips]]
-- [[Good quality release groups]]
+- [[Simple cb commands]]
+- [[Quality Release Groups]]
