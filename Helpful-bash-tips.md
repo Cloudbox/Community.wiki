@@ -15,7 +15,7 @@ cloudbox-list() {
 }
 ```
 
-Save the edited file, exit nano (Ctrl+X) and then run `. ~/.bashrc` to make the aliases available.
+Save and exit nano by pressing Ctrl+X, and then run `. ~/.bashrc` to make the aliases available.
 
 Now you can run `cloudbox-list` to see a list of all available tags or you can run `cloudbox radarr` to install or update radarr.
 
