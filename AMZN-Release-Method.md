@@ -1,4 +1,4 @@
-## Grabbing a quality release through the power of automation:
+## Grabbing a quality release through the power of [must contain]:
 
 Want to ensure you download a good quality [WEB-DL] until a BluRay comes out? Want to avoid being stuck with a poor WEB release from another release group?
 ***
