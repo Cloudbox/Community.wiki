@@ -23,8 +23,8 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 | NTb               |   AMZN  | WEB-DL             |
 | AJP69               |   AMZN  | WEB-DL             |
 | monkee               |   AMZN  | WEB-DL             |
-| DEFLATE               |   ???  | WEB-DL              |
 | STRIFE               |   ???  | WEB              |
+| DEFLATE               |   ???  | WEBRip              |
 | QOQ               |   Netflix  | WEBRip              |
 
 <!-- template for new rows
