@@ -6,7 +6,7 @@ Want to ensure you download a good quality [WEB-DL] until a BluRay comes out? Wa
 * End up with quality [WEB-DL].
 
 **Con's of using this method:**
-* If [WEBRip] comes out later, you're stuck with the WEB-DL unless you grab _manually_. This will likely change with the release of Sonarr v3.
+* If [WEBRip] comes out later, you're stuck with the WEB-DL unless you grab _manually_. This will likely be solved with the release of Sonarr v3.
 
 ***
 
