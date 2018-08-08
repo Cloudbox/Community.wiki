@@ -27,7 +27,7 @@ This will delete "-sample" files found alongside downloaded files.
 
 [Prinz23's reverse_name.py](https://github.com/Prinz23/nzbget-pp-reverse)
 
-This extension script for NZBGet will reverse Filenames.
+This extension script for NZBGet will reverse filenames first then rename to folder name on failure.
 ***
 **Other notable scripts worth mentioning:**
 
