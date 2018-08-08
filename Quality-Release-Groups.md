@@ -3,30 +3,39 @@ This list of quality release groups should be helpful if you want to grab the be
 
 It's easy to add them to Radarr preferred tags, while using them in Sonarr is a little more involving. Maybe someone will write a community wiki entry how to do that!
 
-### Movies downloaded @ [Remux-2160p] & [Remux-1080p]
+### Movie groups (BluRay, 720p & 1080p)
 
-| Name              | Source | Release type(s)    |    Audio Language  | Subs |
-|-------------------|--------|--------------------|--------------------|------|
-| FraMeSToR         |  Retail Bluray   | UHD BluRay, BluRay         | SOMETIMES SELECTIVE                | ???   |
-| EPSiLON           |  Retail Bluray   | UHD BluRay, BluRay         | SOMETIMES SELECTIVE                | ???   |
-| FGT               |  Retail Bluray   | UHD BluRay, BluRay | ALL                 | ALL    |
+| [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group |    Audio language(s)  | Subtitle language(s) |
+|:------|:------------------|:--------|:--------|
+| Yes   | AMIABLE           | English | English |
+| Yes   | DRONES            | English | English |
+| Yes   | PSYCHD            | English | English |
+| Yes   | SPARKS            | English | English |
+| Yes   | GECKOS            | English | English |
+| Yes   | ROVERS            | English | English |
+| Yes   | BLOW              | English | English |
+| Yes   | Replica           | English | English |
 
+### Movie groups (REMUX BluRay, 1080p & 2160p)
+| [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group | Audio language(s)  | Subtitle language(s) |
+|:------|:------------------|:--------------|:--------------|
+| No    | FraMeSToR         | English       |               |
+| No    | EPSiLON           | English       |               |
+| No    | FGT               | English + ALL | English + ALL |
 
-<!-- template for new rows
-|                   |        |                    |
--->
+### TV show groups (WEB-DL, 720p & 1080p)
 
-### TV downloaded @ 1080p
+| [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group | Source | Type(s) | Audio language(s) | Subtitle language(s) |
+|:------|:------------------|:--------|:--------------|:---------------|:--------|
+| No    | NTb               | AMZN    | WEB-DL        |                | English |
+| No    | AJP69             | AMZN    | WEB-DL        |                | English |
+| No    | monkee            | AMZN    | WEB-DL        |                | English |
+| Yes   | STRIFE            | ?       | WEB           |                | ALL     |
+| Yes   | DEFLATE           | ?       | WEBRip        |                | English |
+| Yes   | QOQ               | Netflix | WEBRip        |                | English |
 
-| Name              | Source | Release type(s)    |
-|-------------------|--------|--------------------|
-| NTb               |   AMZN  | WEB-DL             |
-| AJP69               |   AMZN  | WEB-DL             |
-| monkee               |   AMZN  | WEB-DL             |
-| STRIFE               |   ???  | WEB              |
-| DEFLATE               |   ???  | WEBRip              |
-| QOQ               |   Netflix  | WEBRip              |
-
-<!-- template for new rows
-|                   |        |                    |
--->
+### TV show groups (BluRay, 720p & 1080p)
+| [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group     | Audio language(s) | Subtitle language(s) |
+|:------|:------------------|:--------|:--------|
+| Yes   | GECKOS            | English | English |
+| Yes   | ROVERS            | English | English |
