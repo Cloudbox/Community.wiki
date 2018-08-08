@@ -16,7 +16,7 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 |                   |        |                    |
 -->
 
-### TV downloaded @ 
+### TV downloaded @ 1080p
 
 | Name              | Source | Release type(s)    |
 |-------------------|--------|--------------------|
