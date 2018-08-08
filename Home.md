@@ -10,3 +10,4 @@ Pages:
 - [[Cloudplow]]
 - [[Cloudbox Aliases]]
 - [[Quality Release Groups]]
+- [[AMZN Release Method]]
