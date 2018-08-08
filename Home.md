@@ -9,4 +9,4 @@ Pages:
 - [[IPTV]]
 - [[Cloudplow]]
 - [[Helpful bash tips]]
-- [[High quality release groups]]
+- [[Good quality release groups]]
