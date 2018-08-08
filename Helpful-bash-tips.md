@@ -19,4 +19,4 @@ Save and exit nano by pressing Ctrl+X, and then run `. ~/.bashrc` to make the al
 
 Now you can run `cloudbox-list` to see a list of all available tags or you can run `cloudbox radarr` to install or update radarr.
 
-_Note: the current directory will be the cloudbox folder after running one of these aliases._
+_Note: the current directory will be the cloudbox folder after running one of these aliases._ (or you could add 'cd -' to the end of the script
