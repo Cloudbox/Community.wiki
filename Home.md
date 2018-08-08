@@ -8,5 +8,5 @@ Pages:
 - [[NZBGet]]
 - [[IPTV]]
 - [[Cloudplow]]
-- [[Simple cb commands]]
+- [[Cloudbox Aliases]]
 - [[Quality Release Groups]]
