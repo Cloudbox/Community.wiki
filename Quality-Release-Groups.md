@@ -16,12 +16,16 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 |                   |        |                    |
 -->
 
-### TV Shows
+### TV downloaded @ 
 
 | Name              | Source | Release type(s)    |
 |-------------------|--------|--------------------|
 | NTb               |   AMZN  | WEB-DL             |
-| DEFLATE               |   ???  | WEB-DL / WEBRip             |
+| AJP69               |   AMZN  | WEB-DL             |
+| monkee               |   AMZN  | WEB-DL             |
+| DEFLATE               |   ???  | WEB-DL              |
+| STRIFE               |   ???  | WEB              |
+| QOQ               |   Netflix  | WEBRip              |
 
 <!-- template for new rows
 |                   |        |                    |
