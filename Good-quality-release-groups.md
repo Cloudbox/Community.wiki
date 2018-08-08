@@ -3,7 +3,7 @@ This list of good quality release groups should be helpful if you want to grab t
 
 It's easy to add them to Radarr preferred tags, while using them in Sonarr is a little more involving. Maybe someone will write a community wiki entry how to do that!
 
-# Movies
+### Movies
 
 | Name              | Source | Release type(s)    |
 |-------------------|--------|--------------------|
@@ -16,7 +16,7 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 |                   |        |                    |
 -->
 
-# TV Shows
+### TV Shows
 
 | Name              | Source | Release type(s)    |
 |-------------------|--------|--------------------|
