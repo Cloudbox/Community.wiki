@@ -20,4 +20,7 @@ Set the following:
 
 ![](https://i.imgur.com/hQg7dov.png)
 
-* Add AMZN tag to shows. [Traktarr](https://github.com/l3uddz/traktarr) can do this for you automatically!
+* Add AMZN tag to shows. [Side note: [Traktarr](https://github.com/l3uddz/traktarr) can do this for you automatically!]
+
+* Enjoy good quality [WEB-DL] on future content.
+ 
