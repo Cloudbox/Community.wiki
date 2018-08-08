@@ -8,3 +8,4 @@ Pages:
 - [[NZBGet]]
 - [[IPTV]]
 - [[Cloudplow]]
+- [[Helpful bash tips]]
