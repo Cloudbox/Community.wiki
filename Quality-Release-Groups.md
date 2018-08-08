@@ -9,7 +9,7 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 |-------------------|--------|--------------------|--------------------|------|
 | FraMeSToR         |  Retail Bluray   | UHD BluRay, BluRay         | SOMETIMES SELECTIVE                | ???   |
 | EPSiLON           |  Retail Bluray   | UHD BluRay, BluRay         | SOMETIMES SELECTIVE                | ???   |
-| FGT               |  Retail Bluray   | UHD BluRay, BluRay | ALL INCLUDED                | ALL SUBS   |
+| FGT               |  Retail Bluray   | UHD BluRay, BluRay | ALL                 | ALL    |
 
 
 <!-- template for new rows
