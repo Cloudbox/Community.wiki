@@ -1,0 +1,23 @@
+## Grabbing a quality release through the power of automation:
+
+Want to ensure you download a good quality [WEB-DL] until a BluRay comes out? Want to avoid being stuck with a poor WEB release from another release group?
+***
+**Pro's of using this method:**
+* End up with quality [WEB-DL].
+
+**Con's of using this method:**
+* If [WEBRip] comes out later, you're stuck with the WEB-DL unless you grab _manually_. 
+
+***
+
+If you **_still_** want to use the method after weighing up this decision, follow these steps...
+
+* In Sonarr, go to Settings, Indexers, Restrictions.
+
+Set the following: 
+
+**Must contain:** AMZN | HDTV | NF | Netflix | CasStudio | Amazon | BluRay | 720p | .iP.
+
+![](https://i.imgur.com/hQg7dov.png)
+
+* Add AMZN tag to shows. [Traktarr](https://github.com/l3uddz/traktarr) can do this for you automatically!
