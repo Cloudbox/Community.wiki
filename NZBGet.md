@@ -25,7 +25,7 @@ This will remove subdirectories and put all downloaded files into the root downl
 
 This will delete "-sample" files found alongside downloaded files.
 
-[Prinz23's DeleteSamples.py](https://github.com/Prinz23/nzbget-pp-reverse)
+[Prinz23's reverse_name.py](https://github.com/Prinz23/nzbget-pp-reverse)
 
 This extension script for NZBGet will reverse Filenames.
 ***
