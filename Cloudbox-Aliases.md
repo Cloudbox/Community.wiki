@@ -1,6 +1,8 @@
 ## Cloudbox aliases for /bin/bash
 You can add some handy cloudbox ansible playbook aliases to your bashrc.
 
+Make sure you are not using Oh My Zsh in `adv_settings.xml`
+
 Edit .bashrc with `nano ~/.bashrc` and add the following:
 
 ```
