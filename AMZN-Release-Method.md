@@ -3,7 +3,7 @@
 Want to ensure you download a good quality [WEB-DL] until a BluRay comes out? Want to avoid being stuck with a poor WEB release from another release group?
 ***
 **Pro's of using this method:**
-* End up with quality [WEB-DL].
+* End up with quality AMZN [WEB-DL 1080p] immediately, [BluRay-1080p] later.
 
 **Con's of using this method:**
 * If [WEBRip] comes out later, you're stuck with the WEB-DL unless you grab _manually_. This will likely be solved with the release of Sonarr v3.
