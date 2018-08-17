@@ -43,10 +43,6 @@ Condition {1}: `Video Decision` - `is` - `transcode`
 
 Condition {2}: `Library Name` - `contains` - `4K`
 
-#### Notifications Condition Logic
-
-Set to `{1} and {2}`
-
 Note: adjust the library name if your 4K libraries does not contain the name **4K**.
 
 #### Arguments panel
