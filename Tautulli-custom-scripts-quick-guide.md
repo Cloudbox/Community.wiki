@@ -4,7 +4,7 @@ This is a quick guide to installing and configuring a Tautulli custom script. It
 ## Install the script
 Access your cloudbox server as your non-root user.
 
-We'll be using the [killstream script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
+We'll be installing the [killstream script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
 
 Download the script using curl :
 ```
