@@ -1,20 +1,9 @@
 # Introduction
 This is a quick guide to installing and configuring a Tautulli custom script. It will teach you how to download and configure a Tautulli (plexpy) custom script that drops Plex video streams transcoding a 4K source.
 
-## Tautulli preparation
+## Install the script
 Access your cloudbox server as your non-root user.
 
-Create a folder named plexpy inside the cloudbox scripts folder:
-```
-mkdir /opt/scripts/plexpy/
-cd /opt/scripts/plexpy/
-```
-
-This is where all your custom Tautulli scripts should go. The cloudbox backup system will take a full backup of this folder, thus restoring your custom scripts when restoring the cloudbox backup.
-
-_Note: the folder is currently called `plexpy` but that will likely to change to `tautulli` sooner or later_
-
-## Download custom script
 We'll be using the [killstream script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
 
 Download the script using curl :
