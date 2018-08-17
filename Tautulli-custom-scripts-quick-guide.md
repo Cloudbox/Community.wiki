@@ -45,7 +45,10 @@ Put a checkmark in `Playback Start` and `Playback Resume`
 #### Conditions panel
 
 Condition {1}: `Video Decision` - `is` - `transcode`
-Condition {2}: `Library Name` - `contains` - '4K`
+
+Condition {2}: `Library Name` - `contains` - `4K`
+
+Note: adjust the library name if your 4K libraries does not contain the name **4K**.
 
 #### Arguments panel
 
