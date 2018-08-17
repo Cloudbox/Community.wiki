@@ -8,7 +8,7 @@ We'll be installing the [Killstream.py script](https://github.com/blacktwin/JBOP
 
 ### Download the script using curl:
 ```
-cd /scripts/plexpy/
+cd /opt/scripts/plexpy/
 curl -O https://raw.githubusercontent.com/blacktwin/JBOPS/master/killstream/kill_stream.py
 sudo chown seed:seed kill_stream.py
 chmod a+x kill_stream.py
