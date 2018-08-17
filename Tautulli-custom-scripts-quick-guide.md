@@ -23,6 +23,8 @@ cd /opt/plexpy/scripts
 curl -O https://raw.githubusercontent.com/blacktwin/JBOPS/master/killstream/kill_stream.py
 ```
 
+Verify that the file was downloaded successfully.
+
 ## Configure Tautulli custom script
 Enter Tautulli settings and find the **Notification Agents** link on the left side menu.
 
