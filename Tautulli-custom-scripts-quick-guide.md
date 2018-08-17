@@ -25,7 +25,7 @@ curl -O https://raw.githubusercontent.com/blacktwin/JBOPS/master/killstream/kill
 
 Verify that the file was downloaded successfully.
 
-## Configure Tautulli custom script
+## Configure Tautulli notification agent
 Enter Tautulli settings and find the **Notification Agents** link on the left side menu.
 
 Click **Add a new notification agent** and scroll down to **Script** in the selection dialog.
