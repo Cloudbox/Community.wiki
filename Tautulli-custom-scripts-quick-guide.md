@@ -4,22 +4,22 @@ This is a quick guide to installing and configuring a Tautulli custom script. It
 ## Tautulli preparation
 Access your cloudbox server as your non-root user.
 
-Create a folder named scripts inside the Tautulli configuration folder:
+Create a folder named plexpy inside the cloudbox scripts folder:
 ```
-mkdir /opt/plexpy/scripts
-cd /opt/plexpy/scripts
+mkdir /opt/scripts/plexpy/
+cd /opt/scripts/plexpy/
 ```
 
-This is where all your custom scripts should go. The cloudbox backup system will take a full backup of this folder, thus restoring your custom scripts when restoring the cloudbox backup.
+This is where all your custom Tautulli scripts should go. The cloudbox backup system will take a full backup of this folder, thus restoring your custom scripts when restoring the cloudbox backup.
 
-_Note: the Tautulli configuration folder is currently called `plexpy` but that is likely to change to `tautulli` sooner or later_
+_Note: the folder is currently called `plexpy` but that will likely to change to `tautulli` sooner or later_
 
 ## Download custom script
 We'll be using the [killstream script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
 
 Download the script using curl :
 ```
-cd /opt/plexpy/scripts
+cd /opt/scripts/plexpy/
 curl -O https://raw.githubusercontent.com/blacktwin/JBOPS/master/killstream/kill_stream.py
 ```
 
@@ -35,7 +35,7 @@ Enter Tautulli settings and find the **Notification Agents** link on the left si
 Click **Add a new notification agent** and scroll down to **Script** in the selection dialog.
 
 #### Configuration panel
-Enter `/config/scripts/` in the script folder and exit the text input field.
+Enter `/scripts/` in the script folder and exit the text input field.
 
 Select the script named `./kill_stream.py` in the Script File drop-down.\
 _Check your previous steps or bug someone on discord if the script is not listed._
