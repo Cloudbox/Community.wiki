@@ -2,24 +2,24 @@
 This is a quick guide to installing and configuring a Tautulli custom script. It will teach you how to download and configure a Tautulli (plexpy) custom script that drops Plex video streams transcoding a 4K source.
 
 ## Install the script
-Access your cloudbox server as your non-root user.
+Access your Cloudbox server as your non-root user.
 
-We'll be installing the [killstream script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
+We'll be installing the [Killstream.py script](https://github.com/blacktwin/JBOPS/tree/master/killstream) from the [JBOPS](https://github.com/blacktwin/JBOPS) script collection.
 
-Download the script using curl :
+### Download the script using curl:
 ```
-cd /opt/scripts/plexpy/
+cd /scripts/plexpy/
 curl -O https://raw.githubusercontent.com/blacktwin/JBOPS/master/killstream/kill_stream.py
 ```
 
-.. and verify that the file was downloaded successfully with:
+### Verify that the script was downloaded successfully with:
 ```
 ls -la kill_stream.py
 ```
 
 The file should be around 9700 bytes in size.
 
-## Configure Tautulli notification agent
+## Configure Tautulli Notification Agent
 Enter Tautulli settings and find the **Notification Agents** link on the left side menu.\
 Click **Add a new notification agent** and scroll down to **Script** in the selection dialog.
 
@@ -29,7 +29,7 @@ Enter `/scripts/plexpy/` in the script folder and exit the text input field.
 Select the script named `./kill_stream.py` in the Script File drop-down.\
 _Check your previous steps or bug someone on discord if the script is not listed._
 
-Enter `Terminate 4k transcodes` or something of your own choice in the description field.
+Enter `Terminate 4K transcodes` or something of your own choice in the description field.
 
 #### Triggers panel
 
@@ -57,10 +57,9 @@ Under Playback Resume enter the following:
 ### Finishing up
 Click the **Save** button to save the new notification agent.
 
-You can test the agent by attempting to play a 4K movie through the Plex web app and downgrade the quality to 2mbit. It will be transcoding for about 5-10 seconds, after which you should get the stream kill message.
+You can test the agent by attempting to play a 4K movie through the Plex web app and downgrade the quality to 2Mbit. It will be transcoding for about 5-10 seconds, after which you should get the stream kill message.
 
 There is a list of when a notification agent is triggered in the **Notification logs** section of Tautulli logs.
 
-### Tautulli custom script sources
+### Credits to @blacktwin
 * https://github.com/blacktwin/JBOPS
-* more ..?
