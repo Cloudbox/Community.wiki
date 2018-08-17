@@ -11,4 +11,4 @@ Pages:
 - [[Cloudbox Aliases]]
 - [[Quality Release Groups]]
 - [[AMZN Release Method]]
-- [[Tautulli custom scripts quick guide]]
+- [[Tautulli Custom Scripts]]
