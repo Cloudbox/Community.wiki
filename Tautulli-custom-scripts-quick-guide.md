@@ -57,7 +57,7 @@ Under Playback Resume enter the following:
 ### Finishing up
 Click the **Save** button to save the new notification agent.
 
-You can test the agent by attempting to play a 4K movie through the Plex web app. It will start the movie up and start transcoding for about 5-10 seconds, after which you should get the stream kill message.
+You can test the agent by attempting to play a 4K movie through the Plex web app and downgrade the quality to 2mbit. It will be transcoding for about 5-10 seconds, after which you should get the stream kill message.
 
 There is a list of when a notification agent is triggered in the **Notification logs** section of Tautulli logs.
 
