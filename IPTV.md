@@ -12,7 +12,7 @@ Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 * Restart your Plex Docker (docker stop plex && docker start plex).
 * Open Plex Web, go to Settings, Server, Live TV & DVR and use `telly:6077` as your `HDHOMERUN DEVICE ADDRESS`. Hit Connect once, then "Continue".
 The best option for country / region is probably UK and SKY HD for Iris. This has 95% of the channels you get with an Iris sub.
-* Add the EPG data from `/opt/scripts/plex/myepg.xml` you saved previously, then fixes any errors as you go through the wizard.
+* Add the EPG data from `/scripts/plex/myepg.xml` you saved previously, then fixes any errors as you go through the wizard.
 * Add any missing guide data in the channel mapper.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
