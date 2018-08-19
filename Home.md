@@ -10,5 +10,6 @@ Pages:
 - [[Cloudplow]]
 - [[Cloudbox Aliases]]
 - [[Quality Release Groups]]
+- [[Simple Renaming]]
 - [[AMZN Release Method]]
 - [[Tautulli Custom Scripts]]
