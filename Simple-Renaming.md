@@ -13,7 +13,7 @@
 5. Click `Show all files in current dir and all subdirs`.
 6. Ctrl + A to select all. Use one file to test.
 7. Click `Rename multiple files`
-8. Put whatever quality you want to change in the `Search For` and whatever you want to replace it with in the `Replace with`. See screenshot below for example.
+8. Put whatever quality you want to change in the `Search For` section and whatever you want to replace it with in the `Replace with` section. See screenshot below for example.
 
 ![](https://i.imgur.com/tgGGsLR.png)
 
