@@ -8,6 +8,7 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group |    Audio language(s)  | Subtitle language(s) |
 |:------|:------------------|:--------|:--------|
 | Yes   | -AMIABLE           | English | English |
+| Yes   | -CLASSiC           | English | English |
 | Yes   | -DRONES            | English | English |
 | Yes   | -PSYCHD            | English | English |
 | Yes   | -SPARKS            | English | English |
@@ -49,5 +50,14 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 ### TV show groups (BluRay, 1080p & 720p)
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group     | Audio language(s) | Subtitle language(s) |
 |:------|:------------------|:--------|:--------|
+| Yes   | -CLASSiC          | English | English |
 | Yes   | -GECKOS           | English | English |
 | Yes   | -ROVERS           | English | English |
+| Yes   | -SHORTBREHD       | English | English |
+| Yes   | -TENEIGHTY        | English | English |
+| Yes   | -TURMOiL          | English | English |
+| Yes   | -WAVEY            | English | English |
+| Yes   | -YELLOWBiRD       | English | English |
+
+
+
