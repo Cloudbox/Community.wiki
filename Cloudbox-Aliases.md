@@ -2,9 +2,11 @@
 You can add some handy cloudbox ansible playbook aliases to your Shell.
 
 
+Check your shell type by typing `echo $SHELL`. 
+
 ## Bash
 
-If shell: bash is set in `adv_settings.xml`, edit .bashrc with `nano ~/.bashrc` and add the following:
+Edit .bashrc with `nano ~/.bashrc` and add the following:
 
 ```
 # cloudbox aliases
@@ -27,7 +29,7 @@ Now you can run `cloudbox-list` to see a list of all available tags or you can r
 
 ## Zsh
 
-If shell: zsh is set in `adv_settings.xml`, edit .zshrc with `nano ~/.zshrc` and add the following:
+Edit .zshrc with `nano ~/.zshrc` and add the following:
 
 ```
 # cloudbox aliases
