@@ -7,7 +7,7 @@ Check your shell type by typing `echo $SHELL`.
 
 Edit .bashrc with `nano ~/.bashrc` and add the following:
 
-```
+```shell
 # cloudbox aliases
 cloudbox() {
   cd ~/cloudbox/;
@@ -30,7 +30,7 @@ Now you can run `cloudbox-list` to see a list of all available tags or you can r
 
 Edit .zshrc with `nano ~/.zshrc` and add the following:
 
-```
+```shell
 # cloudbox aliases
 cloudbox() {
   cd ~/cloudbox/;
