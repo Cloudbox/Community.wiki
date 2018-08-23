@@ -1,4 +1,3 @@
-# Cloudbox aliases for /bin/bash
 You can add some handy cloudbox ansible playbook aliases to your Shell.
 
 
