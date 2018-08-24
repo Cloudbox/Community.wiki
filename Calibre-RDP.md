@@ -44,7 +44,7 @@ If already have Cloudbox_mod, proceed to step 4
     nano ~/cloudbox_mod/roles/calibre-rdp/tasks/main.yml
     ```
 
-5. Copy and paste the below test, you can edit subdomain records if you'd like to change. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
+5. Copy and paste the below text, you can edit subdomain records if you'd like to change. Change the time zone to your locale as well. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
 
     ```yaml
     - name: "Setting CloudFlare DNS Record"
