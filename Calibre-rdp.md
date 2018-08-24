@@ -159,19 +159,19 @@ If already have Cloudbox_mod, proceed to step 4
 
 10. On the initial screen, click 'OK'
 
-[![](https://i.imgur.com/I9INcyx.png)](https://i.imgur.com/I9INcyx.png)
+    [![](https://i.imgur.com/I9INcyx.png)](https://i.imgur.com/I9INcyx.png)
 
 11. If you moved over an existing calibre library to Media/Books, on the next screen click cancel, and your library should load. You are done! If creating a new library, click next.
 
-[![](https://i.imgur.com/Irf57NT.png)](https://i.imgur.com/Irf57NT.png)
+    [![](https://i.imgur.com/Irf57NT.png)](https://i.imgur.com/Irf57NT.png)
 
 12. You can select your e-book device, and click next.
 
-[![](https://i.imgur.com/Y1jADl4.png)](https://i.imgur.com/Y1jADl4.png)
+    [![](https://i.imgur.com/Y1jADl4.png)](https://i.imgur.com/Y1jADl4.png)
 
 13. If using a kindle/amazon device you can then set the calibre email settings, click next once done:
 
-[![](https://i.imgur.com/18Cr2gQ.png)](https://i.imgur.com/18Cr2gQ.png)
+    [![](https://i.imgur.com/18Cr2gQ.png)](https://i.imgur.com/18Cr2gQ.png)
 
 If you don't know your Kindle Email:
 
@@ -181,5 +181,5 @@ If you don't know your Kindle Email:
 
 14. You are done! You should now see this screen, and can click finish:
 
-[![](https://i.imgur.com/F8YOMFE.png)](https://i.imgur.com/F8YOMFE.png)
+    [![](https://i.imgur.com/F8YOMFE.png)](https://i.imgur.com/F8YOMFE.png)
 
