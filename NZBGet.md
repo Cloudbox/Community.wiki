@@ -6,8 +6,7 @@
 
 `.par2, .sfv, .url, .txt, .jpg, .idx, .sfv.1, .rar.1, .jpg, .png, .htm, .html, _brokenlog.txt, *duplicate1.rar, .duplicate1.rar, .srs, .info, .md5, .1, .nfo, .srr, .exe, .sh, .rar, .gif, .wmv`
 ***
-## **DEVELOP BRANCH REQUIRED FOR BELOW STEPS** 
-(Will be merged to master at some point in future)
+## **NZBGET SCRIPTS NOW AVAILABLE ON MASTER BRANCH** 
 ***
 **Upgrading your NZBGet experience with Cloudbox:**
 
