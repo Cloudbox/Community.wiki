@@ -173,11 +173,13 @@ If already have Cloudbox_mod, proceed to step 4
 
     [![](https://i.imgur.com/18Cr2gQ.png)](https://i.imgur.com/18Cr2gQ.png)
 
-If you don't know your Kindle Email:
+    If you don't know your Kindle Email:
 
--Go to [Manage Your Content and Devices](https://www.amazon.com/mycd).\
--From **Settings**, scroll down to **Personal Document Settings**.\
--Under **Send-to-Kindle Email Settings**, your Send to Kindle email address will be listed.
+    1. Go to [Manage Your Content and Devices](https://www.amazon.com/mycd).
+
+    1. From **Settings**, scroll down to **Personal Document Settings**.
+
+    1. Under **Send-to-Kindle Email Settings**, your Send to Kindle email address will be listed.
 
 14. You are done! You should now see this screen, and can click finish:
 
