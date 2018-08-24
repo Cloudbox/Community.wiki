@@ -1,4 +1,4 @@
-[Docker-rdp-calibre](https://github.com/aptalca/docker-rdp-calibre) (by aptalca) is an app that runs a calibre instance and makes it accessible in a web browser. We will be using a fork created by cgspeck (https://github.com/cgspeck/docker-rdp-calibre) to provide us with a specific library path and proper permissions with User/Group IDs.
+[docker-rdp-calibre](https://github.com/aptalca/docker-rdp-calibre) (by aptalca) is an app that runs a calibre instance and makes it accessible in a web browser. We will be using a fork created by cgspeck (https://github.com/cgspeck/docker-rdp-calibre) to provide us with a specific library path and proper permissions with User/Group IDs.
 
 If already have Cloudbox_mod, proceed to step 4
 1. Download Cloudbox_mod -- clone the repo:
@@ -7,7 +7,7 @@ If already have Cloudbox_mod, proceed to step 4
     git clone https://github.com/Cloudbox/cloudbox_mod.git ~/cloudbox_mod
     ```
 
-2. CD into the `cloudbox_mod` folder:
+2. Go to the `cloudbox_mod` folder:
 
     ```bash
     cd ~/cloudbox_mod
@@ -44,7 +44,7 @@ If already have Cloudbox_mod, proceed to step 4
     nano ~/cloudbox_mod/roles/calibre-rdp/tasks/main.yml
     ```
 
-5. Paste the below, can edit subdomain records if you'd like to change. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
+5. Copy and paste the below test, you can edit subdomain records if you'd like to change. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
 
     ```yaml
     - name: "Setting CloudFlare DNS Record"
@@ -169,7 +169,7 @@ If already have Cloudbox_mod, proceed to step 4
 
     [![](https://i.imgur.com/Y1jADl4.png)](https://i.imgur.com/Y1jADl4.png)
 
-13. If using a kindle/amazon device you can then set the calibre email settings, click next once done:
+13. If using a Kindle or Amazon device you can then set the calibre email settings, click next once done:
 
     [![](https://i.imgur.com/18Cr2gQ.png)](https://i.imgur.com/18Cr2gQ.png)
 
