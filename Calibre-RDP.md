@@ -1,6 +1,6 @@
 [docker-rdp-calibre](https://github.com/aptalca/docker-rdp-calibre) (by aptalca) is an app that runs a calibre instance and makes it accessible in a web browser. We will be using a fork created by cgspeck (https://github.com/cgspeck/docker-rdp-calibre) to provide us with a specific library path and proper permissions with User/Group IDs.
 
-If already have Cloudbox_mod, proceed to step 4
+If you already have Cloudbox_mod, proceed to step 4
 1. Download Cloudbox_mod -- clone the repo:
 
     ```bash
@@ -44,7 +44,7 @@ If already have Cloudbox_mod, proceed to step 4
     nano ~/cloudbox_mod/roles/calibre-rdp/tasks/main.yml
     ```
 
-5. Copy and paste the below text, you can edit subdomain records if you'd like to change. Change the time zone to your locale as well. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
+5. Copy and paste the below text, you can edit subdomain records if you'd like to change. Change the time zone to your locale as well. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). Create the Books folder in Media prior to running the script. You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
 
     ```yaml
     - name: "Setting CloudFlare DNS Record"
