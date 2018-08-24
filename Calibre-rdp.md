@@ -46,73 +46,73 @@ If already have Cloudbox_mod, proceed to step 4
 
 5. Paste the below, can edit subdomain records if you'd like to change. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
 
-  ```
-- name: "Setting CloudFlare DNS Record"
-  include_role:
-    name: cloudflare
-  vars:
-    subdomain: calibrerdp
-    
-- name: Create htpasswd
-  htpasswd:
-    path: "/opt/nginx-proxy/htpasswd/{{item}}.{{domain}}"
-    name: "{{user}}"
-    password: "{{passwd}}"
-    owner: "{{user}}"
-    group: "{{user}}"
-    mode: 0664
-  with_items:
-    - calibrerdp
+    ```yaml
+    - name: "Setting CloudFlare DNS Record"
+      include_role:
+        name: cloudflare
+      vars:
+        subdomain: calibrerdp
+        
+    - name: Create htpasswd
+      htpasswd:
+        path: "/opt/nginx-proxy/htpasswd/{{item}}.{{domain}}"
+        name: "{{user}}"
+        password: "{{passwd}}"
+        owner: "{{user}}"
+        group: "{{user}}"
+        mode: 0664
+      with_items:
+        - calibrerdp
 
-- name: "Get {{user}} uid"
-  shell: "id -u {{user}}"
-  register: uid
+    - name: "Get {{user}} uid"
+      shell: "id -u {{user}}"
+      register: uid
 
-- name: "Get {{user}} gid"
-  shell: "id -g {{user}}"
-  register: gid
+    - name: "Get {{user}} gid"
+      shell: "id -g {{user}}"
+      register: gid
 
-- name: Stop and remove any existing container
-  docker_container:
-    name: calibrerdp
-    state: absent
+    - name: Stop and remove any existing container
+      docker_container:
+        name: calibrerdp
+        state: absent
 
-- name: Create calibre directories
-  file: "path={{item}} state=directory mode=0775 owner={{user}} group={{user}}"
-  with_items:
-   - /opt/calibre
+    - name: Create calibre directories
+      file: "path={{item}} state=directory mode=0775 owner={{user}} group={{user}}"
+      with_items:
+       - /opt/calibre
 
-- name: Create and start container
-  docker_container:
-    name: calibrerdp
-    image: cgspeck/docker-rdp-calibre
-    pull: yes
-    published_ports:
-      - "127.0.0.1:8080:8080"
-      - "127.0.0.1:8081:8081"
-    env:
-      USER_ID: "{{uid.stdout}}"
-      GROUP_ID: "{{gid.stdout}}"
-      TZ: "America/New_York"
-      LIBRARYINTERNALPATH: "/library"
-      EDGE: "0"
-      WIDTH: "1280"
-      HEIGHT: "720"
-      VIRTUAL_HOST: "calibrerdp.{{domain}}"
-      VIRTUAL_PORT: 8080
-      LETSENCRYPT_HOST: "calibrerdp.{{domain}}"
-      LETSENCRYPT_EMAIL: "{{email}}"
-    volumes:
-      - "/opt/calibre:/config"
-      - "/mnt/unionfs/Media/Books:/library"
-    networks:
-      - name: cloudbox
-        aliases:
-          - calibrerdp
-    purge_networks: yes
-    restart_policy: always
-    state: started
-```
+    - name: Create and start container
+      docker_container:
+        name: calibrerdp
+        image: cgspeck/docker-rdp-calibre
+        pull: yes
+        published_ports:
+          - "127.0.0.1:8080:8080"
+          - "127.0.0.1:8081:8081"
+        env:
+          USER_ID: "{{uid.stdout}}"
+          GROUP_ID: "{{gid.stdout}}"
+          TZ: "America/New_York"
+          LIBRARYINTERNALPATH: "/library"
+          EDGE: "0"
+          WIDTH: "1280"
+          HEIGHT: "720"
+          VIRTUAL_HOST: "calibrerdp.{{domain}}"
+          VIRTUAL_PORT: 8080
+          LETSENCRYPT_HOST: "calibrerdp.{{domain}}"
+          LETSENCRYPT_EMAIL: "{{email}}"
+        volumes:
+          - "/opt/calibre:/config"
+          - "/mnt/unionfs/Media/Books:/library"
+        networks:
+          - name: cloudbox
+            aliases:
+              - calibrerdp
+        purge_networks: yes
+        restart_policy: always
+        state: started
+    ```
 
 6. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
