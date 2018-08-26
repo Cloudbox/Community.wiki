@@ -4,7 +4,7 @@ Movies - 1001 Movies You Must See Before You Die
 Movies - Anime
 Movies - IMDB Top 250
 Movies - Kids
-Movies- Recommended
+Movies - Recommended
 Movies - Trending
 TV - Trending
 ```
