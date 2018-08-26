@@ -8,3 +8,6 @@
 5. `cp /opt/python-plexlibrary/recipes/examples/cloudbox/movies_1001_you_must_see_before_you_die.yml /opt/python-plexlibrary/recipes`
 6. `nano /opt/python-plexlibrary/recipes/movies_1001_you_must_see_before_you_die.yml` (fill out details)
 7. `python plexlibrary movies_1001_you_must_see_before_you_die`
+8. Navigate to Plex Web.
+9. Wait till you see the new library appear.
+10. Quickly edit the library and turn off `Include in Dashboard` and `Enable video preview thumbnails`.
