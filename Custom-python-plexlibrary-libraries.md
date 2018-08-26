@@ -1,5 +1,13 @@
-### DEVELOP BRANCH ONLY RIGHT NOW
-
+### Create custom libraries like...
+```
+Movies - 1001 Movies You Must See Before You Die
+Movies - Anime
+Movies - IMDB Top 250
+Movies - Kids
+Movies- Recommended
+Movies - Trending
+TV - Trending
+```
 
 1. `cd ~/cloudbox` 
 2. `sudo ansible-playbook cloudbox.yml --tags python-plexlibrary`
