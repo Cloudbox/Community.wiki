@@ -2,9 +2,9 @@
 **Prerequisites:**
 
 * [Google Drive File Stream](https://support.google.com/a/answer/7491144?hl=en) 
-* [Total Commander](https://www.ghisler.com/) [Windows only]
+* [Total Commander](https://www.ghisler.com/) [Windows]
 * [Double Commander](https://doublecmd.sourceforge.io/) [Windows, Mac OS X, Linux]
-* [Plex_Autoscan](https://github.com/l3uddz/plex_autoscan) + Google Drive monitoring in PAS is enabled.
+* [Plex_Autoscan](https://github.com/l3uddz/plex_autoscan) + Google Drive monitoring in PAS enabled.
 ***
 
 ### Google Drive File Stream
