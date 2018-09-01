@@ -19,3 +19,5 @@ TV - Trending
 8. Navigate to Plex Web.
 9. Wait till you see the new library appear.
 10. Quickly edit the library and turn off `Include in Dashboard` + `Enable video preview thumbnails` + set `Collections = Disabled`.
+
+Top tip: the role by default allows you to run `plexlibrary` from `/` which will run through each recipe you have in `/opt/python-plexlibrary/recipes/`
