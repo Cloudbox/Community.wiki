@@ -25,7 +25,7 @@ The role by default allows you to run `plexlibrary` from `/` which will run thro
 ***
 **Tip #2:** 
 
-Set `"--skip-links": null` in your `/opt/cloudplow/config.json` to ignore the symlink warnings and stop cloudplow triggering unnecessarily.
+Set `"--skip-links": null` in your `/opt/cloudplow/config.json` to ignore the symlink warnings and stop `cloudplow` triggering unnecessarily.
 ```
 "rclone_extras": {
     "--checkers": 16,
