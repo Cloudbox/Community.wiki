@@ -1,5 +1,7 @@
 [docker-rdp-calibre](https://github.com/aptalca/docker-rdp-calibre) (by aptalca) is an app that runs a calibre instance and makes it accessible in a web browser. We will be using a fork created by cgspeck (https://github.com/cgspeck/docker-rdp-calibre) to provide us with a specific library path and proper permissions with User/Group IDs.
 
+[docker-calibre-web](https://github.com/janeczku/calibre-web) (by janeczku) is a web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database.
+
 If you already have Cloudbox_mod, proceed to step 4
 1. Download Cloudbox_mod -- clone the repo:
 
@@ -208,4 +210,133 @@ If you already have Cloudbox_mod, proceed to step 4
 
     [![](https://i.imgur.com/rAgSMWg.png)](https://i.imgur.com/rAgSMWg.png)
     
+16. If you want to install Calibre Web, install a new CB mod role in the same way as Calibre RDP.
+
+17. Create the Calibre-Web task in nano:
+    ```bash
+    nano ~/cloudbox_mod/roles/calibre-web/tasks/main.yml
+    ```
+
+18. Copy and paste the below role, double checking and editing the following settings as needed:
+ 
+    **Subdomain Record** `"calibreweb.{{domain}}}"` - Default will be accessible via calibreweb.yourdomain.com
+
+    **Books Folder** Is set to /Media/Books `"/mnt/unionfs/Media/Books:/books"`
+
+    ```yaml
+    - name: "Setting CloudFlare DNS Record"
+      include_role:
+        name: cloudflare
+      vars:
+        subdomain: calibreweb
+        
+    - name: "Get {{user}} uid"
+      shell: "id -u {{user}}"
+      register: uid
+
+    - name: "Get {{user}} gid"
+      shell: "id -g {{user}}"
+      register: gid
+
+    - name: Stop and remove any existing container
+      docker_container:
+        name: calibreweb
+        state: absent
+
+    - name: Create calibre directories
+      file: "path={{item}} state=directory mode=0775 owner={{user}} group={{user}}"
+      with_items:
+       - /opt/calibre
+
+    - name: Create and start container
+      docker_container:
+        name: calibreweb
+        image: linuxserver/calibre-web
+        pull: yes
+        published_ports:
+          - "127.0.0.1:8083:8083"
+        env:
+          PUID: "{{uid.stdout}}"
+          GUID: "{{gid.stdout}}"
+          VIRTUAL_HOST: "calibreweb.{{domain}}"
+          VIRTUAL_PORT: 8083
+          LETSENCRYPT_HOST: "calibreweb.{{domain}}"
+          LETSENCRYPT_EMAIL: "{{email}}"
+        volumes:
+          - "/etc/localtime:/etc/localtime:ro"
+          - "/opt/calibre:/config"
+          - "/mnt/unionfs/Media/Books:/books"
+          - "/mnt:/mnt"
+        networks:
+          - name: cloudbox
+            aliases:
+              - calibreweb
+        purge_networks: yes
+        restart_policy: always
+        state: started
+    ```
+
+19. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+20. Add the Ansible role to `cloudbox_mod.yml`:
+
+    To edit:
+
+    ```bash
+    nano ~/cloudbox_mod/cloudbox_mod.yml
+    ```
+
+    Add the following line under `roles:`:
+    ```yaml
+        - { role: calibre-web, tags: ['calibre-web'] }
+    ```
+
+    Final result:
+    ```yaml
+    ---
+    - hosts: localhost
+      vars_files:
+        - settings.yml
+        - ['~/cloudbox/accounts.yml', '~/cloudbox/accounts.yml.default']
+        - ['~/cloudbox/settings.yml', '~/cloudbox/settings.yml.default']
+        - ['~/cloudbox/adv_settings.yml', '~/cloudbox/adv_settings.yml.default']
+      roles:
+        - { role: pre_tasks }
+        - { role: myrole, tags: ['myrole'] }
+        - { role: calibre-rdp, tags: ['calibre-rdp'] }
+        - { role: calibre-web, tags: ['calibre-web'] }
+    ```
+
+    Note: The `pre_tasks` role is required and should not be removed.
+
+21. Run the Ansible role:
+
+    ```bash
+    cd ~/cloudbox_mod/
+    ```
+
+    ```bash
+    sudo ansible-playbook cloudbox_mod.yml --tags calibre-web
+    ```
+22. Go to your domain (calibreweb.yourdomain.com) and set your calibre database location to /books
+    [![](https://i.imgur.com/AsVfRNA.png)](https://i.imgur.com/AsVfRNA.png)
+
+23. Under "External Binaries" set the Location of Unrar binary to `/usr/bin/unrar` 
+
+24. For converting e-books [Untested currently]:
+
+    -For the option **Use Kindlegen** set the Path to convertertool to `/calibre-web/app/vendor/kindlegen`
+      and at About you will see then kindlegen Amazon kindlegen(Linux) V2.9 build 1028-0897292
+
+    -For the option **Use calibre's ebook converter** set the Path to convertertool to `/opt/calibre/ebook-convert`
+
+    [![](https://i.imgur.com/u1PtiRe.png)](https://i.imgur.com/u1PtiRe.png)
+
+25. Hit Submit then Login.
+    Default admin login:
+    ```
+    Username: admin
+    Password: admin123
+    ```
+    After successful login change the default password and set the email address.
 
