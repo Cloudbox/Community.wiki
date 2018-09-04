@@ -44,7 +44,26 @@ If you already have Cloudbox_mod, proceed to step 4
     nano ~/cloudbox_mod/roles/calibre-rdp/tasks/main.yml
     ```
 
-5. Copy and paste the below text, you can edit subdomain records if you'd like to change. Change the time zone to your locale as well. Default will be accessible via calibrerdp.yourdomain.com. Your calibre library database will be located at Media/Books (seen within calibre as /library). Create the Books folder in Media prior to running the script. You can either transfer your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
+5. Copy and paste the below role, double checking and editing the following settings as needed: 
+
+   **Subdomain Record** `"calibrerdp.{{domain}}"` - Default will be accessible via calibrerdp.yourdomain.com
+
+   **Time Zone Locale** `TZ: "America/New_York"`
+
+   **Automatic Calibre Updates** Change the Edge Variable from 0 to 1 and latest version of calibre is installed on 
+     restart `EDGE: "1"`
+   
+   **Content Server** If you want to use the Calibre Content Server, expose port 8081 (will access via yourip:8081) by 
+     changing the published ports to 
+    ```
+     published_ports:
+          - "127.0.0.1:8080:8080"
+          - "0.0.0.0:8081:8081"
+     ```
+   **Books Folder** Exists at Media/Books - create this prior to running the script. You can either transfer your existing 
+   calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
+
+
 
     ```yaml
     - name: "Setting CloudFlare DNS Record"
@@ -184,4 +203,9 @@ If you already have Cloudbox_mod, proceed to step 4
 14. You are done! You should now see this screen, and can click finish:
 
     [![](https://i.imgur.com/F8YOMFE.png)](https://i.imgur.com/F8YOMFE.png)
+
+15. If you wanted to use the Content Server, go to Preferences > Sharing Over the Net and change the port to 8081 and apply - will need a restart via `docker restart calibre-rdp`
+
+    [![](https://i.imgur.com/rAgSMWg.png)](https://i.imgur.com/rAgSMWg.png)
+    
 
