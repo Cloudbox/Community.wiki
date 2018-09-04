@@ -13,5 +13,5 @@ Pages:
 - [[Simple Renaming]]
 - [[AMZN Release Method]]
 - [[Tautulli Custom Scripts]]
-- [[Calibre-rdp]]
+- [[Calibre-RDP and Calibre-WEB]]
 - [[Custom python plexlibrary libraries]]
