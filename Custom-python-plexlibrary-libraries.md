@@ -21,7 +21,7 @@ TV - Trending
 ***
 **Tip #1:** 
 
-The role by default allows you to run `plexlibrary` from `/` which will run through each recipe you have in `/opt/python-plexlibrary/recipes/`
+You can run the command `plexlibrary` from anywhere to run through each recipe you have in `/opt/python-plexlibrary/recipes/`
 ***
 **Tip #2:** 
 
