@@ -15,11 +15,11 @@ Access deluge at https://deluge.YOURDOMAIN.com
 
 Click Preferences in the top bar and on the Downloads section enter /downloads/torrents as the folder to download to.
 
-![Download Section Screenshot](https://i.imgur.com/Tt7fHVj.png)
+![Download Section Screenshot](https://i.imgur.com/VW0nIyP.png)
 
 Click Plugins and enable the labels plugin.
 
-![Plugins Section Screenshot](https://i.imgur.com/03BlIc6.png)
+![Plugins Section Screenshot](https://i.imgur.com/sfDr8xc.png)
 
 You can change the settings in queue to match your preferred ratio requirements.
 
