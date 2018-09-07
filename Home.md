@@ -15,3 +15,4 @@ Pages:
 - [[Tautulli Custom Scripts]]
 - [[Calibre-RDP and Calibre-WEB]]
 - [[Custom python plexlibrary libraries]]
+- [[Deluge]]
