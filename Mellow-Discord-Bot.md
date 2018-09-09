@@ -18,7 +18,7 @@ Follow these steps...
 10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standard `sonarr` role.
 ```
 Host
-http://sonarr
+sonarr
 
 Port
 8989
