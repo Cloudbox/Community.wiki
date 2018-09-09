@@ -16,3 +16,4 @@ Pages:
 - [[Calibre-RDP and Calibre-WEB]]
 - [[Custom python plexlibrary libraries]]
 - [[Deluge]]
+- [[Mellow Discord Bot]]
