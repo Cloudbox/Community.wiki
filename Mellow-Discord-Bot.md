@@ -16,19 +16,19 @@ Follow these steps...
 8. Click on `Reveal Token`. Copy that to Mellow bot settings under `Token`.
 9. Under `Bot Settings`, add `!` as the `Command Prefix` 
 10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standard `sonarr` role.
-```
-Host
-sonarr
+    ```
+    Host
+    sonarr
 
-Port
-8989
+    Port
+    8989
 
-API Key
-APIKEYHERE
-```
+    API Key
+    APIKEYHERE
+    ```
 11. Open new web browser tab. Replace `Client ID` in the following link with your bot's client ID and click link.
-```
-https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot
-```
+    ```
+    https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot
+    ```
 12. Invite bot to your Discord server and give the appropriate permissions (select everything under text).
 13. Test out bot using `!help` in a public channel (not private message).
