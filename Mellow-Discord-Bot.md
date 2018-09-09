@@ -13,7 +13,7 @@ Follow these steps...
 7. Go to Bot tab, create a bot.
 8. Click on `Reveal Token`. Copy that to Mellow bot settings under `Token`.
 9. Under `Bot Settings`, add `!` as the `Command Prefix` 
-10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standarr `sonarr` role.
+10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standard `sonarr` role.
 ```
 Host
 http://sonarr
