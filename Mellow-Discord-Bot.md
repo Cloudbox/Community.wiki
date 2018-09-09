@@ -1,0 +1,32 @@
+### Would you like a personal Discord bot for you and your users to request new content?
+Follow these steps...
+***
+
+
+1. `cd ~/community`
+2. `sudo ansible-playbook community.yml --tags mellow`
+3. Navigate to https://mellow.domain.com
+4. Set up administrator username + password.
+5. Go to [this link.](https://discordapp.com/developers/applications/)
+6. Create a `New Application`.
+7. Copy the `Client ID` to Mellow bot settings under `Owner ID`.
+7. Go to Bot tab, create a bot.
+8. Click on `Reveal Token`. Copy that to Mellow bot settings under `Token`.
+9. Under `Bot Settings`, add `!` as the `Command Prefix` 
+10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standarr `sonarr` role.
+```
+Host
+http://sonarr
+
+Port
+8989
+
+API Key
+APIKEYHERE
+```
+11. Open new web browser tab. Replace `Client ID` in the following link with your bot's client ID and click link.
+```
+https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot
+```
+12. Invite bot to your Discord server and give the appropriate permissions (select everything under text).
+13. Test out bot using `!help` in a public channel (not private message).
