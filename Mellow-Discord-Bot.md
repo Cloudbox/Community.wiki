@@ -1,5 +1,7 @@
 ### Would you like a personal Discord bot for you and your users to request new content?
 Follow these steps...
+
+**DISCLAIMER: Ombi is the only supported platform right now. Sonarr + Radarr + Tautulli support to come later.**
 ***
 
 
