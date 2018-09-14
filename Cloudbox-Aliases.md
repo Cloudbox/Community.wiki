@@ -18,6 +18,12 @@ cloudbox-list() {
   cd ~/cloudbox/;
   sudo ansible-playbook cloudbox.yml --list-tags;
   cd -;
+cloudbox-update() {
+  curl -s https://cloudbox.rocks/dep.sh | sudo -H sh; 
+  curl -s https://cloudbox.rocks/repo.sh | bash;
+  cd ~/cloudbox/;
+  sudo ansible-playbook cloudbox.yml cloudbox;
+  cd -;
 }
 ```
 
@@ -40,6 +46,13 @@ cloudbox() {
 cloudbox-list() {
   cd ~/cloudbox/;
   sudo ansible-playbook cloudbox.yml --list-tags;
+  cd -;
+}
+cloudbox-update() {
+  curl -s https://cloudbox.rocks/dep.sh | sudo -H sh; 
+  curl -s https://cloudbox.rocks/repo.sh | bash;
+  cd ~/cloudbox/;
+  sudo ansible-playbook cloudbox.yml cloudbox;
   cd -;
 }
 ```
