@@ -15,4 +15,5 @@ Example user crontab for cloudbox users.
 
 **Line 3:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
-**Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. Pinned message in #nzbs-torrents channel in Cloudbox Discord.- [Runs every minute]
+**Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. - [Runs every minute] 
+Looking for this script? Check pinned messages in #nzbs-torrents channel in Cloudbox Discord.
