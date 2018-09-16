@@ -13,6 +13,6 @@ Example user crontab for cloudbox users.
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 6AM server time]
 
-**Line 3:** Enormoz's SonarrSync (based on Sperryfreak RadarrSync) - [Runs hourly]
+**Line 3:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
 **Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc.
