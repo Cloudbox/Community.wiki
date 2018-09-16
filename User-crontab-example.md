@@ -9,10 +9,10 @@ Example user crontab for cloudbox users.
 * * * * * /opt/scripts/nzbget/cleanup.sh
 ```
 
-**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of cloudbox role. - [Runs midnight daily]
+**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of Cloudbox role. - [Runs midnight daily]
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 6AM server time]
 
 **Line 3:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
-**Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. - [Runs every minute]
+**Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. Pinned message in #nzbs-torrents channel in Cloudbox Discord.- [Runs every minute]
