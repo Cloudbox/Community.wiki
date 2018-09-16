@@ -9,7 +9,7 @@ Example user crontab for cloudbox users.
 * * * * * /opt/scripts/nzbget/cleanup.sh
 ```
 
-**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of role. - [Runs midnight daily]
+**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of cloudbox role. - [Runs midnight daily]
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 6AM server time]
 
