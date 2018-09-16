@@ -9,6 +9,7 @@ Pages:
 - [[IPTV]]
 - [[Cloudplow]]
 - [[Cloudbox Aliases]]
+- [[User crontab example]]
 - [[Quality Release Groups]]
 - [[Simple Renaming]]
 - [[AMZN Release Method]]
