@@ -2,8 +2,7 @@ Example user crontab for cloudbox users.
 
 `crontab -e`
 
-**Line 1:** `python-plexlibrary` script to make Plex libraries. - [Runs midnight daily]
-   ```sudo ansible-playbook cloudbox.yml --tags python-plexlibrary```
+**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of role. - [Runs midnight daily]
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 6AM server time]
 
