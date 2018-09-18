@@ -16,16 +16,9 @@ Follow these steps...
 8. Click on `Reveal Token`. Copy that to Mellow bot settings under `Token`.
 9. Under `Bot Settings`, add `!` as the `Command Prefix` 
 10. Add Ombi | Tautulli | Sonarr | Radarr host settings as normal. Example below for standard `ombi` role.
-    ```
-    Host
-    ombi
+  
+![](https://i.imgur.com/TrqooB8.png)
 
-    Port
-    3587
-
-    API Key
-    APIKEYHERE
-    ```
 11. Open new web browser tab. Replace `Client ID` in the following link with your bot's client ID and click link.
     ```
     https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot
