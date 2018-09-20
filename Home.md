@@ -18,3 +18,4 @@ Pages:
 - [[Custom python plexlibrary libraries]]
 - [[Deluge]]
 - [[Mellow Discord Bot]]
+- [[Beets]]
