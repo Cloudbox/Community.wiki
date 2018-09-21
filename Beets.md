@@ -14,7 +14,7 @@ When the role is run, a cron job is set to automatically import any music found 
 
 To run a manual import (which will help correct any matches under 95%) run the following command:
 
-    docker exec -u abc -it beets /bin/bash -c 'beet import /downloads'
+    rm /opt/beets/state.pickle && docker exec -it beets /bin/bash -c 'beet import /downloads'
 
 # **Folder Structure Change**
 
