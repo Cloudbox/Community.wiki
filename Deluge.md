@@ -20,6 +20,9 @@ Click Preferences in the top bar and on the Downloads section enter the followin
 
 ![Download Section Screenshot](https://i.imgur.com/I8LtIhC.png)
 
+Select Network section, uncheck 'Use Random Ports' under 'Incoming Ports' and set both input fields to 58112.
+![Network Section Screenshot](https://i.imgur.com/ijeCUBx.png)
+
 Click Plugins and enable the labels plugin.
 
 ![Plugins Section Screenshot](https://i.imgur.com/sfDr8xc.png)
