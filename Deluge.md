@@ -13,9 +13,12 @@ Access deluge at https://deluge.YOURDOMAIN.com
 > The default password is "deluge", you will be prompted to change this
 > when first logging in.
 
-Click Preferences in the top bar and on the Downloads section enter /downloads/torrents as the folder to download to.
+Click Preferences in the top bar and on the Downloads section enter the following paths:
+* Download to: /downloads/torrents/deluge/incoming
+* (optional) Move completed to: /downloads/torrents/deluge/completed
+* (optional) Autoadd .torrent files from: /downloads/torrents/deluge/watched
 
-![Download Section Screenshot](https://i.imgur.com/VW0nIyP.png)
+![Download Section Screenshot](https://i.imgur.com/I8LtIhC.png)
 
 Click Plugins and enable the labels plugin.
 
