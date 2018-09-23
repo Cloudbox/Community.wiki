@@ -36,3 +36,19 @@ Set `"--skip-links": null` in your `/opt/cloudplow/config.json` to ignore the sy
     "--skip-links": null
   },
 ```
+***
+**Tip #3:** 
+
+Set the path in the recipes for the source_libraries as follows:
+
+```
+# Source library details
+source_libraries:
+    # [Cloudbox] 'name' = Plex library name.
+  - name: 'Filme'
+    # [Cloudbox] 'folders' = Plex library path (i.e '/data/...').
+    folders:
+      - '/data/Movies/Movies/'
+```
+
+The plex docker container has set "/mnt/unionfs/Media/" to "/data/" . Keep that in mind when setting the path.
