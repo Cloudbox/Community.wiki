@@ -193,7 +193,10 @@ iii. Enable Search: Your Preference
 iv. URL: `http://nzbhydra2:5076`
 
 v. API Key: [Your NZBHydra2 API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBHydra2#4-api-key)
-vi. Additional Parameters: Leave Blank
+
+vi. Categories: `5030,5040,5050,5045`
+
+vii. Additional Parameters: Leave Blank
 
 Your settings will look like this:
 
