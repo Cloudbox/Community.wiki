@@ -131,7 +131,7 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 1. Password: [Your NZBGet Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBGet#security)
 
-1. Category: `radarr`
+1. Category: `radarr4k`
 
 1. Use SSL: `No`
 
@@ -139,9 +139,9 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 3. Your settings will look like this:
 
-![](https://camo.githubusercontent.com/f828d9d49fd8540162327b78892d09ad7696fc33/68747470733a2f2f692e696d6775722e636f6d2f4a624e3445634b2e706e67)
+![Radarr4k NZBGet Downloader
+](https://camo.githubusercontent.com/f828d9d49fd8540162327b78892d09ad7696fc33/68747470733a2f2f692e696d6775722e636f6d2f4a624e3445634b2e706e67)
 
-Radarr NZBGet Downloader
 
 4. Click "Save" to add NZBGet.
 
@@ -261,11 +261,11 @@ v. On Rename: `No`
 
 vi. Path: `/scripts/torrent/TorrentCleanup.py`
 
-vii.Arguments: `radarr`
+vii.Arguments: `radarr4k`
 
 4. The settings will look like this:
 
-![Radarr Torrent Cleanup Script Cloudbox](https://camo.githubusercontent.com/90a7e8d356669c6820bb3f95466d72519fb6c4b0/687474703a2f2f692e696d6775722e636f6d2f50554e414765642e706e67)
+![Radarr 4K Torrent Cleanup Script Cloudbox](https://camo.githubusercontent.com/90a7e8d356669c6820bb3f95466d72519fb6c4b0/687474703a2f2f692e696d6775722e636f6d2f50554e414765642e706e67)
 
 5. Click "Save" to add the Torrent Cleanup script.
 ## Plex Autoscan
@@ -297,12 +297,12 @@ x. Password: Leave Blank
 
 4. The settings will look like this:
 
-![Radarr Plex Autoscan Settings](https://camo.githubusercontent.com/75a3968a38873067a1f5920544c34c2c68e20cb2/68747470733a2f2f692e696d6775722e636f6d2f6a514a79764d412e706e67)
+![Radarr 4K Plex Autoscan Settings](https://camo.githubusercontent.com/75a3968a38873067a1f5920544c34c2c68e20cb2/68747470733a2f2f692e696d6775722e636f6d2f6a514a79764d412e706e67)
 
 5. Click "Save" to add Plex Autoscan.
 
 # 5. Movies Path
-1. When you are ready to add your first movie to Radarr, click the "Path" drop-down and select "Add a different path".
+1. When you are ready to add your first movie to Radarr 4K, click the "Path" drop-down and select "Add a different path".
 
 2. Click the blue "Browse" button, select the new 4K Library folder, eg; `4K movies`, scroll to the bottom, and select "OK".
 
