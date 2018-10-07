@@ -27,7 +27,7 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 * "Open browser on start": `No`
 
 ## Security
-* "Authentication": `Forms (Login page)` (can also be set to `Basic (Browser popup)` but [Portainer](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Portainer)) will show as Unhealthy.
+* "Authentication": `Forms (Login page)` (can also be set to `Basic (Browser popup)` but [Portainer](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Portainer) will show as Unhealthy.)
 
 * "Username": _your Radarr 4K username_
 
