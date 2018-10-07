@@ -231,7 +231,9 @@ iv. URL: [Indexer's Torznab Feed](https://github.com/Cloudbox/Cloudbox/wiki/Inst
 
 v. API Key: [Your Jackett API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Jackett#3-adding-indexers-to-sonarrradarr)
 
-vi. Additional Parameters: Leave Blank
+vi. Categories: `5030,5040,5050,5045`
+
+vii. Additional Parameters: Leave Blank
 
 5. Your settings will look like this:
 
