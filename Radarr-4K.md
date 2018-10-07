@@ -301,20 +301,20 @@ x. Password: Leave Blank
 
 5. Click "Save" to add Plex Autoscan.
 
-# 4. Movies Path
+# 5. Movies Path
 1. When you are ready to add your first movie to Radarr, click the "Path" drop-down and select "Add a different path".
 
-2. Click the blue "Browse" button, select the `movies` folder, scroll to the bottom, and select "OK".
+2. Click the blue "Browse" button, select the new 4K Library folder, eg; `4K movies`, scroll to the bottom, and select "OK".
 
 3. Click the green "check" button to add the path.
 
 4. All movies added now will have that path set.
 
-# 5. Profiles
+# 6. Profiles
 ## i. Profiles
 Tweak the Ultra HD Profile to suit your needs, and/or delete the other profiles entirely.
 
-# 6. API Key
+# 7. API Key
 This is used during the setup of [Plex Requests](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Plex-Requests) and [Organizr](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Organizr).
 
 * Go to "Settings" -> "General" -> "Security" -> "API Key".
