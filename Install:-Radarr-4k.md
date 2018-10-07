@@ -302,7 +302,11 @@ x. Password: Leave Blank
 
 4. All movies added now will have that path set.
 
-# 5. API Key
+# 5. Profiles
+## i. Profiles
+Tweak the Ultra HD Profile to suit your needs, and/or delete the other profiles entirely.
+
+# 6. API Key
 This is used during the setup of [Plex Requests](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Plex-Requests) and [Organizr](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Organizr).
 
 * Go to "Settings" -> "General" -> "Security" -> "API Key".
