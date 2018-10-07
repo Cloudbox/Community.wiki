@@ -1,4 +1,6 @@
 # _Article WIP_
+It's best to keep 4K Movies in a seperate library, and manage that library with an additional Radarr install.
+
 # 1. Install
 To install Radarr 4K [clone the community github repository](https://github.com/Cloudbox/Community#clone-this-repo) and enter the following commands:
 
