@@ -8,10 +8,13 @@ To install Radarr 4K [clone the community github repository](https://github.com/
 
 2. ``sudo ansible-playbook community.yml --tags radarr4k``
 
-# 2. URL
+# 2. Libraries
+1
+
+# 3. URL
 To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
-# 3. Settings
+# 4. Settings
 ## i. General
 1. Go to "Settings" -> "General".
 
