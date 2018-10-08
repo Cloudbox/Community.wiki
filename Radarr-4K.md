@@ -154,9 +154,9 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 3. Failed Download Handling
 
-* Redownload: `Yes`
+-* Redownload: `Yes`
 
-* Remove: `Yes`
+-* Remove: `Yes`
 
 ## NZBGet
 1. Add a new "NZBGet" download client.
