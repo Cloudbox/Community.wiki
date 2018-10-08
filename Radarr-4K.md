@@ -9,8 +9,8 @@ To install Radarr 4K [clone the community github repository](https://github.com/
 2. ``sudo ansible-playbook community.yml --tags radarr4k``
 
 # 2. Libraries
-1
 
+1. [Configure your 4K folder structure & edit config's accordingly](https://github.com/Cloudbox/Cloudbox/wiki/Customizing-Plex-Libraries)
 # 3. URL
 To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
