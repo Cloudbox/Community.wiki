@@ -154,32 +154,32 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 3. Failed Download Handling
 
-- Redownload: `Yes`
+   - Redownload: `Yes`
 
-- Remove: `Yes`
+   - Remove: `Yes`
 
 ## NZBGet
 1. Add a new "NZBGet" download client.
 
 2. Add the following:
 
-1. Name: NZBGet
+    1. Name: NZBGet
 
-1. Enable: `Yes`
+    1. Enable: `Yes`
 
-1. Host: `nzbget`
+    1. Host: `nzbget`
 
-1. Port: `6789`
+    1. Port: `6789`
 
-1. Username: [Your NZBGet Username](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBGet#security)
+    1. Username: [Your NZBGet Username](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBGet#security)
 
-1. Password: [Your NZBGet Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBGet#security)
+    1. Password: [Your NZBGet Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBGet#security)
 
-1. Category: `radarr4k`
+    1. Category: `radarr4k`
 
-1. Use SSL: `No`
+    1. Use SSL: `No`
 
-1. Add Paused: `No`
+    1. Add Paused: `No`
 
 3. Your settings will look like this:
 
