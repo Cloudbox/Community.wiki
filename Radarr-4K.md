@@ -148,9 +148,9 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 2. Completed Download Handling
 
-- Enable: `Yes`
+   - Enable: `Yes`
 
-- Remove: `Yes`
+   - Remove: `Yes`
 
 3. Failed Download Handling
 
