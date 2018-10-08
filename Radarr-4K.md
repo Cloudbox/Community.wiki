@@ -314,7 +314,7 @@ x. Password: Leave Blank
 4. All movies added now will have that path set.
 
 # 6. Profiles
-## i. Profiles
+
 Tweak the Ultra HD Profile to suit your needs, and/or delete the other profiles entirely.
 
 # 7. API Key
