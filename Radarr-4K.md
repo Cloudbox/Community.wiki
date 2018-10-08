@@ -194,25 +194,25 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
 2. Add the following:
 
-* Name: ruTorrent
+    i. Name: ruTorrent
 
-* Enable: `Yes`
+    ii. Enable: `Yes`
 
-* Host: `rutorrent`
+    iii. Host: `rutorrent`
 
-* Port: `80`
+    iv. Port: `80`
 
-* URL Path: `RPC2`
+    v. URL Path: `RPC2`
 
-* Use SSL: `No`
+    vi. Use SSL: `No`
 
-* Username: [Your ruTorrent Username](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-ruTorrent#login)
+    vii. Username: [Your ruTorrent Username](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-ruTorrent#login)
 
-* Password: [Your ruTorrent Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-ruTorrent#login)
+    viii. Password: [Your ruTorrent Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-ruTorrent#login)
 
-* Category: `radarr`
+    ix. Category: `radarr`
 
-* Directory: _Leave Blank_
+    x. Directory: _Leave Blank_
 
 Your settings will now look like this:
 
@@ -233,19 +233,19 @@ Select "Newznab".
 
 Add the following:
 
-i. Name: NZBHydra2
+    i. Name: NZBHydra2
 
-ii. Enable RSS Sync: Your Preference
+    ii. Enable RSS Sync: Your Preference
 
-iii. Enable Search: Your Preference
+    iii. Enable Search: Your Preference
 
-iv. URL: `http://nzbhydra2:5076`
+    iv. URL: `http://nzbhydra2:5076`
 
-v. API Key: [Your NZBHydra2 API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBHydra2#4-api-key)
+    v. API Key: [Your NZBHydra2 API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-NZBHydra2#4-api-key)
 
-vi. Categories: `5030,5040,5050,5045`
+    vi. Categories: `5030,5040,5050,5045`
 
-vii. Additional Parameters: Leave Blank
+    vii. Additional Parameters: Leave Blank
 
 Your settings will look like this:
 
@@ -265,19 +265,19 @@ Note: Each Indexer will need to be added separately.
 
 4. Add the following:
 
-i. Name: Indexer Name
+    i. Name: Indexer Name
 
-ii. Enable RSS Sync: _Your Preference_
+    ii. Enable RSS Sync: _Your Preference_
 
-iii. Enable Search: _Your Preference_
+    iii. Enable Search: _Your Preference_
 
-iv. URL: [Indexer's Torznab Feed](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Jackett#3-adding-indexers-to-sonarrradarr)
+    iv. URL: [Indexer's Torznab Feed](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Jackett#3-adding-indexers-to-sonarrradarr)
 
-v. API Key: [Your Jackett API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Jackett#3-adding-indexers-to-sonarrradarr)
+    v. API Key: [Your Jackett API Key](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Jackett#3-adding-indexers-to-sonarrradarr)
 
-vi. Categories: `5030,5040,5050,5045`
+    vi. Categories: `5030,5040,5050,5045`
 
-vii. Additional Parameters: Leave Blank
+    vii. Additional Parameters: Leave Blank
 
 5. Your settings will look like this:
 
@@ -295,19 +295,19 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
 3. Add the following:
 
-i. Name: Torrent Cleanup
+    i. Name: Torrent Cleanup
 
-ii. On Grab: `No`
+    ii. On Grab: `No`
 
-iii. On Download: `Yes`
+    iii. On Download: `Yes`
 
-iv. On Upgrade: `Yes`
+    iv. On Upgrade: `Yes`
 
-v. On Rename: `No`
+    v. On Rename: `No`
 
-vi. Path: `/scripts/torrent/TorrentCleanup.py`
+    vi. Path: `/scripts/torrent/TorrentCleanup.py`
 
-vii.Arguments: `radarr4k`
+    vii.Arguments: `radarr4k`
 
 4. The settings will look like this:
 
@@ -321,25 +321,25 @@ vii.Arguments: `radarr4k`
 
 3. Add the following:
 
-i. Name: Plex Autoscan
+    i. Name: Plex Autoscan
 
-ii. On Grab: No
+    ii. On Grab: No
 
-iii. On Download: Yes
+    iii. On Download: Yes
 
-iv. On Upgrade: Yes
+    iv. On Upgrade: Yes
 
-v. On Rename: Yes
+    v. On Rename: Yes
 
-vi. Filter Movie Tags: _Leave Blank_
+    vi. Filter Movie Tags: _Leave Blank_
 
-vii. URL: [Your Plex Autoscan URL](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Plex-Autoscan#3-obtaining-the-plex-autoscan-url)
+    vii. URL: [Your Plex Autoscan URL](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Plex-Autoscan#3-obtaining-the-plex-autoscan-url)
 
-viii. Method: ` POST`
+    viii. Method: ` POST`
 
-ix. Username: Leave Blank
+    ix. Username: Leave Blank
 
-x. Password: Leave Blank
+    x. Password: Leave Blank
 
 4. The settings will look like this:
 
