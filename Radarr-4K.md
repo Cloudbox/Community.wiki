@@ -70,19 +70,15 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
    <summary>Plex's Naming Preference</summary> <br />
 
     Example: <br />
-    ```
-    /Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv
-    ```
+
+`    /Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
+    
 
     Standard Movie Format: <br />
-    ```
-    {Movie Title} ({Release Year})
-    ```
+`    {Movie Title} ({Release Year})`
 
     Movie Folder Format: <br />
-    ```
-    {Movie Title} ({Release Year})
-    ```
+`    {Movie Title} ({Release Year})`
 
     Reference: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
    </details><br />
