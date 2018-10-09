@@ -14,6 +14,8 @@ downloads:
 directory.default.set = /downloads/torrents/rutorrent/completed
 
 ############################################################################
+SCROLL DOWN A BIT
+############################################################################
 
 # move completed downloads from incoming/ to completed/
 # method.insert = d.get_finished_dir, simple, "cat=/downloads/torrents/rutorrent/completed/,$d.custom1="
