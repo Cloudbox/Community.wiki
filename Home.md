@@ -6,6 +6,7 @@ A place for crowdsourced guides.
 
 Pages:
 - [[NZBGet]]
+- [[Hardlinking Guide]]
 - [[IPTV]]
 - [[Cloudplow]]
 - [[Cloudbox Aliases]]
