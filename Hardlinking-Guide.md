@@ -45,4 +45,4 @@ SCROLL DOWN A BIT
                 "/downloads/**"
 ```
 17. `sudo systemctl restart cloudplow`
-18. Enjoy having hardlinking.
+18. Enjoy hardlinking.
