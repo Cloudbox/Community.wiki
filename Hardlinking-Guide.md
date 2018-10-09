@@ -1,7 +1,7 @@
 **Before you start, clear all folders & files from `/mnt/local/downloads/` and make sure NZBGet / rutorrent have no stored files in them.**
 
 1. `cd ~/cloudbox`
-2. Set the following using... `nano settings.yml`
+2. Set the following... `nano settings.yml`
 ```
 downloads:
   nzbs: /mnt/local/downloads/nzbs
