@@ -1,14 +1,14 @@
 **Before you start, clear all folders & files from `/mnt/local/downloads/` and make sure NZBGet / rutorrent have no stored files in them.**
 
 1. `cd ~/cloudbox`
-2. Set as follows using... `nano settings.yml`
+2. Set the following using... `nano settings.yml`
 ```
 downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
 ```
 3. `docker stop sonarr,sonarr4k,radarr,radarr4k,nzbget,rutorrent`
-4. Set as follows using `nano /opt/rutorrent/rtorrent/rtorrent.rc` 
+4. Set the following using `nano /opt/rutorrent/rtorrent/rtorrent.rc` 
 ```
 # Default directory
 directory.default.set = /downloads/torrents/rutorrent/completed
@@ -24,4 +24,23 @@ directory.default.set = /downloads/torrents/rutorrent/completed
 5. `docker start nzbget`
 6. If anything starts to download, **stop it and delete it.** 
 7. In NZBGet, go to `Settings` then `Paths`.
-8. Set `MainDir` to `/downloads/nzbs/nzbget`, leave the rest as default i.e. ${MainDir}/completed etc
+8. Set `MainDir` to `/downloads/nzbs/nzbget`, leave the rest as default i.e. `DestDir = ${MainDir}/completed` etc
+9. `docker stop nzbget`
+10. `docker start nzbget`
+11. In NZBGet, click the `Pause for 3hrs` option to stop anything downloading for a bit.
+12. `cd ~/cloudbox`
+13. `sudo ansible-playbook cloudbox.yml --tags sonarr,sonarr4k,radarr,radarr4k,rutorrent`
+14. Open Sonarr, go to Settings, Download Client and set the following `Remote Path Mappings`.
+![](https://i.imgur.com/auPiAFM.png)
+15. Repeat the `Remote Path Mappings` for `sonarr4k | radarr | radarr4k`. **Side note:** any extra containers you may have made will need these mappings as well.
+16. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
+```"uploader": {
+        "google": {
+            "check_interval": 1,
+            "exclude_open_files": false,
+            "max_size_gb": 2,
+            "opened_excludes": [
+                "/downloads/**"
+```
+17. `sudo systemctl restart cloudplow`
+18. Enjoy having hardlinking.
