@@ -23,7 +23,7 @@ directory.default.set = /downloads/torrents/rutorrent/completed
 ```
 5. `docker start nzbget`
 6. If anything starts to download, **stop it and delete it.** 
-7. In NZBGet, go to `Settings` then `Paths`.
+7. In NZBGet, go to `SETTINGS` then `PATHS`.
 8. Set `MainDir` to `/downloads/nzbs/nzbget`, leave the rest as default i.e. `DestDir = ${MainDir}/completed` etc
 9. `docker stop nzbget`
 10. `docker start nzbget`
