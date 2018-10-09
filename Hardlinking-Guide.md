@@ -8,7 +8,7 @@ downloads:
   torrents: /mnt/local/downloads/torrents
 ```
 3. `docker stop sonarr,sonarr4k,radarr,radarr4k,nzbget,rutorrent`
-4. Set the following using `nano /opt/rutorrent/rtorrent/rtorrent.rc` 
+4. Set the following... `nano /opt/rutorrent/rtorrent/rtorrent.rc` 
 ```
 # Default directory
 directory.default.set = /downloads/torrents/rutorrent/completed
