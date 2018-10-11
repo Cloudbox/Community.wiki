@@ -1,4 +1,3 @@
-# _Article WIP_
 Manage your 4K library with an additional Radarr install.
 
 # 1. Install
