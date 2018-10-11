@@ -9,7 +9,7 @@
 
 ### Google Drive File Stream
 Install and enter your credentials into GDFS.\
-Wait for initial GDFS cache build to finish, this can take several minutes depending on the amount of files you got.
+Wait for initial GDFS cache build to finish, this can take several minutes depending on the amount of files you have.
 
 ### Total Commander.
 1. Navigate to your Google Drive letter and folder where items you want to rename are located.
