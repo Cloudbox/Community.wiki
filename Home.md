@@ -16,6 +16,7 @@ Pages:
 - [[AMZN Release Method]]
 - [[Tautulli Custom Scripts]]
 - [[Calibre-RDP and Calibre-WEB]]
+- [[Speed up Plex]]
 - [[Custom python plexlibrary libraries]]
 - [[Deluge]]
 - [[Mellow Discord Bot]]
