@@ -5,6 +5,7 @@ A place for crowdsourced guides.
 ---
 
 Pages:
+- [[Radarr 4K]]
 - [[NZBGet]]
 - [[Hardlinking Guide]]
 - [[IPTV]]
