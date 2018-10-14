@@ -2,7 +2,7 @@ Manage your 4K library with an additional Radarr install.
 
 # 1. Install
 
-To install `radarr4k` and enter the following commands:
+To install `radarr4k`, enter the following commands:
 
 1. ``cd ~/cloudbox``
 
