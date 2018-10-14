@@ -35,7 +35,8 @@ SCROLL DOWN A BIT
 14. Open Sonarr, go to Settings, Download Client and set the following `Remote Path Mappings`.
 ![](https://i.imgur.com/auPiAFM.png)
 15. Repeat the `Remote Path Mappings` for `sonarr4k | radarr | radarr4k`. **Side note:** any extra containers you may have made will need these mappings as well.
-16. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
+16. Open all your Sonarr / Radarr instances, go to `Media Management` and set `Use Hardlinks instead of Copy` to `ON`.
+17. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
 ```"uploader": {
         "google": {
             "check_interval": 1,
@@ -44,5 +45,5 @@ SCROLL DOWN A BIT
             "opened_excludes": [
                 "/downloads/**"
 ```
-17. `sudo systemctl restart cloudplow`
-18. Enjoy hardlinking.
+18. `sudo systemctl restart cloudplow`
+19. Enjoy hardlinking.
