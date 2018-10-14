@@ -14,7 +14,7 @@ downloads:
 directory.default.set = /downloads/torrents/rutorrent/completed
 
 ############################################################################
-SCROLL DOWN A BIT & COMMENT OUT THE BELOW SECTION AS SEEN BELOW
+SCROLL DOWN A BIT & COMMENT OUT THE SECTION AS SEEN BELOW
 ############################################################################
 
 # move completed downloads from incoming/ to completed/
