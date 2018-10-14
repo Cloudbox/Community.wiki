@@ -1,4 +1,4 @@
-Plex uses `sqlite3` for its database which isn't really fit for purpose for massive libraries. Run the below **line by line** to increase the amount of data loaded into RAM to ensure quicker loading of your library.
+Plex uses `sqlite3` for its database. It has default amount of data that it can load into RAM that isn't really fit for purpose for massive libraries. Run the below **line by line** to increase the amount of data loaded into RAM to ensure quicker loading of your library.
 
 ```
 docker stop plex
