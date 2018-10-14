@@ -1,11 +1,12 @@
 Manage your 4K library with an additional Radarr install.
 
 # 1. Install
-To install Radarr 4K [clone the community github repository](https://github.com/Cloudbox/Community#clone-this-repo) and enter the following commands:
 
-1. ``cd ~/community``
+To install `radarr4k` and enter the following commands:
 
-2. ``sudo ansible-playbook community.yml --tags radarr4k``
+1. ``cd ~/cloudbox``
+
+2. ``sudo ansible-playbook cloudbox.yml --tags radarr4k``
 
 # 2. Libraries
 
