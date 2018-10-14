@@ -1,4 +1,4 @@
-**Before you start, clear all folders & files from `/mnt/local/downloads/` and make sure NZBGet / rutorrent have no stored files in them.**
+**Before you start, clear all folders & files from `/mnt/local/downloads/` and make sure NZBGet / rutorrent have no queued files in them.**
 
 1. `cd ~/cloudbox`
 2. Set the following... `nano settings.yml`
