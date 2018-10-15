@@ -210,7 +210,7 @@ To access Radarr 4K, visit https://radarr4k.yourdomain.com
 
     viii. Password: [Your ruTorrent Password](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-ruTorrent#login)
 
-    ix. Category: `radarr`
+    ix. Category: `radarr4k`
 
     x. Directory: _Leave Blank_
 
