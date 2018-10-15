@@ -22,3 +22,4 @@ Pages:
 - [[Deluge]]
 - [[Mellow Discord Bot]]
 - [[Beets]]
+- [[SonarrX]]
