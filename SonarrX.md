@@ -1,4 +1,4 @@
-## Create x Sonarr v3 roles (experimental)
+## Create multiple Sonarr v3 roles (experimental)
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 ```
