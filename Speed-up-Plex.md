@@ -1,4 +1,8 @@
-## IMPORTANT NOTE: This is now built into Cloudbox's `adv_settings.yml`. You can change the value and reinstall Plex and it will do it for you. The deprecated manual way is seen below.
+## IMPORTANT NOTE: 
+This is now built into Cloudbox's `adv_settings.yml`. You can change the value and reinstall Plex and it will do it for you. The deprecated manual way is seen below.
+
+***
+
 
 Plex uses `sqlite3` for its database. It has default amount of data that it can load into RAM that isn't really fit for purpose for massive libraries. Run the below **line by line** to increase the amount of data loaded into RAM to ensure quicker loading of your library.
 
