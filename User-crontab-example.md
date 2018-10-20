@@ -11,7 +11,7 @@ Example user crontab for cloudbox users.
 0 * * * * PATH='/usr/bin:/bin:/usr/local/bin' cd /opt/SonarrSync/ ; /usr/bin/python SonarrSync.py
 ```
 
-**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of Cloudbox role. - [Runs midnight daily]
+**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of Cloudbox role. - [Runs midnight daily **server time**]
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 5AM **server time**]
 
@@ -23,5 +23,5 @@ Example user crontab for cloudbox users.
 **Line 5:** Script to optimize the Plex database. - [Runs daily @ 10AM **server time**] 
 `Note: Script found on Cloudbox Discord #general pinned messages.`
 
-**Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
+**Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly **server time**]
 
