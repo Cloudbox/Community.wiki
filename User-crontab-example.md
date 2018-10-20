@@ -23,5 +23,5 @@ Example user crontab for cloudbox users.
 **Line 5:** Script to optimize the Plex database. - [Runs daily @ 10AM **server time**] 
 `Note: Script found on Cloudbox Discord #general pinned messages.`
 
-**Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly **server time**]
+**Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
