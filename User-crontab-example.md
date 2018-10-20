@@ -15,9 +15,11 @@ Example user crontab for cloudbox users.
 
 **Line 2:** Cloudbox backup. - [Runs daily @ 5AM **server time**]
 
-**Line 3:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. - [Runs every minute] Looking for this cleanup script? Check pinned messages in #nzbs-torrents channel in Cloudbox Discord.
+*Line 3:** Cloudbox repo.sh script to update `~/cloudbox` folder and keep in sync. - [Runs daily @ 1AM **server time**]
 
-**Line 4:** Script to optimize the Plex database at 10AM daily. Found on Cloudbox Discord #general channel pinned messages.
+**Line 4:** rxwatcher's cleanup script to remove left over junk in `/downloads/nzbs/nzbget/completed/sonarr/*` etc. - [Runs every minute] Looking for this cleanup script? Check pinned messages in #nzbs-torrents channel in Cloudbox Discord.
 
-**Line 5:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
+**Line 5:** Script to optimize the Plex database at 10AM daily. Found on Cloudbox Discord #general channel pinned messages.
+
+**Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
