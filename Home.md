@@ -8,9 +8,9 @@ A place for crowdsourced guides.
 - [[Tautulli Custom Scripts]]
 ## **Downloading**
 - [[Quality Release Groups]]
-- [[Simple Renaming]]
 - [[AMZN Release Method]]
 - [[Hardlinking Guide]]
+- [[Simple Renaming]]
 ## **Apps**
 - [[Cloudplow]]
 - [[NZBGet]]
