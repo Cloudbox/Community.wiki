@@ -1,5 +1,5 @@
 ## IMPORTANT NOTE: 
-This is now built into Cloudbox's `adv_settings.yml` if using **develop** branch.. You can change the value and reinstall Plex and it will do it for you. The deprecated manual way is seen below.
+This is now built into Cloudbox's `adv_settings.yml` if using the **develop** branch. You can change the value and reinstall Plex and it will do it for you. The deprecated manual way is seen below.
 
 ***
 
