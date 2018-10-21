@@ -15,7 +15,7 @@ Wait for initial GDFS cache build to finish, this can take several minutes depen
 1. Navigate to your Google Drive letter and folder where items you want to rename are located.
 2. Click `Show all files in current dir and all subdirs`.
 3. Ctrl + A to select all. Use one file to test.
-4. Click `Rename multiple files`
+4. Click `Rename multiple files`, or Ctrl + M.
 5. Put whatever quality you want to change in the `Search For` section and whatever you want to replace it with in the `Replace with` section. See screenshot below for example.
 
 ![](https://i.imgur.com/tgGGsLR.png)
