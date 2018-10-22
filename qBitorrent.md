@@ -17,6 +17,7 @@ First go to `Options` -> `Web UI` and set a new username and password.
 ![Authentication Section Screenshot](https://i.imgur.com/Jbzg622.png)
 
 Then go to `Options` -> `Connection` and set the port to 56881.
+
 ![Port Section Screenshot](https://i.imgur.com/PQcJIi4.png)
 
 Now go to `Options` -> `Downloads` and set the following:
