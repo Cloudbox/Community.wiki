@@ -17,7 +17,6 @@ A place for crowdsourced guides.
 - [[Deluge]]
 - [[qBitorrent]]
 - [[SonarrX]]
-- [[Radarr 4K]]
 - [[Beets]]
 - [[Calibre-RDP and Calibre-WEB]]
 - [[IPTV]]
@@ -25,4 +24,6 @@ A place for crowdsourced guides.
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
+## **Cloudbox Wiki Drafts for review**
+- [[Radarr 4K]]
 
