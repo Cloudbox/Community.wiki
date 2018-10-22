@@ -1,3 +1,6 @@
+# Important Note: 
+This method is deprecated if you are using Sonarr v3.
+
 ## Quality Release Groups
 This list of quality release groups should be helpful if you want to grab the best release when downloading.
 
