@@ -21,6 +21,7 @@ A place for crowdsourced guides.
 - [[Calibre-RDP and Calibre-WEB]]
 - [[IPTV]]
 - [[Mellow Discord Bot]]
+- [[Bitwarden]]
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
