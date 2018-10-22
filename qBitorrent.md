@@ -1,7 +1,7 @@
 qBittorrent is a torrent client that can be used as an alternative to rutorrent.\
 This role is based on the [Linuxserver qBittorrent](https://hub.docker.com/r/linuxserver/qbittorrent/) docker image.
 
-# **Installing**
+# **Installation**
 Enter the following commands to install qBittorrent:
 
 1. `cd ~/community`
@@ -27,4 +27,4 @@ Now go to `Options` -> `Downloads` and set the following:
 - Additionally you can set monitored folder to: `/downloads/torrents/qbittorrent/watched/`
 ![Hard Disk Section Screenshot](https://i.imgur.com/S7U1XrB.png)
 
-P.S. If you're using private trackers only, then you might want to go to `Options` -> `BitTorrent` and uncheck everything in Privacy section.
+Side note: if you're using private trackers only, then you might want to go to `Options` -> `BitTorrent` and uncheck everything in Privacy section.
