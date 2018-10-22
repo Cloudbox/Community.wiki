@@ -15,6 +15,7 @@ A place for crowdsourced guides.
 - [[Cloudplow]]
 - [[NZBGet]]
 - [[Deluge]]
+- [[qBitorrent]]
 - [[SonarrX]]
 - [[Radarr 4K]]
 - [[Beets]]
