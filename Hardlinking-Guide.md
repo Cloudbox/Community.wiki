@@ -7,6 +7,15 @@ downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
 ```
+
+***
+
+**Important note:** if you are not **already** using the following paths above, reinstall Cloudbox **now**.
+
+`sudo ansible-playbook cloudbox.yml --tags cloudbox`
+
+***
+
 3. `docker stop sonarr,sonarr4k,radarr,radarr4k,nzbget,rutorrent`
 4. Set the following... `nano /opt/rutorrent/rtorrent/rtorrent.rc` 
 ```
