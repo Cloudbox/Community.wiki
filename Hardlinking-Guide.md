@@ -14,6 +14,8 @@ downloads:
 
 `sudo ansible-playbook cloudbox.yml --tags cloudbox`
 
+Wait for install to finish then `sudo reboot` and wait for box to come back online.
+
 ***
 
 3. `docker stop sonarr,sonarr4k,radarr,radarr4k,nzbget,rutorrent`
