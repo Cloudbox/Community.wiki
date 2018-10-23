@@ -14,7 +14,7 @@ downloads:
 
 `sudo ansible-playbook cloudbox.yml --tags cloudbox`
 
-Wait for install to finish then `sudo reboot` and wait for box to come back online.
+Wait for the install to finish then `sudo reboot` and wait for box to come back online.
 
 ***
 
