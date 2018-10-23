@@ -38,16 +38,15 @@ SCROLL DOWN A BIT & COMMENT OUT THE SECTION AS SEEN BELOW
 6. If anything starts to download, **stop it and delete it.** 
 7. In NZBGet, go to `SETTINGS` then `PATHS`.
 8. Set `MainDir` to `/downloads/nzbs/nzbget`, leave the rest as default i.e. `DestDir = ${MainDir}/completed` etc
-9. `docker stop nzbget`
-10. `docker start nzbget`
-11. In NZBGet, click the `Pause for 3hrs` option to stop anything downloading for a bit.
-12. `cd ~/cloudbox`
-13. `sudo ansible-playbook cloudbox.yml --tags sonarr,sonarr4k,radarr,radarr4k,rutorrent`
-14. Open Sonarr, go to Settings, Download Client and set the following `Remote Path Mappings`.
+9. `docker restart nzbget`
+10. In NZBGet, click the `Pause for 3hrs` option to stop anything downloading for a bit.
+11. `cd ~/cloudbox`
+12. `sudo ansible-playbook cloudbox.yml --tags sonarr,sonarr4k,radarr,radarr4k,rutorrent`
+13. Open Sonarr, go to Settings, Download Client and set the following `Remote Path Mappings`.
 ![](https://i.imgur.com/auPiAFM.png)
-15. Repeat the `Remote Path Mappings` for `sonarr4k | radarr | radarr4k`. **Side note:** any extra containers you may have made will need these mappings as well.
-16. Open all your Sonarr / Radarr instances, go to `Media Management` and set `Use Hardlinks instead of Copy` to `ON`.
-17. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
+14. Repeat the `Remote Path Mappings` for `sonarr4k | radarr | radarr4k`. **Side note:** any extra containers you may have made will need these mappings as well.
+15. Open all your Sonarr / Radarr instances, go to `Media Management` and set `Use Hardlinks instead of Copy` to `ON`.
+16. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
 ```"uploader": {
         "google": {
             "check_interval": 1,
@@ -56,5 +55,5 @@ SCROLL DOWN A BIT & COMMENT OUT THE SECTION AS SEEN BELOW
             "opened_excludes": [
                 "/downloads/**"
 ```
-18. `sudo systemctl restart cloudplow`
-19. Enjoy hardlinking.
+17. `sudo systemctl restart cloudplow`
+18. Enjoy hardlinking.
