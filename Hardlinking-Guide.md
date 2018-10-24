@@ -1,3 +1,7 @@
+**Note from author:** I accept zero responsibility for if this breaks your setup. Works fine for me. Results may vary.
+
+***
+
 **Before you start, clear all folders & files from `/mnt/local/downloads/` and make sure NZBGet / rutorrent have no queued files in them.**
 
 1. `cd ~/cloudbox`
