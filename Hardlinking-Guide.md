@@ -50,7 +50,8 @@ SCROLL DOWN A BIT & COMMENT OUT THE SECTION AS SEEN BELOW
 ![](https://i.imgur.com/auPiAFM.png)
 14. Repeat the `Remote Path Mappings` for `sonarr4k | radarr | radarr4k`. **Side note:** any extra containers you may have made will need these mappings as well.
 15. Open all your Sonarr / Radarr instances, go to `Media Management` and set `Use Hardlinks instead of Copy` to `ON`.
-16. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
+16. Change all your root paths in Sonarr / Radarr to `/mnt/unionfs/Media/etc...`
+17. Set "exclude_open_files" to `false` with `nano /opt/cloudplow/config.json`
 ```"uploader": {
         "google": {
             "check_interval": 1,
@@ -59,5 +60,5 @@ SCROLL DOWN A BIT & COMMENT OUT THE SECTION AS SEEN BELOW
             "opened_excludes": [
                 "/downloads/**"
 ```
-17. `sudo systemctl restart cloudplow`
-18. Enjoy hardlinking.
+18. `sudo systemctl restart cloudplow`
+19. Enjoy hardlinking.
