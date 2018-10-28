@@ -10,6 +10,7 @@
 
     Note the Role has the below values pre-configured, change as needed:
    (`nano ~/community/roles/calibre-rdp/tasks/main.yml`)
+
    **Subdomain Record** `"calibrerdp.{{domain}}"` - Default will be accessible via calibrerdp.yourdomain.com
 
    **Time Zone Locale** `TZ: "America/New_York"`
