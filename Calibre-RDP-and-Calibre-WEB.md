@@ -61,7 +61,7 @@
     [![](https://i.imgur.com/rAgSMWg.png)](https://i.imgur.com/rAgSMWg.png)
     
 11. If you want to install Calibre Web, `cd ~/community`
-12. `sudo ansible-playbook cloudbox_mod.yml --tags calibre-web
+12. `sudo ansible-playbook community.yml --tags calibre-web
 `
 22. Go to your domain (calibreweb.yourdomain.com) and set your calibre database location to /books
     [![](https://i.imgur.com/AsVfRNA.png)](https://i.imgur.com/AsVfRNA.png)
