@@ -1,4 +1,4 @@
-**Note from author:** I accept zero responsibility for if this breaks your setup. Works fine for me. Results may vary.
+**Note from author:** I accept zero responsibility for if this breaks your setup. Works fine for me. Results may vary. Only issue I've seen is Radarr sometimes complain about a missing intermediate directory.
 
 ***
 
