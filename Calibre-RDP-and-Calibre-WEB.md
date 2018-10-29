@@ -5,26 +5,36 @@
 # **Installing Calibre RDP**
 1.  Check the **Books Folder** Exists at Media/Books - create this prior to running the script. You can either transfer 
     your existing calibre library to Media/Books (the book folders and metadata.db) or start with a new one.
-2. `cd ~/community`
-3. `sudo ansible-playbook community.yml --tags calibre-rdp`
+1. `cd ~/community`
 
-    Note the Role has the below values pre-configured, change as needed:
+1. The Role has the below values pre-configured, change as needed:
    (`nano ~/community/roles/calibre-rdp/tasks/main.yml`)
 
-   **Subdomain Record** `"calibrerdp.{{domain}}"` - Default will be accessible via calibrerdp.yourdomain.com
+   - **Subdomain Record** `"calibrerdp.{{domain}}"` - Default will be accessible via calibrerdp.yourdomain.com
 
-   **Time Zone Locale** `TZ: "America/New_York"`
+   - **Time Zone Locale** `TZ: "America/New_York"`
 
-   **Automatic Calibre Updates** Change the Edge Variable from 0 to 1 and latest version of calibre is installed on 
-     restart `EDGE: "1"`
+   - **Automatic Calibre Updates** Change the Edge Variable from 0 to 1 and latest version of calibre is installed on restart.
 
-   **Content Server** If you want to use the Calibre Content Server, expose port 8081 (will access via yourip:8081) by 
-     changing the published ports to 
-    ```
-     published_ports:
-          - "127.0.0.1:8080:8080"
-          - "0.0.0.0:8081:8081"
      ```
+     EDGE: "1"
+     ```
+
+   - **Content Server** If you want to use the Calibre Content Server, expose port 8081 (will access via yourip:8081) by 
+     changing the published ports to 
+    
+     ```
+     published_ports:
+       - "127.0.0.1:8080:8080"
+       - "0.0.0.0:8081:8081"
+     ```
+
+3. Run the following command: 
+
+   ```
+   sudo ansible-playbook community.yml --tags calibre-rdp
+   ```
+
 
 4. Go to your domain (calibrerdp.yourdomain.com), and login with your htpasswd if used.
 
