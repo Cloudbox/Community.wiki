@@ -16,7 +16,7 @@ If you **_still_** want to use the method after weighing up this decision, follo
 
 Set the following: 
 
-**Must contain:** AMZN | HDTV | NF | Netflix | CasStudio | Amazon | BluRay | 720p | .iP.
+**Must contain:** AMZN, HDTV, NF, Netflix, CasStudio, Amazon, BluRay, 720p, .iP.
 
 ![](https://i.imgur.com/hQg7dov.png)
 
