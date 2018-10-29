@@ -14,7 +14,7 @@ downloads:
 
 ***
 
-**Important note:** if you are not **already** using the following paths above, reinstall Cloudbox **now**.
+**Important note:** if you are not **already** using the following paths above, change them in settings.yml and reinstall Cloudbox **now**.
 
 `sudo ansible-playbook cloudbox.yml --tags cloudbox`
 
