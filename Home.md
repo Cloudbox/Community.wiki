@@ -1,8 +1,6 @@
 # Community Wiki
 
-Welcome to the Community-Wiki!
-
-A place for crowdsourced guides.
+Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 ---
 
