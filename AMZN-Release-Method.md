@@ -1,3 +1,5 @@
+**This method is deprecated if you are using Sonarr v3 as it has the quality definitions of `WEBRip / Bluray-1080p Remux`**
+
 ## Grabbing a quality release through the power of [must contain]:
 
 Want to ensure you download a good quality [WEB-DL] until a BluRay comes out? Want to avoid being stuck with a poor WEB release from another release group?
