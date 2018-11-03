@@ -10,9 +10,9 @@ My naming convention....
 
 **Example:**
 
-`Single Episode: The Series Title! - S01E01 [HDTV-720p X264 DTS 5.1ch]-RlsGrp`
+`Single Episode: The Series Title! - S01E01 [HDTV-720p X264 DTS 5.1ch]-RlsGrp.mkv`
 
-`Multi Episode: The Series Title! - S01E01-E03 [HDTV-720p X264 DTS 5.1ch]-RlsGrp`
+`Multi Episode: The Series Title! - S01E01-E03 [HDTV-720p X264 DTS 5.1ch]-RlsGrp.mkv`
 ## sonarr4k:
 
 Same as above.
