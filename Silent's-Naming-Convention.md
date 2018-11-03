@@ -26,7 +26,7 @@ Same as above.
 **Standard Movie Format:** 
 `{Movie Title} ({Release Year}) {Edition Tags} [{Quality Title} {MEDIAINFO HDR} {MEDIAINFO VIDEO} {MediaInfo AudioCodec} {MediaInfo AudioChannels}ch]{-Release Group}`
 
-**Example:** `The Movie Title (2010) Ultimate Extended Edition [Remux-2160p HDR X264 DTS 5.1ch]-EVOLVE.mkv`
+**Example:** `The Movie Title (2010) Ultimate Extended Edition [Remux-2160p HDR HEVC DTS 5.1ch]-EVOLVE.mkv`
 
 
 
