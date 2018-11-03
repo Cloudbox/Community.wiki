@@ -13,6 +13,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[AMZN Release Method]]
 - [[Hardlinking Guide]]
 - [[Simple Renaming]]
+- [[Silent's Naming Convention]]
 ## **Apps**
 - [[Cloudplow]]
 - [[NZBGet]]
