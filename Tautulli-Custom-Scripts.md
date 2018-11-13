@@ -35,7 +35,7 @@ Enter `Terminate 4K transcodes` or something of your own choice in the descripti
 
 #### Triggers panel
 
-Put a checkmark in `Playback Start` and `Playback Resume`
+Put a checkmark in `Playback Start` and `Transcode Decision Change`
 
 #### Notifications Conditions panel
 
@@ -51,7 +51,7 @@ Under Playback Start enter the following:
 ```
 --jbop stream --username {username} --sessionId {session_id} --killMessage 'Transcoding is not allowed from the 4K libraries.'
 ```
-Under Playback Resume enter the following:
+Under Transcode Decision Change enter the following:
 ```
 --jbop stream --username {username} --sessionId {session_id} --killMessage 'Transcoding is not allowed from the 4K libraries.'
 ```
