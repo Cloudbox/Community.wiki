@@ -1,12 +1,8 @@
-# Python-PlexLibrary
-
-
-## Create dynamic Plex Libraries.
+# Python-PlexLibrary 
 
 https://github.com/adamgot/python-plexlibrary
 
-
-### Create custom libraries like...
+Create custom dynamic Plex Libraries like...
 ```
 Movies - 1001 Movies You Must See Before You Die
 Movies - Anime
