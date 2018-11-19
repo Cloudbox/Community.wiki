@@ -24,10 +24,10 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Calibre-RDP and Calibre-WEB]]
 - [[IPTV]]
 - [[Mellow Discord Bot]]
+- [[Bitwarden]]
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
-- [[Bitwarden]]
 ## **Cloudbox Wiki Drafts for review**
 - [[Radarr 4K]]
 
