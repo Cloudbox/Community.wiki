@@ -1,8 +1,11 @@
 Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 
+> Note; these steps describe the configuration for the `telly` role in the master branch of Cloudbox, which is version 1.0.
+> The `telly2` role in this Community repository installs 1.5, which is configured using a web interface and is an early unsupported alpha.  The information below does not apply to 1.5.  The most current telly config information can be found at the [telly wiki](https://github.com/tellytv/telly/wiki).
+
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).
-* For Iris: you'll need to contact them and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.
-* You'll need to trim down the available channels to a manageable number for our DVR of choice (420 or less for telly), so use something like Xtream Editor (you'll need to pay for Gold) to achieve this. Use the link to your m3u from your IPTV service here.
+* For Iris: you'll need to contact them and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
+* You'll need to trim down the available channels to a manageable number for our DVR of choice (420 or less for telly), so use something like Xtream Editor (you'll need to pay for Gold) to achieve this. Use the link to your m3u from your IPTV service here.  The telly wiki has [some details](https://github.com/tellytv/telly/wiki/Channel-number-limit).
 * You'll then need to add reliable EPG data to your new filtered channels list, so use something like IPTV-EPG (500 channels subscription recommended) to add the correct EPG data. Use your m3u from Xtreme Editor here.
 * For IPTV-EPG: you'll need to contact them and ask them to enable VPN access for you to be able to add it to your Cloudbox.
 * For IPTV-EPG: you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
@@ -16,4 +19,3 @@ The best option for country / region is probably UK and SKY HD for Iris. This ha
 * Add any missing guide data in the channel mapper.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
-
