@@ -17,8 +17,7 @@ Example user crontab for cloudbox users.
 
 **Line 3:** [Cloudbox repo.sh script to update Cloudbox and do auto-updates for you](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Dependencies) - [Runs hourly]
 
-**Line 4:** rxwatcher's cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute]
-`Note: Scroll down for script.`
+**Line 4:** rxwatcher's cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute] `Note: Scroll down for script.`
 
 **Line 5:** Script to optimize the Plex database. - [Runs daily @ 10AM **server time**] 
 `Note: Scroll down for script.`
