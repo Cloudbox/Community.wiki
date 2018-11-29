@@ -18,10 +18,38 @@ Example user crontab for cloudbox users.
 **Line 3:** [Cloudbox repo.sh script to update Cloudbox and do auto-updates for you](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Dependencies) - [Runs hourly]
 
 **Line 4:** rxwatcher's cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute]
-`Note: Script found on Cloudbox Discord #general pinned messages.`
+`Note: See below.`
 
 **Line 5:** Script to optimize the Plex database. - [Runs daily @ 10AM **server time**] 
 `Note: Script found on Cloudbox Discord #general pinned messages.`
 
 **Line 6:** [Enormoz's SonarrSync](https://github.com/EnorMOZ/SonarrSync) (based on Sperryfreak's RadarrSync) - [Runs hourly]
 
+***
+
+### RXWatcher's cleanup.sh
+```
+ more nzbget_cleanup.sh
+#!/bin/bash
+find /mnt/local/downloads/nzbget/completed/sonarr/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
+find /mnt/local/downloads/nzbget/completed/radarr/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
+find /mnt/local/downloads/nzbget/completed/books/*  -type d -mmin +240 -ls -exec rm -rf {} + 2>/dev/null
+find /mnt/local/downloads/nzbget/completed/sonarr/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
+find /mnt/local/downloads/nzbget/completed/radarr4k/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
+find /mnt/local/downloads/nzbget/completed/anime/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
+```
+
+***
+
+### RXWatcher's optimize.sh
+```Bash
+#!/bin/sh
+# Get the contents of the Preferences file, keep only what we need,  push to a temp, then use it in the curl command
+
+cat "/opt/plex/Library/Application Support/Plex Media Server/Preferences.xml" |  \
+sed -e 's;^.* PlexOnlineToken=";;' | sed -e 's;".*$;;' | tail -1 > /tmp/plex.tmp
+
+curl --request PUT http://127.0.0.1:32400/library/optimize\?async=1\&X-Plex-Token=`cat /tmp/plex.tmp`
+
+rm -f /tmp/plex.tmp
+```
