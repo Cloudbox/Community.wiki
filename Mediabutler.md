@@ -18,3 +18,7 @@
 `!bot logchannel all #channel`
 
 `all|admin|request|tvshow|movie|statsadmin|stats` are all the options, stats + statsadmin are the same just one contains more information than the other
+
+`!np` or `!stats nowplaying`
+
+(requires tautulli be configured) shows whats currently playing
