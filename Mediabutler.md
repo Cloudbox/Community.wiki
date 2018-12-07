@@ -11,3 +11,6 @@
 4. Invite bot to your server: https://discordapp.com/api/oauth2/authorize?client_id=354733331717554179&permissions=8&scope=bot
 5. Enter `!login`
 6. Then `!server *plex machine id*`  (replace with your id)
+
+`!bot logchannel all #channel`
+`all|admin|request|tvshow|movie|statsadmin|stats` are all the options, stats + statsadmin are the same just one contains more information than the other
