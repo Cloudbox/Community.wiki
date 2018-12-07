@@ -10,7 +10,7 @@
 4. Mediabutler settings file can be configured at `/opt/mediabutler/settings.json`
 4. Invite bot to your server: https://discordapp.com/api/oauth2/authorize?client_id=354733331717554179&permissions=8&scope=bot
 5. Enter `!login`
-6. Then `!server *plex machine id*`  (replace with your id)
+6. Then `!server`  (select your server by reacting)
 
 
 **Commands:**
