@@ -12,5 +12,9 @@
 5. Enter `!login`
 6. Then `!server *plex machine id*`  (replace with your id)
 
+
+**Commands:**
+
 `!bot logchannel all #channel`
+
 `all|admin|request|tvshow|movie|statsadmin|stats` are all the options, stats + statsadmin are the same just one contains more information than the other
