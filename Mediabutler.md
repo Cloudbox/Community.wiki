@@ -8,12 +8,4 @@
 6. Then `!server`  (select your server by reacting)
 
 
-**Commands:**
-
-`!bot logchannel all #channel`
-
-`all|admin|request|tvshow|movie|statsadmin|stats` are all the options, stats + statsadmin are the same just one contains more information than the other
-
-`!np` or `!stats nowplaying`
-
-(requires tautulli be configured) shows whats currently playing
+https://lab.mediabutler.io/MediaButler/API/blob/develop/docs/DISCORD.md for available commands
