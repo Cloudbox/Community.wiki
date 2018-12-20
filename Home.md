@@ -27,6 +27,8 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Bitwarden]]
 - [[MyJDownloader]]
 - [[Mediabutler]]
+- [[Goplaxt]]
+- [[Varken]]
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
