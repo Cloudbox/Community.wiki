@@ -12,3 +12,18 @@
    HTTP: URL = http://yourpublicip:8086
 
    InfluxDB Details: Database = varken  and User/Pass = Normal cloudbox settings
+
+4. Grafana Examples from Varken Discord [hopefully to be worked on/edited soon!]:
+
+   **Online Users Table Example (Tautulli):** https://gist.github.com/samwiseg0/91223c1e089d78a3ae6294c23d81e977
+
+   **World Map w/ geoIP**
+
+   ![](https://i.imgur.com/2Qh73bR.png)
+   ![](https://i.imgur.com/0ks1ZxR.png)
+
+   **Device Type Pie Chart:** https://gist.github.com/samwiseg0/fab103fdf4b176a11517e478ce7c216f
+
+   **Basic Panel Structure**
+
+   ![](https://i.imgur.com/iM7pq5e.png)
