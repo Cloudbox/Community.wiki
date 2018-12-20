@@ -19,7 +19,17 @@
 
    InfluxDB Details: Database = varken  and User/Pass = Normal cloudbox settings
 
-5. Grafana Examples from Varken Discord [hopefully to be worked on/edited soon!]:
+5. from: GilbN -- Plex dashboard for Grafana
+   @Grafana-Group for anyone using Varken (https://github.com/Boerderij/Varken) Thought I'd share the dashboard I made 
+   (with the help of Rox and Tron): https://grafana.com/dashboards/9558
+   You will need to add the piechart and worldmap plugins for the dashboard to work. Use the variables to set the different 
+   data sources.
+
+   To Install PieChart/WorldMap:
+   `cd /opt/varken/plugins && git clone https://github.com/grafana/piechart-panel.git && git clone 
+    https://github.com/grafana/worldmap-panel.git && docker restart grafana`
+   ![](https://grafana.com/api/dashboards/9558/images/5941/image)
+6. Grafana Examples from Varken Discord:
 
    **Online Users Table Example (Tautulli):** https://gist.github.com/samwiseg0/91223c1e089d78a3ae6294c23d81e977
 
