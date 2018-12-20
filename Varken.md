@@ -5,15 +5,21 @@
    cd ~/community
    sudo ansible-playbook community.yml --tags varken
    ```
-2. Edit the settings file, `cp /opt/varken/varken.example.ini /opt/varken/varken.ini` `nano /opt/varken/varken.ini` and 
-   restart varken `docker restart varken`
-3. Visit grafana https://grafana.domain.com -- add data source InfluxDB:
+2. Edit the settings file, `cp /opt/varken/varken.example.ini /opt/varken/varken.ini` `nano /opt/varken/varken.ini`
+
+   **Influxdb url**, use public ip and update with your Cloudbox username/password. 
+
+   **Taultulli/arrs**, use format as `url = sonarr.domain.com` 
+
+3. Restart Varken to load updated settings file `docker restart varken`
+
+4. Visit grafana https://grafana.domain.com -- add data source InfluxDB:
 
    HTTP: URL = http://yourpublicip:8086
 
    InfluxDB Details: Database = varken  and User/Pass = Normal cloudbox settings
 
-4. Grafana Examples from Varken Discord [hopefully to be worked on/edited soon!]:
+5. Grafana Examples from Varken Discord [hopefully to be worked on/edited soon!]:
 
    **Online Users Table Example (Tautulli):** https://gist.github.com/samwiseg0/91223c1e089d78a3ae6294c23d81e977
 
