@@ -13,7 +13,7 @@
 
 3. Restart Varken to load updated settings file `docker restart varken`
 
-4. Visit grafana https://grafana.domain.com -- add data source InfluxDB:
+4. Visit grafana https://grafana.domain.com - default login is admin and your default CB password. Add data source InfluxDB:
 
    HTTP: URL = http://yourpublicip:8086
 
