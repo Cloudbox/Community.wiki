@@ -19,7 +19,9 @@
 
    InfluxDB Details: Database = varken  and User/Pass = Normal cloudbox settings
 
-5. from: GilbN -- Plex dashboard for Grafana
+5. Grafana Example from Organizrr Discord:
+
+   from: GilbN -- Plex dashboard for Grafana
    @Grafana-Group for anyone using Varken (https://github.com/Boerderij/Varken) Thought I'd share the dashboard I made 
    (with the help of Rox and Tron): https://grafana.com/dashboards/9558
    You will need to add the piechart and worldmap plugins for the dashboard to work. Use the variables to set the different 
