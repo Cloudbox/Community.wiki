@@ -26,7 +26,7 @@
    data sources.
 
    To Install PieChart/WorldMap:
-   `cd /opt/varken/plugins && git clone https://github.com/grafana/piechart-panel.git && git clone 
+   `cd /opt/grafana/plugins && git clone https://github.com/grafana/piechart-panel.git && git clone 
     https://github.com/grafana/worldmap-panel.git && docker restart grafana`
    ![](https://grafana.com/api/dashboards/9558/images/5941/image)
 6. Grafana Examples from Varken Discord:
