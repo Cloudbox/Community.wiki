@@ -15,7 +15,7 @@
 
 4. Visit grafana https://grafana.domain.com - default login is admin and your default CB password. Add data source InfluxDB:
 
-   HTTP: URL = http://yourpublicip:8086
+   HTTP: URL = http://influxdb:8086
 
    InfluxDB Details: Database = varken  and User/Pass = Normal cloudbox settings
 
