@@ -7,4 +7,4 @@
 5. Then `!server`  (select your server by reacting)
 
 
-https://lab.mediabutler.io/MediaButler/API/blob/develop/docs/DISCORD.md for available commands
+https://github.com/MediaButler/Server/blob/master/docs/DISCORD.md for available commands
