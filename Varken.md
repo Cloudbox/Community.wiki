@@ -30,6 +30,14 @@
    To Install PieChart/WorldMap:
    `cd /opt/grafana/plugins && git clone https://github.com/grafana/piechart-panel.git && git clone 
     https://github.com/grafana/worldmap-panel.git && docker restart grafana`
+
+   Note that Telegraf is needed to pull CPU/Network Info, it can be installed via:
+   ```bash
+   cd ~/community
+   sudo ansible-playbook community.yml --tags telegraf
+   ```
+   Telegraf will need to be added as another Data Source and the Plex Dashboard will need to be configured to use it.
+
    ![](https://grafana.com/api/dashboards/9558/images/5941/image)
 6. Grafana Examples from Varken Discord:
 
