@@ -18,7 +18,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Cloudplow]]
 - [[NZBGet]]
 - [[Deluge]]
-- [[qBitorrent]]
+- [[qBittorrent]]
 - [[SonarrX]]
 - [[Beets]]
 - [[Calibre-RDP and Calibre-WEB]]
