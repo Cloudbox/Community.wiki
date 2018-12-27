@@ -28,4 +28,4 @@ Now go to `Options` -> `Downloads` and set the following:
 - Additionally you can set monitored folder to: `/downloads/torrents/qbittorrent/watched/`
 ![Hard Disk Section Screenshot](https://i.imgur.com/S7U1XrB.png)
 
-Side note: if you're using private trackers only, then you might want to go to `Options` -> `BitTorrent` and uncheck everything in Privacy section.
+Side note: if you're using private trackers only, then you might want to go to `Options` -> `BittTorrent` and uncheck everything in Privacy section.
