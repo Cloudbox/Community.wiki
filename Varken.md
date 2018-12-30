@@ -1,4 +1,4 @@
-NOTE: You may want to try the Cloudbox Varken Feature instead of the community role as it is an easier setup. After the below load up grafana.domain.com. Minor setup is still needed once you're in though. Desi is working on automating this, give him your love :) :
+## NOTE: You may want to try the Cloudbox Varken Feature instead of the community role as it is an easier setup. After the below load up grafana.domain.com. Minor setup is still needed once you're in though. Desi is working on automating this, give him your love :) :
 
 In Cloudbox:
 `git fetch && git checkout feature/varken && sudo ansible-playbook cloudbox.yml --tags varken`
