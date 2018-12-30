@@ -1,7 +1,9 @@
 ## NOTE: Updated to use the Cloudbox Varken Feature 12/30/2018, community role removed. Minor setup is still needed once you're in though. Desi is working on automating this, give him your love :) :
 
+[Varken](https://github.com/Boerderij/Varken) (by DirtyCajunRice/samwiseg0) is a standalone command-line utility to aggregate data from the Plex ecosystem into InfluxDB. Examples use Grafana for a frontend.
 
-1. Run the cloudbox role:
+
+1. Run the cloudbox varken feature to install varken/influxdb/telegraf/grafana:
    ```bash
    cd ~/cloudbox
    git fetch && git checkout feature/varken && sudo ansible-playbook cloudbox.yml --tags varken
