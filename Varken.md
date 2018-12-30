@@ -40,6 +40,8 @@
    ![](https://grafana.com/api/dashboards/9558/images/5941/image)
 5. Grafana Examples from Varken Discord:
 
+   **Varken Official Supported Dashboards:** https://grafana.com/dashboards?search=varken%20%5Bofficial%5D
+   
    **Online Users Table Example (Tautulli):** https://gist.github.com/samwiseg0/91223c1e089d78a3ae6294c23d81e977
 
    **World Map w/ geoIP**
