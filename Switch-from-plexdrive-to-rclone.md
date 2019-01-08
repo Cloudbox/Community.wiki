@@ -1,5 +1,7 @@
 ## **Switch from Plexdrive to Rclone VFS**
 
+Credits: Enomoz for `rclone.service` options, thvmh for `vfs-warmup.service`
+
 This will store your `--cache-dir` in RAM. This will be lost on every reboot so `vfs-warmup.service` is used to "warm up" the cache after reboot, takes around 3 minutes to warm for me.
 
 I take zero responsibility if you fuck up your library when switching from plexdrive to rclone. Run at your own risk.
