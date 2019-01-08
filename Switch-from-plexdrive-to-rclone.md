@@ -75,7 +75,7 @@ Type=oneshot
 #ExecStart=/usr/bin/find /mnt/rclone StandardOutput=file:/home/seed/rclome-find.tx$#ExecStart=/bin/sh -c "/usr/bin/find /gmedia > /home/felix/logs/gmedia-find.txt 2>$# This service shall be considered active after start
 #
 # You can also change to the rc command as well
-ExecStartPre=/bin/sleep 5
+ExecStartPre=/bin/sleep 10
 ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5531 vfs/refresh recursive=true -vvv --log-file=/home/seed/logs/vfs-warmup.log
 RemainAfterExit=yes
 User=seed
