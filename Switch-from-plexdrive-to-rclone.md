@@ -24,30 +24,26 @@ Type=simple
 User=seed
 Group=seed
 ExecStart=/usr/bin/rclone mount \
-  --rc \
-  --rc-addr=localhost:5531 \
-  --log-level INFO \
-  --allow-non-empty \
+  --config=/home/seed/.config/rclone/rclone.conf \
   --allow-other \
-  --fuse-flag=sync_read \
-  --dir-cache-time=168h \
-  --buffer-size=64M \
-  --transfers=16 \
-  --checkers=8 \
-  --timeout=10m \
-  --poll-interval=1m \
+  --rc \
   --fast-list \
-  --attr-timeout=1s \
   --drive-skip-gdocs \
-  --attr-timeout=1s \
-  --drive-chunk-size=64M \
-  --max-read-ahead=256M \
   --vfs-read-chunk-size=64M \
   --vfs-read-chunk-size-limit=2048M \
-  --vfs-cache-max-age=120m \
-  --vfs-cache-mode=writes \
-  --cache-dir /dev/shm \
-  --config=/home/seed/.config/rclone/rclone.conf \
+  --buffer-size=64M \
+  --max-read-ahead=256M \
+  --poll-interval=1m \
+  --dir-cache-time=168h \
+  --timeout=10m \
+  --transfers=16 \
+  --checkers=8 \
+  --drive-chunk-size=64M \
+  --fuse-flag=sync_read \
+  --fuse-flag=auto_cache \
+  --umask=002 \
+  --syslog \
+  -v \
   google: /mnt/rclone/
 ExecStop=/bin/fusermount -uz /mnt/rclone
 Restart=on-abort
@@ -75,7 +71,7 @@ Type=oneshot
 #
 # You can also change to the rc command as well
 ExecStartPre=/bin/sleep 10
-ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5531 vfs/refresh recursive=true -vvv --log-file=/home/seed/logs/vfs-warmup.log
+ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5572 vfs/refresh recursive=true --log-file=/home/seed/logs/vfs-warmup.log
 RemainAfterExit=yes
 User=seed
 Group=seed
