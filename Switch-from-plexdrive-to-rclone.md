@@ -30,7 +30,6 @@ ExecStart=/usr/bin/rclone mount \
   --allow-non-empty \
   --allow-other \
   --fuse-flag=sync_read \
-  --fuse-flag=auto_cache \
   --dir-cache-time=168h \
   --buffer-size=64M \
   --transfers=16 \
