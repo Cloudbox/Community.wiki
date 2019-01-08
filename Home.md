@@ -14,6 +14,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Hardlinking Guide]]
 - [[Simple Renaming]]
 - [[Silent's Naming Convention]]
+- [[Trakt Lists]]
 ## **Apps**
 - [[Cloudplow]]
 - [[NZBGet]]
