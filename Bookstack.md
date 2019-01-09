@@ -12,4 +12,5 @@ cd ~/community
 sudo ansible-playbook community.yml --tags bookstack
 ```
 
-3. Visit the bookstack site at `https://bookstack.yourdomain.com` and login with username: `admin@admin.com` and password: `password`
+3. Visit the bookstack site at `https://bookstack.yourdomain.com` and login with
+   username: `admin@admin.com` and password: `password`
