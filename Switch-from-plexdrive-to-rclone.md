@@ -80,7 +80,7 @@ Type=oneshot
 #
 # You can also change to the rc command as well
 ExecStartPre=/bin/sleep 10
-ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5572 vfs/refresh recursive=true --log-file=/home/seed/logs/vfs-warmup.log
+ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5531 vfs/refresh recursive=true --log-file=/home/seed/logs/vfs-warmup.log
 RemainAfterExit=yes
 User=seed
 Group=seed
