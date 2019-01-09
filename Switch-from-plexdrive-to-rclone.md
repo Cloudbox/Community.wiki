@@ -24,9 +24,11 @@ Type=simple
 User=seed
 Group=seed
 ExecStart=/usr/bin/rclone mount \
-  --config=/home/seed/.config/rclone/rclone.conf \
+--config=/home/seed/.config/rclone/rclone.conf \
   --allow-other \
+  --allow-non-empty \
   --rc \
+  --rc-addr=localhost:5531 \
   --fast-list \
   --drive-skip-gdocs \
   --vfs-read-chunk-size=64M \
@@ -36,14 +38,12 @@ ExecStart=/usr/bin/rclone mount \
   --poll-interval=1m \
   --dir-cache-time=168h \
   --timeout=10m \
-  --transfers=16 \
-  --checkers=8 \
+  --transfers=20 \
+  --checkers=16 \
   --drive-chunk-size=64M \
   --fuse-flag=sync_read \
   --fuse-flag=auto_cache \
-  --umask=002 \
-  --syslog \
-  -v \
+  --log-level INFO \
   google: /mnt/rclone/
 ExecStop=/bin/fusermount -uz /mnt/rclone
 Restart=on-abort
