@@ -6,6 +6,10 @@ This will store your `--cache-dir` in RAM. This will be lost on every reboot so 
 
 **I take zero responsibility if you fuck up** your library when switching from plexdrive to rclone. Run at your own risk.
 
+Update rclone via Cloudbox.
+
+`cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags rclone`
+
 1. `sudo mkdir /mnt/rclone`
 
 2. `sudo chown seed:seed /mnt/rclone`
