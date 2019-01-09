@@ -8,11 +8,11 @@
 
 **Run at your own risk.** 
 
-**EXPERIMEMTAL!**
+**EXPERIMENTAL!**
 
 **DESIMANIAC WILL NOT HELP YOU WITH THIS!**
 
-**EXPERIMEMTAL!**
+**EXPERIMENTAL!**
 
 Update rclone via Cloudbox.
 
