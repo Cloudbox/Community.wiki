@@ -3,8 +3,6 @@
 Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 ---
-## Mounts
-- [[Switch from plexdrive to rclone]]
 ## **Plex**
 - [[Speed up Plex]]
 - [[Custom python plexlibrary libraries]]
