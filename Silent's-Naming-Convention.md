@@ -1,6 +1,9 @@
 My naming convention....
 
 ## sonarr:
+
+**Series Folder Format:** `{Series TitleYear}`
+
 **Standard Episode Format:** `{Series CleanTitle} - S{season:00}E{episode:00} [{Quality Title} {MEDIAINFO VIDEO} {MediaInfo AudioCodec} {MediaInfo AudioChannels}]{-Release Group}`
 
 **Daily Episode Format:** `{Series CleanTitle} - {Air-Date} [{Quality Title} {MEDIAINFO VIDEO} {MediaInfo AudioCodec} {MediaInfo AudioChannels}]{-Release Group}`
