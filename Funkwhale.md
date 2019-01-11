@@ -33,3 +33,13 @@ If everything goes as planned you'll get prompted like this:
 > Type 'yes' to continue, or 'no' to cancel:
 
  * Answer yes at the prompt and the import will begin.
+
+Useful URLs
+Libraries URL: https://funkwhale.domain.com/content/libraries/
+
+Admin Account Edit Page: https://funkwhale.domain.com/api/admin/users/user/1/change/
+
+If you want to use subsonic clients then you'll need to set a password here: https://funkwhale.domain.com/settings
+(subsonic protocol requires storing password in cleartext, so to avoid compromising your Funkwhale account, we use a different password).
+
+Additional documentation: [Funkwhale Docs](https://docs.funkwhale.audio/users/index.html)
