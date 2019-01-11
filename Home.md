@@ -31,6 +31,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Varken]]
 - [[Bookstack]]
 - [[Funkwhale]]
+- [[InvoiceNinja]]
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
