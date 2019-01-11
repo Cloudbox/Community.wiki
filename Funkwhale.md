@@ -1,0 +1,35 @@
+### **Funkwhale** is a modern, self-hosted, free and open-source music server
+
+### **Install Funkwhale**
+* `cd ~/community`
+* `sudo ansible-playbook community.yml --tags funkwhale`
+
+* Go into funkwhale at https://funkwhale.domain.com with your normal Cloudbox user and password.
+* Go into Music->Add Content->Create a new Library and fill out the information.
+* Go into your new Library and Details. There will be a sharing link such as:
+`https://funkwhale.domain.com/federation/music/libraries/da8bd97b-3c3f-4e7b-92cb-6ba45721837b`
+* Copy out the last portion: `da8bd97b-3c3f-4e7b-92cb-6ba45721837b`
+* Go back into your shell and do the music import:
+  * `docker exec -it funkwhale /usr/bin/python3 /app/api/manage.py import_files da8bd97b-3c3f-4e7b-92cb-6ba45721837b "/music/Media/Audio/Music/**/**/*.flac" --in-place --async --recursive`
+
+The above line explained:
+  * `docker exec -it funkwhale /usr/bin/python3 /app/api/manage.py import_files` tells funkwhale to import music.
+  * `da8bd97b-3c3f-4e7b-92cb-6ba45721837b` is your library id
+  * `"/music/Media/Audio/Music/**/**/*.flac"` is the path to your media.
+  * `--in-place` means do not copy the media into Funkwhale and leave it where it is.
+  * `--async` means it will import the music first and then pull the metadata`
+  * `--recursive` will recursively scan the folders
+
+If everything goes as planned you'll get prompted like this:
+
+> Checking imported paths against settings.MUSIC_DIRECTORY_PATH
+> Import summary:
+> - 149828 files found matching this pattern: ['/music/Media/Audio/Music/**/**/*.flac']
+
+> - 0 files already found in database
+> - 149828 new files
+> Selected options: in place
+> Are you sure you want to do this?
+> Type 'yes' to continue, or 'no' to cancel:
+
+ * Answer yes at the prompt and the import will begin.
