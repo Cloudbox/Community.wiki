@@ -4,8 +4,8 @@ Example user crontab for cloudbox users.
 
 ```
 @daily /opt/python-plexlibrary/plexlibrary.sh
-0 7 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' -vvvvv  >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-@hourly curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
+0 7 * * 7 sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' -vvvvv  >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+@daily curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
 * * * * * /opt/scripts/nzbget/cleanup.sh
 0 10 * * * /opt/scripts/plex/optimize.sh
 0 * * * * PATH='/usr/bin:/bin:/usr/local/bin' cd /opt/SonarrSync/ ; /usr/bin/python SonarrSync.py
@@ -13,9 +13,9 @@ Example user crontab for cloudbox users.
 
 **Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of Cloudbox role. - [Runs midnight daily **server time**]
 
-**Line 2:** Cloudbox backup. - [Runs daily @ 7AM **server time**]
+**Line 2:** Cloudbox backup. - [Runs every Sunday @ 7AM **server time**]
 
-**Line 3:** [Cloudbox repo.sh script to update Cloudbox and do auto-updates for you](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Dependencies) - [Runs hourly]
+**Line 3:** [Cloudbox repo.sh script to update Cloudbox and do auto-updates for you](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Dependencies) - [Runs daily]
 
 **Line 4:** rxwatcher's cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute] `Note: Scroll down for script.`
 
