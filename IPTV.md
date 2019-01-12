@@ -1,8 +1,10 @@
 Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 
+>THESE STEPS ARE BASED ON THE NEW TELLY ROLE CURRENTLY IN COMMUNITY DEVELOP BRANCH
+
 ### Any IPTV proxy:
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
-* For Iris: you'll need to contact them and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
+* You'll probably need to contact your provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
 
 ### Telly 1.0 or 1.1:
 * You'll need to trim down the available channels to 420 or less for use with Plex.  There are paid and free ways to accomplish this.  See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit).  Telly 1.0 will soldier on with channel counts higher than 420, possibly leading to bad behavior in Plex.  Telly 1.1 will quit if your channel count is > 420 to prevent that bad behavior.
@@ -19,7 +21,7 @@ telly:
 
 ### telly 1.0:
 
-The telly config file contains all the available telly settings; you will not need to change most of these:
+The `telly.yml` config file contains all the available telly settings; you will not need to change most of these:
 ```
 telly10:
   TELLY_FILTER_REGEX_MODE: true
@@ -53,6 +55,8 @@ The only ones you will likely need to change are:
 
 See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
 
+With telly 1.0, if you want to adjust settings you will need to change them here and then re-run the role to recreate the docker container.
+
 If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and loading the file rather than the URL in telly.
 
 Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
@@ -69,11 +73,17 @@ telly11:
   filter: USA
 ```
 
-Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.
+Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.  Once that config file is created, you can adjust settings by editing that file and restarting the container.  The values here are used in creating that initial config file.
 
-There are more settings available in the config file; all will be at their defaults except for the three above.  You can change settings by editing the config file and restarting the container.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
+There are more settings available in the config file; all will be at their defaults except for the four above.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
 
-`filter` is a regex as in 1.0, but it is always inclusive.  Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering).
+ * `streams` is the number of connections you want to use [some IPTV providers offer more than one]
+ * `provider_name` is the name of your IPTV provider, and is used only cosmetically.
+ * `m3u_url` is a link or path to your m3u playlist
+ * `epg_url` is a link or path to your egg xml file
+ * `filter` is a regex as in 1.0, but it is always inclusive.
+
+Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering).
 
 ### telly 1.5 [NOT RECOMMENDED]:
 telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
