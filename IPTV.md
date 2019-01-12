@@ -93,7 +93,7 @@ Defining the filter is beyond the scope of this article.  See the [telly wiki ab
 telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
 
 ### Install:
-* Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community --tags telly`.
+* Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community.yml --tags telly`.
 * Restart your Plex Docker (`docker stop plex && docker start plex`).
 
 ### Adding the DVR to Plex:
