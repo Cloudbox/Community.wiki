@@ -23,7 +23,7 @@ telly:
 ```
 1.0, 1.1, and 1.5 are the available versions.  1.1 is recommended by telly team.
 
-### telly 1.0:
+### telly 1.0 [NOT RECOMMENDED]:
 
 The `telly.yml` config file contains all the available telly settings; you will not need to change most of these:
 ```
@@ -65,7 +65,7 @@ If your IPTV provider's channel list is pretty static, you may want to consider 
 
 Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
 
-### telly 1.1:
+### telly 1.1 [RECOMMENDED]:
 
 Settings:
 ```
