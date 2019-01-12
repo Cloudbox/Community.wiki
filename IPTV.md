@@ -94,7 +94,7 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 
 ### Install:
 * Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community --tags telly`.
-* Restart your Plex Docker (docker stop plex && docker start plex).
+* Restart your Plex Docker (`docker stop plex && docker start plex`).
 
 ### Adding the DVR to Plex:
 * [All together now] The telly wiki covers [adding telly to Plex](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex) in great detail.
