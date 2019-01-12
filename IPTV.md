@@ -4,51 +4,89 @@ Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
 * For Iris: you'll need to contact them and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
 
-### Telly 1.0 (`telly`) or 1.1 (`tellydev`):
-* You'll need to trim down the available channels to a manageable number for our DVR of choice (420 or less).  There are paid and free ways to accomplish this.  See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit).
+### Telly 1.0 or 1.1:
+* You'll need to trim down the available channels to 420 or less for use with Plex.  There are paid and free ways to accomplish this.  See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit).  Telly 1.0 will soldier on with channel counts higher than 420, possibly leading to bad behavior in Plex.  Telly 1.1 will quit if your channel count is > 420 to prevent that bad behavior.
 * You'll then need to add reliable EPG data to your new filtered channels list.  You can use your provider's EPG or a paid service like IPTV-EPG (500 channels subscription recommended) to add the correct EPG data. Use your m3u from Xtreme Editor with IPTV-EPG if you subscribe to both.
 * For IPTV-EPG: you'll need to contact them and ask them to enable VPN access for you to be able to add it to your Cloudbox.
 * For IPTV-EPG: With telly 1.0, you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
 
-### Using `telly` tag from Cloudbox:
-
-> This tag installs telly version 1.0.  The most current telly config information can be found at the [telly wiki](https://github.com/tellytv/telly/wiki).
-
-* Download a copy (wget) of your IPTV-EPG .xml locally, like in `/opt/scripts/plex/myepg.xml`, so that you can load it quickly. You'll probably want to cron this task at some point.
-* Add your .m3u from IPTV-EPG into your Cloudbox `adv_settings.yml` telly section.
-* Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook cloudbox.yml --tags telly`.
-* Restart your Plex Docker (docker stop plex && docker start plex).
-
-### Using `tellydev` tag from Cloudbox community [RECOMMENDED]:
-
-> This tag installs telly version 1.1.  The most current telly config information can be found at the [telly wiki](https://github.com/tellytv/telly/wiki).
-
-* You'll need to trim down the available channels to a manageable number for our DVR of choice (420 or less for telly), so use something like Xtream Editor (you'll need to pay for Gold) to achieve this. Use the link to your m3u from your IPTV service here.  Telly 1.0 also has [built-in filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) you can use to accomplish this.  The telly wiki has [some details](https://github.com/tellytv/telly/wiki/Channel-number-limit).
-* You'll then need to add reliable EPG data to your new filtered channels list.  If your IPTV p[rovider gives you EPG [most do] and you enter the URL in the telly config, telly will republish the EPG with matching channel numbers, which makes the Plex setup easier later on.  
-* For IPTV-EPG: you'll need to contact them and ask them to enable VPN access for you to be able to add it to your Cloudbox.
-* For IPTV-EPG: you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
-* edit the community settings.yml:
+You choose the version of telly you want to install in telly.yml:
 ```
-tellydev:
-   streams: 1
-   provider_name: CloudTV
-   m3u_url: /opt/telly/file.m3u or URL2M3U
-   epg_url: /opt/telly/file.xml or URL2XML
-   filter: USA
+telly:
+  version: 1.1
 ```
-You must have `streams`, `m3u_url`, and `epg_url`.  You will need to define a filter, but that's beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering).
-* Install telly in your Cloudbox via the Community 'tellydev' tag. `sudo ansible-playbook community.yml --tags tellydev`.
-* The tag will install a basic config file in `/opt/tellydev/telly.config.json`.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
-* Restart your Plex Docker (docker stop plex && docker start plex).
+1.0, 1.1, and 1.5 are the available versions.  1.1 is recommended by telly team.
 
-### Using `telly2` tag from Cloudbox community [NOT RECOMMENDED]:
-> The `telly2` role in this Community repository installs 1.5, which is configured using a web interface and is an early unsupported alpha.  Almost nothing above applies to 1.5 and there is no documentation currently available for 1.5.  
+### telly 1.0:
+
+The telly config file contains all the available telly settings; you will not need to change most of these:
+```
+telly10:
+  TELLY_FILTER_REGEX_MODE: true
+  TELLY_FILTER_REGEX: "USA"
+  TELLY_IPTV_PLAYLIST: "M3U_URL"
+  TELLY_LOG_LEVEL: "Info"
+  TELLY_LOG_REQUESTS: false
+  TELLY_IPTV_DIRECT: false
+  TELLY_IPTV_STARTING_CHANNEL: "10000"
+  TELLY_IPTV_STREAMS: "1"
+  TELLY_DISCOVERY_DEVICE_ID: "12345678"
+  TELLY_DISCOVERY_DEVICE_FRIENDLY_NAME: "telly"
+  TELLY_DISCOVERY_DEVICE_AUTH: "telly123"
+  TELLY_DISCOVERY_DEVICE_MANUFACTURER: "Silicondust"
+  TELLY_DISCOVERY_DEVICE_MODEL_NUMBER: "HDTC-2US"
+  TELLY_DISCOVERY_DEVICE_FIRMWARE_NAME: "hdhomeruntc_atsc"
+  TELLY_DISCOVERY_DEVICE_FIRMWARE_VERSION: "20150826"
+  TELLY_DISCOVERY_SSDP: true
+```
+The only ones you will likely need to change are:
+```
+  TELLY_FILTER_REGEX_MODE: true
+  TELLY_FILTER_REGEX: "USA"
+  TELLY_IPTV_PLAYLIST: "http://iptv.server:80/get.php?username=USERNAME&password=PASSWORD&type=m3u_plus&output=ts"
+  TELLY_IPTV_STREAMS: "1"
+```
+ * `TELLY_FILTER_REGEX` is the regular expression applied to each channel in the M3U
+ * `TELLY_FILTER_REGEX_MODE` controls the behavior of the regex; if `true` it's inclusive, if `false` [or missing] it's exclusive.
+ * `TELLY_IPTV_PLAYLIST` is a link or path to your m3u playlist.
+ * `TELLY_IPTV_STREAMS` is the number of connections you want to use [some IPTV providers offer more than one]
+
+See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
+
+If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and loading the file rather than the URL in telly.
+
+Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
+
+### telly 1.1:
+
+Settings:
+```
+telly11:
+  streams: 1
+  provider_name: CloudTV
+  m3u_url: http://iptv.server:80/get.php?username=USERNAME&password=PASSWORD&type=m3u_plus&output=ts
+  epg_url: http://iptv.server:80/xmltv.php?username=USERNAME&password=PASSWORD
+  filter: USA
+```
+
+Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.
+
+There are more settings available in the config file; all will be at their defaults except for the three above.  You can change settings by editing the config file and restarting the container.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
+
+`filter` is a regex as in 1.0, but it is always inclusive.  Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering).
+
+### telly 1.5 [NOT RECOMMENDED]:
+telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
+
+### Install:
+* Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community --tags telly`.
+* Restart your Plex Docker (docker stop plex && docker start plex).
 
 ### Adding the DVR to Plex:
 * [All together now] The telly wiki covers [adding telly to Plex](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex) in great detail.
-* Open Plex Web, go to Settings, Server, Live TV & DVR and use `telly:6077` (1.0) or `tellydev:6077` (1.1) as your `HDHOMERUN DEVICE ADDRESS`. Hit Connect once, then "Continue".
-* The best option for country / region is probably UK and SKY HD for Iris. This has 95% of the channels you get with an Iris sub.  Unless you're using Plex' EPG, this setting doesn't really matter.
-* for telly 1.0, add the EPG data from `/scripts/plex/myepg.xml` you saved previously, then fixes any errors as you go through the wizard. Add any missing guide data in the channel mapper.
-* for telly 1.1, enter `http://tellydev:6077/epg.xml` for the EPG.  All the channels will auto-match.
+* Open Plex Web, go to Settings, Server, Live TV & DVR.  If the telly DVR doesn't show up automatically, enter `telly:6077` as your `HDHOMERUN DEVICE ADDRESS`, hit Connect once, then "Continue".
+* Choose a region.  Unless you're using Plex' EPG, this setting doesn't really matter.
+* for telly 1.0, add the EPG URL or path, then fix any errors as you go through the wizard. Add any missing guide data in the channel mapper.
+* for telly 1.1, enter `http://telly:6077/epg.xml` for the EPG.  All the channels will auto-match.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
