@@ -1,7 +1,7 @@
 Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 
 ### Any IPTV proxy:
-* Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).
+* Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
 * For Iris: you'll need to contact them and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
 
 ### Telly 1.0 (`telly`) or 1.1 (`tellydev`):
@@ -52,4 +52,3 @@ You must have `streams`, `m3u_url`, and `epg_url`.  You will need to define a fi
 * for telly 1.1, enter `http://tellydev:6077/epg.xml` for the EPG.  All the channels will auto-match.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
-
