@@ -13,6 +13,7 @@ Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 * For IPTV-EPG: With telly 1.0, you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
 
 Before running the `telly` tag, you'll need to copy `telly.yml.sample` to `telly.yml`: 
+
   `cp telly.yml.sample telly.yml`
 
 You choose the version of telly you want to install in telly.yml:
