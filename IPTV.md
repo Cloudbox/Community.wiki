@@ -16,7 +16,7 @@ Before running the `telly` tag, you'll need to copy `telly.yml.sample` to `telly
 
   `cp telly.yml.sample telly.yml`
 
-You choose the version of telly you want to install in telly.yml:
+You specify the version of telly you want to install in telly.yml:
 ```
 telly:
   version: 1.1
@@ -35,7 +35,7 @@ telly11:
   filter: USA
 ```
 
-Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.  Once that config file is created, you can adjust settings by editing that file and restarting the container.  The values here are used in creating that initial config file.
+Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.  Once that config file is created, you can adjust settings by editing that file and restarting the container.  The values here are used in creating that initial config file.  If the file exists when you run this tag, the settings here WILL NOT override the existing ones in the config file.  When you change settings here, delete the existing config file before rerunning the tag.
 
 There are more settings available in the config file; all will be at their defaults except for the four above.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
 
@@ -47,7 +47,7 @@ There are more settings available in the config file; all will be at their defau
 
 Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
 
-### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
+### NOTE: THIS FILTER WILL ALMOST CERTAINLY NEED TO BE CHANGED FROM THE DEFAULT BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 ### telly 1.0 [NOT RECOMMENDED]:
 
@@ -108,3 +108,9 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 * for telly 1.1, enter `http://telly:6077/epg.xml` for the EPG.  All the channels will auto-match.  Channels that are disabled have no EPG and will not be usable with Plex.  Leave them disabled.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
+
+### Troubleshooting:
+
+If you can add the telly DVR to Plex, then telly is running.  If you can add it and there are no channels, that is almost certainly a filtering problem.  Typically, telly has read the m3u, then applied the filter which filtered everything OUT.  This can also happen when telly cannot find or read its config file, but that's unlikely in the controlled environment of Cloudbox.  The [telly wiki](https://github.com/tellytv/telly/wiki) has a page that describes how you can know if that is the case.
+
+If you cannot add telly to Plex, then telly isn't running; a common cause is a channel list > 420 channels.  Telly 1.1 will quit when your channel list is too big.
