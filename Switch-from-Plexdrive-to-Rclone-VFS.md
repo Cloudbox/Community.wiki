@@ -75,14 +75,9 @@ WantedBy=default.target
 [Unit]
 Description=vfs-warmup
 After=rclone.service
-# This just simple does a complete walk of the file system to load the directory s$# into the dir-cache If your distro is using systemd 236 or later, replace ExecSta$# these lines: ExecStart=/usr/bin/find /gmedia
-# StandardOutput=file:/home/felix/logs/gmedia-find.txt
-#
+
 [Service]
 Type=oneshot
-#ExecStart=/usr/bin/find /mnt/rclone StandardOutput=file:/home/seed/rclome-find.tx$#ExecStart=/bin/sh -c "/usr/bin/find /gmedia > /home/felix/logs/gmedia-find.txt 2>$# This service shall be considered active after start
-#
-# You can also change to the rc command as well
 ExecStartPre=/bin/sleep 10
 ExecStart=/usr/bin/rclone --config /home/seed/.config/rclone/rclone.conf rc --rc-addr=localhost:5531 vfs/refresh recursive=true --log-file=/home/seed/logs/vfs-warmup.log
 RemainAfterExit=yes
@@ -90,7 +85,6 @@ User=seed
 Group=seed
 
 [Install]
-# Components of this application should be started at boot time
 WantedBy=default.target
 ```
 5. `sudo systemctl enable vfs-warmup.service`
