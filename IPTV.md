@@ -23,6 +23,32 @@ telly:
 ```
 1.0, 1.1, and 1.5 are the available versions.  1.1 is recommended by telly team.
 
+### telly 1.1 [RECOMMENDED]:
+
+Settings:
+```
+telly11:
+  streams: 1
+  provider_name: CloudTV
+  m3u_url: http://iptv.server:80/get.php?username=USERNAME&password=PASSWORD&type=m3u_plus&output=ts
+  epg_url: http://iptv.server:80/xmltv.php?username=USERNAME&password=PASSWORD
+  filter: USA
+```
+
+Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.  Once that config file is created, you can adjust settings by editing that file and restarting the container.  The values here are used in creating that initial config file.
+
+There are more settings available in the config file; all will be at their defaults except for the four above.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
+
+ * `streams` is the number of connections you want to use [some IPTV providers offer more than one]
+ * `provider_name` is the name of your IPTV provider, and is used only cosmetically.
+ * `m3u_url` is a link or path to your m3u playlist
+ * `epg_url` is a link or path to your egg xml file
+ * `filter` is a regex as in 1.0, but it is always inclusive.
+
+Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
+
+### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
+
 ### telly 1.0 [NOT RECOMMENDED]:
 
 The `telly.yml` config file contains all the available telly settings; you will not need to change most of these:
@@ -66,32 +92,6 @@ With telly 1.0, if you want to adjust settings you will need to change them here
 If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and configuring telly to access the file rather than the URL.  Remember that in this case the path needs to be internal to the docker container.
 
 Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
-
-### telly 1.1 [RECOMMENDED]:
-
-Settings:
-```
-telly11:
-  streams: 1
-  provider_name: CloudTV
-  m3u_url: http://iptv.server:80/get.php?username=USERNAME&password=PASSWORD&type=m3u_plus&output=ts
-  epg_url: http://iptv.server:80/xmltv.php?username=USERNAME&password=PASSWORD
-  filter: USA
-```
-
-Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.json`.  Once that config file is created, you can adjust settings by editing that file and restarting the container.  The values here are used in creating that initial config file.
-
-There are more settings available in the config file; all will be at their defaults except for the four above.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
-
- * `streams` is the number of connections you want to use [some IPTV providers offer more than one]
- * `provider_name` is the name of your IPTV provider, and is used only cosmetically.
- * `m3u_url` is a link or path to your m3u playlist
- * `epg_url` is a link or path to your egg xml file
- * `filter` is a regex as in 1.0, but it is always inclusive.
-
-Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
-
-### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 ### telly 1.5 [NOT RECOMMENDED]:
 telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
