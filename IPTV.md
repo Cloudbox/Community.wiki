@@ -63,7 +63,7 @@ See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
 
 With telly 1.0, if you want to adjust settings you will need to change them here and then re-run the role to recreate the docker container.
 
-If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and loading the file rather than the URL in telly.
+If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and configuring telly to access the file rather than the URL.  Remember that in this case the path needs to be internal to the docker container.
 
 Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
 
