@@ -59,6 +59,8 @@ The only ones you will likely need to change are:
 
 See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
 
+### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY.  IF YOU ADD TELLY TO PLEX AND SEE NO CHANNELS, WHAT'S PROBABLY HAPPENING IS THAT THIS FILTER IS FILTERING EVERYTHING OUT.
+
 With telly 1.0, if you want to adjust settings you will need to change them here and then re-run the role to recreate the docker container.
 
 If your IPTV provider's channel list is pretty static, you may want to consider downloading a copy of the m3u for faster access and loading the file rather than the URL in telly.
@@ -87,7 +89,9 @@ There are more settings available in the config file; all will be at their defau
  * `epg_url` is a link or path to your egg xml file
  * `filter` is a regex as in 1.0, but it is always inclusive.
 
-Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering).
+Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
+
+NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 ### telly 1.5 [NOT RECOMMENDED]:
 telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
@@ -100,7 +104,7 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 * [All together now] The telly wiki covers [adding telly to Plex](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex) in great detail.
 * Open Plex Web, go to Settings, Server, Live TV & DVR.  If the telly DVR doesn't show up automatically, enter `telly:6077` as your `HDHOMERUN DEVICE ADDRESS`, hit Connect once, then "Continue".
 * Choose a region.  Unless you're using Plex' EPG, this setting doesn't really matter.
-* for telly 1.0, add the EPG URL or path, then fix any errors as you go through the wizard. Add any missing guide data in the channel mapper.
-* for telly 1.1, enter `http://telly:6077/epg.xml` for the EPG.  All the channels will auto-match.
+* for telly 1.0, add the EPG URL or path, then fix any errors as you go through the wizard. Add any missing guide data in the channel mapper. Plex will not let you save a DVR with duplicate channels, so take this slowly and ensure there are no dupes.  Plex will tell you that there is a dupe, but will not identify it.
+* for telly 1.1, enter `http://telly:6077/epg.xml` for the EPG.  All the channels will auto-match.  Channels that are disabled have no EPG and will not be usable with Plex.  Leave them disabled.
 * Hit save.
 * Wait for Plex to load your guide, enjoy DVR via Plex.
