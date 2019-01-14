@@ -32,7 +32,7 @@ Requires=network-online.target
 After=network-online.target
 
 [Service]
-Type=simple
+Type=notify
 User=seed
 Group=seed
 ExecStart=/usr/bin/rclone mount \
