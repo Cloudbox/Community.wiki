@@ -59,7 +59,7 @@ The only ones you will likely need to change are:
 
 See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
 
-### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY.  IF YOU ADD TELLY TO PLEX AND SEE NO CHANNELS, WHAT'S PROBABLY HAPPENING IS THAT THIS FILTER IS FILTERING EVERYTHING OUT.
+### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 With telly 1.0, if you want to adjust settings you will need to change them here and then re-run the role to recreate the docker container.
 
