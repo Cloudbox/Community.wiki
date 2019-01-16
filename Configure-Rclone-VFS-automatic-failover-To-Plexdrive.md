@@ -14,13 +14,17 @@ The script below will check every second if a control file exists within /mnt/rc
 ### Amendments to Rclone VFS & MergerFS
 You need to make a few amendments to the defaults of RcloneVFS & Mergerfs.
 
-`sudo nano /etc/systemd/system/mnt-unionfs.mount`
+1) `sudo nano /etc/systemd/system/mnt-unionfs.mount`  
+Locate the following "xattr=nosys" and change it to "xattr=passthrough". This is required as the file that needs to be modified is a xattr file.
 
-Locate the following "xattr=nosys" and change it to "xattr=passthrough"
+2) `sudo nano /etc/systemd/system/mnt-unionfs.mount`  
+Locate the following "Requires=rclone.service" and remove this line completely. This is required otherwise when restarting the rclone service via the script it will cause the mount to restart also.
+
+
 
 
 ### Create script
-Create the following
+Create the following  
 `nano /opt/scripts/rclone/mergerfsmonitor.sh`
 ```
 #!/usr/bin/env bash
@@ -58,12 +62,12 @@ do
 done
 ```
 
-And make it executable.
+And make it executable.  
 `sudo chmod +x /opt/scripts/rclone/mergerfsmonitor.sh`
 
 ### Create Service File
 
-Create the following
+Create the following  
 `sudo nano /etc/systemd/system/mergerfsmonitor.service`
 
 ```
@@ -84,8 +88,8 @@ ExecStart=/bin/bash /opt/scripts/rclone/mergerfsmonitor.sh
 WantedBy=default.target
 ```
 
-Set the service to start on boot.
+Set the service to start on boot.  
 `sudo systemctl enable mergerfsmonitor`
 
-Start the service.
+Start the service.  
 `sudo systemctl start mergerfsmonitor`
