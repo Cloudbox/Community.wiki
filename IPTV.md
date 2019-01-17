@@ -45,6 +45,8 @@ There are more settings available in the config file; all will be at their defau
  * `epg_url` is a link or path to your egg xml file
  * `filter` is a regex as in 1.0, but it is always inclusive.
 
+The filter cannot be empty.
+
 Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
 
 ### NOTE: THIS FILTER WILL ALMOST CERTAINLY NEED TO BE CHANGED FROM THE DEFAULT BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
