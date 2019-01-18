@@ -11,8 +11,8 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[AMZN Release Method]]
 - [[Hardlinking Guide]]
 - [[Quality Release Groups]]
-- [[Simple Renaming]]
 - [[Silent's Naming Convention]]
+- [[Simple Renaming]]
 - [[Trakt Lists]]
 ## **Apps**
 - [[Beets]]
