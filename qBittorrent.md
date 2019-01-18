@@ -28,6 +28,6 @@ Now go to `Options` -> `Downloads` and set the following:
 - Additionally you can set monitored folder to: `/downloads/torrents/qbittorrent/watched/`
 ![Hard Disk Section Screenshot](https://i.imgur.com/S7U1XrB.png)
 
-To extract torrents that are using rar files. Enable "Run external program on torrent completion" and paste this into the box: `/usr/bin/unrar x -r "%F/." "%F/"`
+To extract torrents that are in rar format. Go to `Options` -> `Downloads` and tick `Run external program on torrent completion` and paste this into the box: `/usr/bin/unrar x -r "%F/." "%F/"`
 
 Side note: if you're using private trackers only, then you might want to go to `Options` -> `BittTorrent` and uncheck everything in Privacy section.
