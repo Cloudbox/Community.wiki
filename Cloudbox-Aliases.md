@@ -20,8 +20,8 @@ cloudbox-list() {
   cd -;
 }
 cloudbox-update() {
-  curl -s https://cloudbox.works/dep.sh | sudo -H sh; 
-  curl -s https://cloudbox.works/repo.sh | bash;
+  curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh; 
+  curl -s https://cloudbox.works/scripts/repo.sh | bash;
   cd ~/cloudbox/;
   sudo ansible-playbook cloudbox.yml --tags cloudbox;
   cd -;
@@ -50,8 +50,8 @@ cloudbox-list() {
   cd -;
 }
 cloudbox-update() {
-  curl -s https://cloudbox.works/dep.sh | sudo -H sh; 
-  curl -s https://cloudbox.works/repo.sh | bash;
+  curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh; 
+  curl -s https://cloudbox.works/scripts/repo.sh | bash;
   cd ~/cloudbox/;
   sudo ansible-playbook cloudbox.yml --tags cloudbox;
   cd -;
