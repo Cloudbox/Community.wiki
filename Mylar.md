@@ -21,6 +21,8 @@ It's highly unlikely your mylar install is up to date. Press the Update link on 
 5. Uncheck enforce permissions
 6. _Optional_: Enable Series-Annual Integration
 7. Save and then restart the app
+
+> If you enable to OPDS server, DO NOT ENABLE `OPDS Fetch MetaInfo`. It queries the file system.
 ### Download settings
 (These instructions are for NZBGet. Adapt for other Download Apps)
 #### Configure NZBGet
