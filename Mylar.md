@@ -10,12 +10,50 @@ To install Mylar, enter the following commands:
 
 Access Mylar at https://mylar.yourdomain.com
 
-1. It's highly unlikely your mylar install is up to date. Press the Update link on the dialog in the bottom right hand corner. Mylar will update and then restart.
-2. By default, Mylar doesn't enforce a login. Click the **Gear Icon** to get to the Settings, then the **Web Interface** tab
-3. Enable some authentication. Add a username and password and set your preferred login method.
-4. Make sure `Launch Browser on startup` is disabled.
-5. You'll need a [ComicVine API](https://comicvine.gamespot.com/api/) Key for Mylar to be useful. [Create an account](https://comicvine.gamespot.com/login-signup/), and your key will be at [the top of this page](https://comicvine.gamespot.com/api/).
-6. Set the Comic Location path to `/comics`. It will already be mounted.
-7. Uncheck enforce permissions
-8. _Optional_: Enable Series-Annual Integration
-9. Save and then restart the app
+It's highly unlikely your mylar install is up to date. Press the Update link on the dialog in the bottom right hand corner. Mylar will update and then restart.
+
+## Settings
+### Web Interface
+1. Enable some authentication. Add a username and password and set your preferred login method.
+2. Make sure `Launch Browser on startup` is disabled.
+3. You'll need a [ComicVine API](https://comicvine.gamespot.com/api/) Key for Mylar to be useful. [Create an account](https://comicvine.gamespot.com/login-signup/), and your key will be at [the top of this page](https://comicvine.gamespot.com/api/).
+4. Set the Comic Location path to `/comics`. It will already be mounted.
+5. Uncheck enforce permissions
+6. _Optional_: Enable Series-Annual Integration
+7. Save and then restart the app
+### Download settings
+(These instructions are for NZBGet. Adapt for other Download Apps)
+#### Configure NZBGet
+1. Log into https://nzbget._youdomain_.com
+1. Go to Settings > Categories
+1. Scroll to bottom, click `Add Another Category`
+1. Name it `mylar`
+#### Configure Mylar
+1. Set Usenet client to NZBGet
+1. Fill in the server stuff like it would be in sonarr / radarr / etc
+1. Set values:
+   1. Host: `nzbget`
+   1. Port: `6789`
+   1. Username:  [[Your NZBGet Username|Install: NZBGet#security]]
+   1. Password:  [[Your NZBGet Password|Install: NZBGet#security]]
+   1. Category: `mylar`
+   1. Use SSL: `No`
+   1. NZBGet Download Directory: `/downloads`
+   1. Enable Completed Download Handling: `X`
+### Search Providers
+1. Click Add Indexer (`+`).
+
+1. Select "Newznab".
+1. Add the following:
+   1. Use Newznab: Enabled
+   1. NewzNab Name: NZBHydra2
+   1. NewzNab Host: `http://nzbhydra2:5076`
+   1. Verify SSL: Disabled
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#4-api-key]]
+   1. Enabled: Enabled
+
+### Quality and Post Processing
+1. Enable Failed Download Handling: Enabled
+1. Enable Automatic-Retry for Failed Downloads: Enabled
+1. Enable Post-Processing: Enable
+1. When Post-Processing `move` the files
