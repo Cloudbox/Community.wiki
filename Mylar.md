@@ -40,7 +40,7 @@ It's highly unlikely your mylar install is up to date. Press the Update link on 
    1. Password:  [[Your NZBGet Password|Install: NZBGet#security]]
    1. Category: `mylar`
    1. Use SSL: `No`
-   1. NZBGet Download Directory: `/downloads`
+   1. NZBGet Download Directory: Leave Blank
    1. Enable Completed Download Handling: `X`
 ### Search Providers
 1. Click Add Indexer (`+`).
