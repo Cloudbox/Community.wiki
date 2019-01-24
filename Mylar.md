@@ -45,15 +45,21 @@ It's highly unlikely your mylar install is up to date. Press the Update link on 
 
 1. Select "Newznab".
 1. Add the following:
-   1. Use Newznab: Enabled
+   1. Use Newznab: `X`
    1. NewzNab Name: NZBHydra2
    1. NewzNab Host: `http://nzbhydra2:5076`
    1. Verify SSL: Disabled
    1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#4-api-key]]
-   1. Enabled: Enabled
+   1. Enabled: `X`
 
 ### Quality and Post Processing
-1. Enable Failed Download Handling: Enabled
-1. Enable Automatic-Retry for Failed Downloads: Enabled
-1. Enable Post-Processing: Enable
+1. Enable Failed Download Handling: `X`
+1. Enable Automatic-Retry for Failed Downloads: `X`
+1. Enable Post-Processing: `X`
 1. When Post-Processing `move` the files
+
+### Advanced Settings
+> These settings are up to the user
+1. Rename Files: `X`
+1. Folder Format: `$Series ($Year)` _(My recommendation)_
+1. File Format: `$Series $Annual $Issue ($Year)` _(My recommendation)_
