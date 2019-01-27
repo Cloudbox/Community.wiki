@@ -31,6 +31,8 @@ If you have an **existing** rclone vfs setup from my _previous_ guide follow the
 
 `sudo systemctl disable unionfs.service`
 
+`sudo rm -r /mnt/unionfs`
+
 `sudo nano /etc/systemd/system/docker.service.d/override.conf`
 
 You'll see something like this...
