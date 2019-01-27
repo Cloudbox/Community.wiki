@@ -15,9 +15,9 @@ If you have an **existing** rclone vfs setup from my _previous_ guide follow the
 
 `sudo systemctl disable rclone.service`
 
-`sudo rm -r /mnt/rclone`
-
 `sudo rm -r /etc/systemd/system/rclone.service`
+
+`sudo rm -r /mnt/rclone`
 
 `sudo systemctl stop vfs-warmup.service`
 
@@ -26,6 +26,9 @@ If you have an **existing** rclone vfs setup from my _previous_ guide follow the
 `sudo rm -r /etc/systemd/system/vfs-warmup.service`
 
 ***
+`sudo systemctl stop plexdrive.service`
+
+`sudo systemctl disable plexdrive.service`
 
 `sudo systemctl stop unionfs.service`
 
