@@ -4,7 +4,7 @@ Example user crontab for cloudbox users.
 
 ```
 @daily /opt/python-plexlibrary/plexlibrary.sh
-0 7 * * 7 sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' -vvvvv  >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+0 7 * * 7 sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' -v  >> '/home/seed/logs/cloudbox_backup.log' 2>&1
 @daily curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null && cd ~/cloudbox
 * * * * * /opt/scripts/nzbget/cleanup.sh
 0 10 * * * /opt/scripts/plex/optimize.sh
