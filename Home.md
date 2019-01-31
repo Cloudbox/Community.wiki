@@ -15,6 +15,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Simple Renaming]]
 - [[Trakt Lists]]
 ## **Apps**
+- [[***arrX (Sonarr Radarr Bazarr)]]
 - [[Beets]]
 - [[Bookstack]]
 - [[Bitwarden]]
@@ -30,7 +31,6 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[MyJDownloader]]
 - [[NZBGet]]
 - [[qBittorrent]]
-- [[SonarrX]]
 - [[Varken]]
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
