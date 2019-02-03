@@ -1,3 +1,7 @@
+
+Update: this is now obsolete, use the one in main repo instead. 
+
+
 ## **Switch from Plexdrive to Rclone VFS**
 
 **Credits: Enomoz for `rclone.service` options, Horjulf for all his rclone testing, thvmh for `vfs-warmup.service`**
