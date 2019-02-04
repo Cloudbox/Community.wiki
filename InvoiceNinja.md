@@ -42,3 +42,5 @@ Make the following changes on the setup page:
 
 * Go back to the Invoice Ninja website, refresh the browser.
 * Log back in and the error message is gone. You can begin to use Invoice Ninja now.
+
+Cron: It is set to send invoices and reminders daily at 8am server time. There are logs in the /opt/invoiceninja/logs/cron directory.
