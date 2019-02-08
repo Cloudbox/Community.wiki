@@ -100,7 +100,6 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 
 ### Install:
 * Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community.yml --tags telly`.
-* Restart your Plex Docker (`docker stop plex && docker start plex`).
 
 ### Adding the DVR to Plex:
 * [All together now] The telly wiki covers [adding telly to Plex](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex) in great detail.
@@ -116,3 +115,5 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 If you can add the telly DVR to Plex, then telly is running.  If you can add it and there are no channels, that is almost certainly a filtering problem.  Typically, telly has read the m3u, then applied the filter which filtered everything OUT.  This can also happen when telly cannot find or read its config file, but that's unlikely in the controlled environment of Cloudbox.  The [telly wiki](https://github.com/tellytv/telly/wiki) has a page that describes how you can know if that is the case.
 
 If you cannot add telly to Plex, then telly isn't running; a common cause is a channel list > 420 channels.  Telly 1.1 will quit when your channel list is too big.
+
+If you make changes to your telly config [channel list, etc], those changes may not be picked up by Plex until the Plex docker is restarted (`docker stop plex && docker start plex`).
