@@ -1,15 +1,4 @@
-**THIS IS AN UNOFFICIAL GUIDE**
-
-CLOUDBOX WILL HAVE A SOLUTION SOON ENOUGH. 
-
-**WAIT FOR THIS** INSTEAD OF USING THIS GUIDE.
-***
-
-For any noobs, **DO NOT** attempt to use this guide.
-
-**THIS IS NOT FOR THE FAINT OF HEART.**
-
-**WAIT for desimaniac's official changes. YOU HAVE BEEN WARNED!!!**
+### **Cloudbox has a official and better method in `master` branch now. See Announcement #18 in the Cloudbox discord.**
 
 ***
 ## Stop all dockers...
