@@ -16,6 +16,8 @@ Before running the `telly` tag, you'll need to copy `telly.yml.sample` to `telly
 
   `cp telly.yml.sample telly.yml`
 
+[You'll find this file in the root of the community repository]
+
 You specify the version of telly you want to install in telly.yml:
 ```
 telly:
