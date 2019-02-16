@@ -3,6 +3,33 @@
 Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 ---
+# Install Guides
+
+## **Apps**
+- [[***arrX (Sonarr Radarr Bazarr)]]
+- [[Beets]]
+- [[Bookstack]]
+- [[Bitwarden]]
+- [[Calibre-RDP and Calibre-WEB]]
+- [[Cloudplow]]
+- [[Deluge]]
+- [[Funkwhale]]
+- [[Goplaxt]]
+- [[Heimdall]]
+- [[IPTV]]
+- [[InvoiceNinja]]
+- [[Mediabutler]]
+- [[Mellow Discord Bot]]
+- [[MyJDownloader]]
+- [[NZBGet]]
+- [[qBittorrent]]
+- [[Varken]]
+
+## **Cloudbox Wiki Drafts for review**
+- [[Radarr 4K]]
+
+# Misc Guides
+
 ## **Plex**
 - [[Custom python plexlibrary libraries]]
 - [[Speed up Plex]]
@@ -14,27 +41,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Silent's Naming Convention]]
 - [[Simple Renaming]]
 - [[Trakt Lists]]
-## **Apps**
-- [[***arrX (Sonarr Radarr Bazarr)]]
-- [[Beets]]
-- [[Bookstack]]
-- [[Bitwarden]]
-- [[Calibre-RDP and Calibre-WEB]]
-- [[Cloudplow]]
-- [[Deluge]]
-- [[Funkwhale]]
-- [[Goplaxt]]
-- [[IPTV]]
-- [[InvoiceNinja]]
-- [[Mediabutler]]
-- [[Mellow Discord Bot]]
-- [[MyJDownloader]]
-- [[NZBGet]]
-- [[qBittorrent]]
-- [[Varken]]
+
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
-## **Cloudbox Wiki Drafts for review**
-- [[Radarr 4K]]
-
