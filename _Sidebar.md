@@ -1,14 +1,5 @@
-## **Plex**
-- [[Custom python plexlibrary libraries]]
-- [[Speed up Plex]]
-- [[Tautulli Custom Scripts]]
-## **Downloading**
-- [[AMZN Release Method]]
-- [[Hardlinking Guide]]
-- [[Quality Release Groups]]
-- [[Silent's Naming Convention]]
-- [[Simple Renaming]]
-- [[Trakt Lists]]
+# Install Guides
+
 ## **Apps**
 - [[***arrX (Sonarr Radarr Bazarr)]]
 - [[Beets]]
@@ -27,6 +18,21 @@
 - [[NZBGet]]
 - [[qBittorrent]]
 - [[Varken]]
+
+# Misc Guides
+
+## **Plex**
+- [[Custom python plexlibrary libraries]]
+- [[Speed up Plex]]
+- [[Tautulli Custom Scripts]]
+## **Downloading**
+- [[AMZN Release Method]]
+- [[Hardlinking Guide]]
+- [[Quality Release Groups]]
+- [[Silent's Naming Convention]]
+- [[Simple Renaming]]
+- [[Trakt Lists]]
+
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
