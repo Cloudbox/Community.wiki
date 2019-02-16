@@ -19,6 +19,9 @@
 - [[qBittorrent]]
 - [[Varken]]
 
+## **Cloudbox Wiki Drafts for review**
+- [[Radarr 4K]]
+
 # Misc Guides
 
 ## **Plex**
@@ -36,5 +39,3 @@
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
 - [[User crontab example]]
-## **Cloudbox Wiki Drafts for review**
-- [[Radarr 4K]]
