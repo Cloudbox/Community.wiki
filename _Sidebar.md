@@ -1,3 +1,5 @@
+# [[Home]]
+
 # Install Guides
 
 ## **Apps**
