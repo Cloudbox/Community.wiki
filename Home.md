@@ -15,7 +15,6 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Deluge]]
 - [[Funkwhale]]
 - [[Goplaxt]]
-- [[Heimdall]]
 - [[IPTV]]
 - [[InvoiceNinja]]
 - [[Mediabutler]]
