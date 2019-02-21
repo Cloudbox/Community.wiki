@@ -10,7 +10,6 @@
 - [[Deluge]]
 - [[Funkwhale]]
 - [[Goplaxt]]
-- [[Heimdall]]
 - [[IPTV]]
 - [[InvoiceNinja]]
 - [[Mediabutler]]
