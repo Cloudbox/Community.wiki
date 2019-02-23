@@ -5,8 +5,8 @@
 ## **Apps**
 - [[***arrX (Sonarr Radarr Bazarr)]]
 - [[Beets]]
-- [[Bookstack]]
 - [[Bitwarden]]
+- [[Bookstack]]
 - [[Calibre-RDP and Calibre-WEB]]
 - [[Cloudplow]]
 - [[Deluge]]
@@ -18,8 +18,9 @@
 - [[Mellow Discord Bot]]
 - [[MyJDownloader]]
 - [[NZBGet]]
-- [[qBittorrent]]
 - [[Varken]]
+- [[Wordpress]]
+- [[qBittorrent]]
 
 ## **Cloudbox Wiki Drafts for review**
 - [[Radarr 4K]]
