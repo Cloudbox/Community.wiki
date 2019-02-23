@@ -1,4 +1,4 @@
-# Wordpress
+# Wordpress Installation
 1. Edit the `~/community/settings.yml` and add:
 ```
 wordpress:
