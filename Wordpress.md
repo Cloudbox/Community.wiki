@@ -1,5 +1,5 @@
 #Wordpress
-1. Edit the `settings.yml` and add:
+1. Edit the `~/community/settings.yml` and add:
 ```
 wordpress:
    subdomain: wordpress
