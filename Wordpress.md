@@ -1,4 +1,4 @@
-#Wordpress
+# Wordpress
 1. Edit the `~/community/settings.yml` and add:
 ```
 wordpress:
