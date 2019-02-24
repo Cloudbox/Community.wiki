@@ -25,9 +25,6 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Wordpress]]
 - [[qBittorrent]]
 
-## **Cloudbox Wiki Drafts for review**
-- [[Radarr 4K]]
-
 # Misc Guides
 
 ## **Plex**
