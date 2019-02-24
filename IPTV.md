@@ -4,7 +4,7 @@ Summarising the steps taken to enable IPTV in Plex via the built in DVR:
 
 ### Any IPTV proxy [telly, xteve, etc.]:
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
-* You'll probably need to contact your provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.
+* You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.  To check if you need to do this, log into your server via SSH and try to retrieve your M3U file: `curl -fLv -o test.m3u <YOUR M3U URL>`.  If the transcript that will show up shows an error of some kind rather than downloading an M3U, chances are you need your provider to enable VPN.
 
 ### Telly 1.0 or 1.1:
 * You'll need to trim down the available channels to 420 or less for use with Plex.  There are paid and free ways to accomplish this.  See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit).  Telly 1.0 will soldier on with channel counts higher than 420, possibly leading to bad behavior in Plex.  Telly 1.1 will quit if your channel count is > 420 to prevent that bad behavior.
