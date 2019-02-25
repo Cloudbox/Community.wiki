@@ -45,7 +45,7 @@ There are more settings available in the config file; all will be at their defau
  * `streams` is the number of connections you want to use [some IPTV providers offer more than one]
  * `provider_name` is the name of your IPTV provider, and is used only cosmetically.
  * `m3u_url` is a link or path to your m3u playlist
- * `epg_url` is a link or path to your egg xml file
+ * `epg_url` is a link or path to your epg xml file
  * `filter` is a regex as in 1.0, but it is always inclusive.
 
 The filter cannot be empty.
@@ -103,6 +103,7 @@ telly 1.5 is configured using a web interface and is an early unsupported alpha.
 
 ### Install:
 * Install telly in your Cloudbox via the 'telly' tag. `sudo ansible-playbook community.yml --tags telly`.
+That command must be run in the `community` directory.
 
 ### Adding the DVR to Plex:
 * [All together now] The telly wiki covers [adding telly to Plex](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex) in great detail.
