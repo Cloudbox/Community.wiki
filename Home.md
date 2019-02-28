@@ -6,7 +6,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 # Install Guides
 
 ## **Apps**
-- [[***arrX (Sonarr | Radarr | Bazarr)]]
+- [[***arrX (Sonarr / Radarr / Bazarr)]]
 - [[Beets]]
 - [[Bitwarden]]
 - [[Bookstack]]
