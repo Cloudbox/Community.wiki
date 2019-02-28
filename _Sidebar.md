@@ -3,7 +3,7 @@
 # Install Guides
 
 ## **Apps**
-- [[***arrX (Sonarr Radarr Bazarr)]]
+- [[***arrX (Sonarr / Radarr / Bazarr)]]
 - [[Beets]]
 - [[Bitwarden]]
 - [[Bookstack]]
