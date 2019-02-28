@@ -18,9 +18,9 @@
 - [[Mellow Discord Bot]]
 - [[MyJDownloader]]
 - [[NZBGet]]
+- [[qBittorrent]]
 - [[Varken]]
 - [[Wordpress]]
-- [[qBittorrent]]
 
 # Misc Guides
 
