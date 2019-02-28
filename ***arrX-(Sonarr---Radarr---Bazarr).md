@@ -1,4 +1,4 @@
-# Create multiple (Sonarr | Radarr | Bazarr) roles
+# Create multiple (Sonarr / Radarr / Bazarr) roles
 
 NOTE: the names have to be compliant with both domain names and docker names, so no funny business. Do not use anything but a-z and 0-9, no spaces, no commas, no colons, no dash, no exclamation marks, no nothing!
 
