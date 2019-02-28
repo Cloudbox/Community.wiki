@@ -21,9 +21,9 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Mellow Discord Bot]]
 - [[MyJDownloader]]
 - [[NZBGet]]
+- [[qBittorrent]]
 - [[Varken]]
 - [[Wordpress]]
-- [[qBittorrent]]
 
 # Misc Guides
 
