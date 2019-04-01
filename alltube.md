@@ -15,10 +15,10 @@ sudo ansible-playbook community.yml --tags alltube
 cd ~/community
 nano settings.yml
 ```
-Enter your domain name you wish to use with alltube. This will become alltube.youralternatedomain.com
+Enter your domain name you wish to use with alltube. This will become alltube.youralternatedomain.tld
 ```
 alltube:
-  domain: youralternatedomain.com
+  domain: youralternatedomain.tld
 ```
 
 Then run
