@@ -4,6 +4,7 @@
 
 ## **Apps**
 - [[***arrX (Sonarr / Radarr / Bazarr)]]
+- [[alltube]]
 - [[Beets]]
 - [[Bitwarden]]
 - [[Bookstack]]
