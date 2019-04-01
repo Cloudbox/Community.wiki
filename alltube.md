@@ -1,5 +1,6 @@
 # alltube - HTML GUI for youtube-dl 
 Currently requires **Develop** branch of community.
+![alltube](https://github.com/Rudloff/alltube/raw/master/img/screenshot.png)
 
 ## Basic Install 
 
