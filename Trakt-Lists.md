@@ -4,15 +4,19 @@
 - [4K TV Shows](https://trakt.tv/users/quickshotow/lists/4k-tv-shows)
 - [More TV Shows By Network](https://trakt.tv/users/kylesheila/lists)
 - [Animated/Anime Shows By Release Year](https://trakt.tv/users/aclo_animation/lists)
-- [TV Shows - Kids](https://trakt.tv/users/enormoz/lists/kid-shows)
+- [TV Shows - Kids](https://trakt.tv/users/enormoz/lists/kid-shows) (By EnorMOZ)
+- [Amazon Originals](https://trakt.tv/users/enormoz/lists/amazon) (By EnorMOZ)
+- [Hulu Originals](https://trakt.tv/users/enormoz/lists/hulu) (By EnorMOZ)
+- [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix) (By EnorMOZ)
 
 ### Movies
 ***
 - [4K Movies](https://trakt.tv/users/lish408/lists/movies-being-released-on-4k-uhd-blu-ray)
 - [Huge Movie Lists by year + Documentaries](https://trakt.tv/users/opposite_lock/lists)
 - [Rotten Tomatoes Best of 2018 - User also has Best of 2014/2015/2016/2017](https://trakt.tv/users/lish408/lists/rotten-tomatoes-best-of-2018)
-- [Movies - Kids](https://trakt.tv/users/enormoz/lists/kids-movies)
+- [Movies - Kids](https://trakt.tv/users/enormoz/lists/kids-movies) (By EnorMOZ)
 - [Latest Releases](https://trakt.tv/users/giladg/lists/latest-releases)
+- [Netflix Originals] (https://trakt.tv/users/enormoz/lists/netflix-movies)(By EnorMOZ)
 
 ### Themed Lists
 ***
