@@ -8,6 +8,7 @@
 - [Amazon Originals](https://trakt.tv/users/enormoz/lists/amazon) (By EnorMOZ)
 - [Hulu Originals](https://trakt.tv/users/enormoz/lists/hulu) (By EnorMOZ)
 - [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix) (By EnorMOZ)
+- [4K TV Series](https://trakt.tv/users/a925sw/lists/4k-tv-series) (By a925sw)
 
 ### Movies
 ***
