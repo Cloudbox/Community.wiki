@@ -1,33 +1,40 @@
-Summarising the steps taken to enable IPTV in Plex via the built in DVR:
+Summarizing the steps taken to enable IPTV in Plex via the built in DVR:
 
-### Any IPTV proxy [telly, xteve, etc.]:
+### Any IPTV proxy [Telly, xTeve, etc.]:
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
-* You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc.  Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  YMMV, but Vader has fallen into this bucket for some.  
-To check if you need to do this, log into your server via SSH and try to retrieve your M3U file: `curl -fLv -o test.m3u <YOUR M3U URL>`.  If the transcript that will show up shows an error of some kind rather than downloading an M3U, chances are you need your provider to enable VPN.
+* You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc. Some IPTV providers will not enable their version of this feature and will not work from a datacenter server. YMMV, but Vader has fallen into this bucket for some.  
+To check if you need to do this, log into your server via SSH and try to retrieve your M3U file: `curl -fLv -o test.m3u <YOUR M3U URL>`. If the transcript that will show up shows an error of some kind rather than downloading an M3U, chances are you need your provider to enable VPN.
 
 ### Telly 1.0 or 1.1:
-* You'll need to trim down the available channels to 420 or less for use with Plex.  There are paid and free ways to accomplish this.  See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit).  Telly 1.0 will soldier on with channel counts higher than 420, possibly leading to bad behavior in Plex.  Telly 1.1 will quit if your channel count is > 420 to prevent that bad behavior.
+* You'll need to trim down the available channels to 420 or less for use with Plex.  There are paid and free ways to accomplish this. See the [telly wiki on channel count](https://github.com/tellytv/telly/wiki/Channel-number-limit). Telly 1.0 will soldier on with channel counts higher than 420, possibly leading to bad behavior in Plex. Telly 1.1 will quit if your channel count is > 420 to prevent that bad behavior.
 * You'll then need to add reliable EPG data to your new filtered channels list.  You can use your provider's EPG or a paid service like IPTV-EPG (500 channels subscription recommended) to add the correct EPG data. Use your m3u from Xtreme Editor with IPTV-EPG if you subscribe to both.
 * For IPTV-EPG: you'll need to contact them and ask them to enable VPN access for you to be able to add it to your Cloudbox.
-* For IPTV-EPG: With telly 1.0, you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
+* For IPTV-EPG: With Telly 1.0, you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
 
-Before running the `telly` tag, you'll need to copy `telly.yml.sample` to `telly.yml`: 
+Before running the `telly` tag, you'll need to copy the `telly.yml` file in `~/community/`. If you don't already have this file, run the following command: 
 
-  `cp telly.yml.sample telly.yml`
-
-[You'll find this file in the root of the community repository on the develop branch]
-
-You specify the version of telly you want to install in telly.yml:
 ```
+cp -n ~/community/defaults/telly.yml.default ~/community/telly.yml
+```
+
+You specify the version of Telly you want to install in `telly.yml`:
+
+```
+nano ~/community/telly.yml
+```
+
+```yaml
 telly:
   version: 1.1
 ```
-1.0, 1.1, and 1.5 are the available versions.  1.1 is recommended by telly team.
 
-### telly 1.1 [RECOMMENDED]:
+`1.0`, `1.1`, and `1.5` are the available versions.  `1.1` is recommended by Telly team.
+
+### Telly 1.1 [RECOMMENDED]:
 
 Settings:
-```
+
+```yaml
 telly11:
   streams: 1
   provider_name: CloudTV
@@ -52,10 +59,11 @@ Defining the filter is beyond the scope of this article.  See the [telly wiki ab
 
 ### NOTE: THIS FILTER WILL ALMOST CERTAINLY NEED TO BE CHANGED FROM THE DEFAULT BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
-### telly 1.0 [NOT RECOMMENDED]:
+### Telly 1.0 [NOT RECOMMENDED]:
 
 The `telly.yml` config file contains all the available telly settings; you will not need to change most of these:
-```
+
+```yaml
 telly10:
   TELLY_FILTER_REGEX_MODE: true
   TELLY_FILTER_REGEX: "USA"
@@ -74,13 +82,16 @@ telly10:
   TELLY_DISCOVERY_DEVICE_FIRMWARE_VERSION: "20150826"
   TELLY_DISCOVERY_SSDP: true
 ```
+
 The only ones you will likely need to change are:
-```
+
+```yaml
   TELLY_FILTER_REGEX_MODE: true
   TELLY_FILTER_REGEX: "USA"
   TELLY_IPTV_PLAYLIST: "http://iptv.server:80/get.php?username=USERNAME&password=PASSWORD&type=m3u_plus&output=ts"
   TELLY_IPTV_STREAMS: "1"
 ```
+
  * `TELLY_FILTER_REGEX` is the regular expression applied to each channel in the M3U
  * `TELLY_FILTER_REGEX_MODE` controls the behavior of the regex; if `true` it's inclusive, if `false` [or missing] it's exclusive.
  * `TELLY_IPTV_PLAYLIST` is a link or path to your m3u playlist.
@@ -88,7 +99,7 @@ The only ones you will likely need to change are:
 
 See the [telly wiki](https://github.com/tellytv/telly/wiki) for more details.
 
-### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
+### NOTE: THIS FILTER WILL NEED TO BE CHANGED BEFORE YOU USE TELLY. If you add Telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 With telly 1.0, if you want to adjust settings you will need to change them here and then re-run the role to recreate the docker container.
 
@@ -96,7 +107,7 @@ If your IPTV provider's channel list is pretty static, you may want to consider 
 
 Similarly, you may wish to download a copy of your EPG-XML file, whether from provider or another source.  Download it into `/opt/telly`.
 
-### telly 1.5 [NOT RECOMMENDED]:
+### Telly 1.5 [NOT RECOMMENDED]:
 telly 1.5 is configured using a web interface and is an early unsupported alpha.  There is no documentation currently available for 1.5.
 
 ### Install:
