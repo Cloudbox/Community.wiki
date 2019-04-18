@@ -18,6 +18,7 @@
 - [[Mediabutler]]
 - [[Mellow Discord Bot]]
 - [[MyJDownloader]]
+- [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
 - [[Varken]]
