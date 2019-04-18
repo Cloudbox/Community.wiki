@@ -6,8 +6,8 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 # Install Guides
 
 ## **Apps**
-- [[alltube]]
 - [[***arrX (Sonarr / Radarr / Bazarr)]]
+- [[alltube]]
 - [[Beets]]
 - [[Bitwarden]]
 - [[Bookstack]]
@@ -33,6 +33,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Custom python plexlibrary libraries]]
 - [[Speed up Plex]]
 - [[Tautulli Custom Scripts]]
+
 ## **Downloading**
 - [[AMZN Release Method]]
 - [[Hardlinking Guide]]
