@@ -6,6 +6,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 # Install Guides
 
 ## **Apps**
+- [[alltube]]
 - [[***arrX (Sonarr / Radarr / Bazarr)]]
 - [[Beets]]
 - [[Bitwarden]]
@@ -20,6 +21,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Mediabutler]]
 - [[Mellow Discord Bot]]
 - [[MyJDownloader]]
+- [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
 - [[Varken]]
