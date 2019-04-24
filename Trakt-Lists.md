@@ -1,7 +1,6 @@
 ### TV
 ***
 - [TV Shows By Network](https://trakt.tv/users/aclo_networks/lists)
-- [4K TV Shows](https://trakt.tv/users/quickshotow/lists/4k-tv-shows)
 - [More TV Shows By Network](https://trakt.tv/users/kylesheila/lists)
 - [Animated/Anime Shows By Release Year](https://trakt.tv/users/aclo_animation/lists)
 - [TV Shows - Kids](https://trakt.tv/users/enormoz/lists/kid-shows) (By EnorMOZ)
