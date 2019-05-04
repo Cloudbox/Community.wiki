@@ -17,8 +17,8 @@
 - [Rotten Tomatoes Best of 2018 - User also has Best of 2014/2015/2016/2017](https://trakt.tv/users/lish408/lists/rotten-tomatoes-best-of-2018)
 - [Movies - Kids](https://trakt.tv/users/enormoz/lists/kids-movies) (By EnorMOZ)
 - [Latest Releases](https://trakt.tv/users/giladg/lists/latest-releases)
-- [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix-movies)(By EnorMOZ)
-- [Lists by decades](https://trakt.tv/users/opposite_lock/lists)(By opposite_lock)
+- [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix-movies) (By EnorMOZ)
+- [Lists by decades](https://trakt.tv/users/opposite_lock/lists) (By opposite_lock)
 
 ### Themed Lists
 ***
