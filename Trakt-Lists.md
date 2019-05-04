@@ -18,6 +18,7 @@
 - [Movies - Kids](https://trakt.tv/users/enormoz/lists/kids-movies) (By EnorMOZ)
 - [Latest Releases](https://trakt.tv/users/giladg/lists/latest-releases)
 - [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix-movies)(By EnorMOZ)
+- [Lists by decades](https://trakt.tv/users/opposite_lock/lists)(By opposite_lock)
 
 ### Themed Lists
 ***
