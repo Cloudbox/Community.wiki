@@ -21,11 +21,11 @@ Then go to `Options` -> `Connection` and set the port to 56881.
 ![Port Section Screenshot](https://i.imgur.com/PQcJIi4.png)
 
 Now go to `Options` -> `Downloads` and set the following:
-- Save files to location: `/downloads/torrents/qbittorrent/completed/`
-- Keep incomplete torrents in: `/downloads/torrents/qbittorrent/incoming/`
-- Copy .torrent files to: `/downloads/torrents/qbittorrent/torrents/`
-- Copy .torrent files for finished downloads to: `/downloads/torrents/qbittorrent/torrents/`
-- Additionally you can set monitored folder to: `/downloads/torrents/qbittorrent/watched/`
+- Save files to location: `/mnt/local/downloads/torrents/qbittorrent/completed/`
+- Keep incomplete torrents in: `/mnt/local/downloads/torrents/qbittorrent/incoming/`
+- Copy .torrent files to: `/mnt/local/downloads/torrents/qbittorrent/torrents/`
+- Copy .torrent files for finished downloads to: `/mnt/local/downloads/torrents/qbittorrent/torrents/`
+- Additionally you can set monitored folder to: `/mnt/local/downloads/torrents/qbittorrent/watched/`
 ![Hard Disk Section Screenshot](https://i.imgur.com/S7U1XrB.png)
 
 To extract torrents that are in rar format. Go to `Options` -> `Downloads` and tick `Run external program on torrent completion` and paste this into the box: `/usr/bin/unrar x -r "%F/." "%F/"`
