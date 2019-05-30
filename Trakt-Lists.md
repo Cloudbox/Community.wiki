@@ -13,6 +13,7 @@
 ### Movies
 ***
 - [4K Movies](https://trakt.tv/users/lish408/lists/movies-being-released-on-4k-uhd-blu-ray)
+- [4k Movies](https://trakt.tv/users/chas3down/lists/4k_list) (By Brian)
 - [Huge Movie Lists by year + Documentaries](https://trakt.tv/users/opposite_lock/lists)
 - [Rotten Tomatoes Best of 2018 - User also has Best of 2014/2015/2016/2017](https://trakt.tv/users/lish408/lists/rotten-tomatoes-best-of-2018)
 - [Movies - Kids](https://trakt.tv/users/enormoz/lists/kids-movies) (By EnorMOZ)
