@@ -37,6 +37,7 @@
 - [[Silent's Naming Convention]]
 - [[Simple Renaming]]
 - [[Trakt Lists]]
+- [[You Tube]]
 
 ## **Linux Stuff**
 - [[Cloudbox Aliases]]
