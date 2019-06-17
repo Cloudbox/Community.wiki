@@ -21,6 +21,7 @@
 - [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
+- [[SyncLounge]]
 - [[Varken]]
 - [[Wordpress]]
 
