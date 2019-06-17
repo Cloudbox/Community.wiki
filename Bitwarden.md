@@ -10,6 +10,8 @@ Run the role as a normal community role.
 
 Visit the bitwarden site at https://bitwarden.yourdomain.tld
 
-Your email address in ~/cloudbox/accounts.yml will be configured as server administrator, but **you will still have to create an account** with the email address yourself.
+Sign up with any email address and password.
 
-Being the server administrator allows you to manage users from the server through managing the `bitwarden_rs` organization in Bitwarden.
+To access the Admin Panel go to https://bitwarden.yourdomain.ltd/admin.
+
+You will need to enter an authentication key which you can find in /opt/bitwarden/env. Look for AUTH_TOKEN=. 
