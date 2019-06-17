@@ -24,6 +24,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
+- [[SyncLounge]]
 - [[Varken]]
 - [[Wordpress]]
 
