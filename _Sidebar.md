@@ -1,8 +1,9 @@
 # [[Home]]
 
-- [[Install]]
-
 # Install Guides
+
+## **Repository**
+- [[Install]]
 
 ## **Apps**
 - [[***arrX (Sonarr / Radarr / Bazarr)]]
