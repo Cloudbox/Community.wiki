@@ -5,6 +5,9 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 ---
 # Install Guides
 
+## **Repository**
+- [[Install]]
+
 ## **Apps**
 - [[***arrX (Sonarr / Radarr / Bazarr)]]
 - [[alltube]]
