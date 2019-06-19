@@ -39,4 +39,6 @@ Login to your plex account on the screen
 On the server selection screen you will be presented with 4 options (AU, EU, US and Custom)
 Select Custom and enter the following address https://synclounge.yourdomain.tld/slserver
 
+## Delay
+Please note that when SyncLounge first starts up it does take considerable time for it to become available via the web interface. Error 502 will occur if it hasn't loaded fully.
 
