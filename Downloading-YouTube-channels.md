@@ -3,7 +3,9 @@ From Stupifier - Discord
 https://discordapp.com/channels/381077432285003776/486759605024587776/561901347629301790
 
 
-The gist of the process is
+***
+
+The gist of the process is:
 
 0. Download youtube-dl and set up ffmpeg
 1. Create a youtube-dl config file in _/opt/youtube-dl/youtube-dl.conf_
