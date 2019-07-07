@@ -2,21 +2,29 @@ From Stupifier - Discord
 
 https://discordapp.com/channels/381077432285003776/486759605024587776/561901347629301790
 
-### Add this command to your crontab running once a day:
 
-```
-youtube-dl --config-location youtube-dl.conf    #command to initiate
-```
+The gist of the process is
 
-### Contents of youtube-dl.conf:
+0. Download youtube-dl and set up ffmpeg
+1. Create a youtube-dl config file in _/opt/youtube-dl/youtube-dl.conf_
+
+The most important configurations being:  
+`--download-archive _/opt/youtube-dl/youtube-dl-archive.txt_ ` --> This keeps track of the videos you've downloaded  
+`-a _/opt/youtube-dl/youtube-dl-channels.txt_` --> This is the list of channels/playlists you will scan/download
+
+2. Create a script that performs youtube-dl into a temporary folder, then moves the downloaded files from that folder to a cloudplow managed directory (such as _/mnt/local/Media/Youtube_)
+
+
+
+### Contents of /opt/youtube-dl/youtube-dl.conf:
 
 ```
 -i
 -o "/mnt/user/media/Video/YouTube Video Archive/%(uploader)s (%(uploader_id)s)/%(title)s - (%(duration)ss) [%(id)s].%(ext)s"
 
 # Archive Settings
---download-archive youtube-dl-archive.txt
--a youtube-dl-channels.txt
+--download-archive /opt/youtube-dl/youtube-dl-archive.txt
+-a /opt/youtube-dl/youtube-dl-channels.txt
 
 # Uniform Format
 --prefer-ffmpeg
@@ -35,8 +43,19 @@ youtube-dl --config-location youtube-dl.conf    #command to initiate
 # Debug
 -v
 ```
+### Contents of /opt/youtube-dl/script.sh:
 
-### Example Contents of youtube-dl-channels.txt:
+```
+#!/bin/bash
+cd /opt/youtube-dl
+sudo youtube-dl
+sudo rsync -a /mnt/local/downloads/YouTube/ /mnt/local/Media/YouTube/ --remove-source-files
+#Using rsync instead of mv to avoid "Directory not empty" error
+exit 0
+```
+Don't forget to make it executable!
+`sudo chmod +x /opt/youtube-dl/script.sh`
+### Example Contents of /opt/youtube-dl/youtube-dl-channels.txt:
 
 [it is just a listing of the channels you want to download, or the individual videos]
 
@@ -56,6 +75,13 @@ https://www.youtube.com/user/engineerguyvideo
 ```
 
 Everything above is assuming that the support files are located in the current directory when the script runs.  You can change those to fully-qualified paths [`/opt/youtube-dl/youtube-dl.conf`, for example] for clarity and safety, if you wish. Also, you will need the ffmpeg binary installed as well. Download here [ffmpeg binary](https://ffbinaries.com/downloads). Make a symbolic link to the binary in /bin folder.
+
+### Add this command to your crontab running once a day:
+
+
+```
+/opt/youtube-dl/script.sh --config-location /opt/youtube-dl/youtube-dl.conf   #command to initiate
+```
 
 ### Install the Plex Metadata Agent for Youtube:
 
