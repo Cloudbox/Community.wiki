@@ -4,7 +4,8 @@
 * `cd ~/community`
 * `sudo ansible-playbook community.yml --tags funkwhale`
 
-* Go into funkwhale at https://funkwhale.domain.com with your normal Cloudbox user and password.
+* `docker exec -it funkwhale manage createsuperuser` (for ease of access, set it as your CloudBox username and password.)
+* Go into funkwhale at https://funkwhale.domain.com with your just created user and password.
 * Go into Music->Add Content->Create a new Library and fill out the information.
 * Go into your new Library and Details. There will be a sharing link such as:
 `https://funkwhale.domain.com/federation/music/libraries/da8bd97b-3c3f-4e7b-92cb-6ba45721837b`
