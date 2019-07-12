@@ -22,7 +22,7 @@ The most important configurations being:
 
 ```
 -i
--o "/mnt/user/media/Video/YouTube Video Archive/%(uploader)s (%(uploader_id)s)/%(title)s - (%(duration)ss) [%(id)s].%(ext)s"
+-o "/mnt/local/downloads/YouTube/%(uploader)s (%(uploader_id)s)/%(title)s - (%(duration)ss) [%(id)s].%(ext)s"
 
 # Archive Settings
 --download-archive /opt/youtube-dl/youtube-dl-archive.txt
