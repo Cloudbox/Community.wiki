@@ -50,7 +50,7 @@ The most important configurations being:
 ```
 #!/bin/bash
 cd /opt/youtube-dl
-sudo youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
+youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
 sudo rsync -a /mnt/local/downloads/YouTube/ /mnt/local/Media/YouTube/ --remove-source-files
 #Using rsync instead of mv to avoid "Directory not empty" error
 exit 0
