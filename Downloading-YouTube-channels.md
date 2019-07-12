@@ -76,7 +76,7 @@ https://www.youtube.com/channel/UCYJdpnjuSWVOLgGT9fIzL0g
 https://www.youtube.com/user/engineerguyvideo
 ```
 
-Everything above is assuming that the support files are located in the current directory when the script runs.  You can change those to fully-qualified paths [`/opt/youtube-dl/youtube-dl.conf`, for example] for clarity and safety, if you wish. Also, you will need the ffmpeg binary installed as well. Download here [ffmpeg binary](https://ffbinaries.com/downloads). Make a symbolic link to the binary in /bin folder.
+Everything above is assuming that the support files are located in the current directory when the script runs.  You can change those to fully-qualified paths [`/opt/youtube-dl/youtube-dl.conf`, for example] for clarity and safety, if you wish. Also, you will need the ffmpeg binary installed as well. Download here [ffmpeg binary](https://ffbinaries.com/downloads). Make a symbolic link to the binary in /bin folder. You can also just sudo apt-get install ffmpeg instead.
 
 ### Add this command to your crontab running once a day:
 
