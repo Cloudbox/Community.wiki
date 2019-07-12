@@ -50,7 +50,7 @@ The most important configurations being:
 ```
 #!/bin/bash
 cd /opt/youtube-dl
-sudo youtube-dl
+sudo youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
 sudo rsync -a /mnt/local/downloads/YouTube/ /mnt/local/Media/YouTube/ --remove-source-files
 #Using rsync instead of mv to avoid "Directory not empty" error
 exit 0
@@ -82,7 +82,7 @@ Everything above is assuming that the support files are located in the current d
 
 
 ```
-/opt/youtube-dl/script.sh --config-location /opt/youtube-dl/youtube-dl.conf   #command to initiate
+/opt/youtube-dl/script.sh  #command to initiate
 ```
 
 ### Install the Plex Metadata Agent for Youtube:
