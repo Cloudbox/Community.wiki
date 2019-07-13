@@ -22,7 +22,7 @@ The most important configurations being:
 
 ```
 -i
--o "/mnt/local/downloads/YouTube/"%(uploader)s/%(playlist)s (%(uploader)s)/%(playlist)s - S01E%(playlist_index)s - %(title)s [%(id)s].%(ext)s"
+-o "/mnt/local/downloads/YouTube/%(uploader)s/%(playlist)s (%(uploader)s)/%(playlist)s - S01E%(playlist_index)s - %(title)s [%(id)s].%(ext)s"
 
 # Archive Settings
 --download-archive /opt/youtube-dl/youtube-dl-archive.txt
