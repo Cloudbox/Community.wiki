@@ -2,7 +2,7 @@ Summarizing the steps taken to enable IPTV in Plex via the built in DVR:
 
 ### Any IPTV proxy [Telly, xTeve, etc.]:
 * Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
-* You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc. Some IPTV providers will not enable their version of this feature and will not work from a datacenter server. YMMV, but Vader has fallen into this bucket for some.  
+* You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc. Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  
 To check if you need to do this, log into your server via SSH and try to retrieve your M3U file: `curl -fLv -o test.m3u <YOUR M3U URL>`. If the transcript that will show up shows an error of some kind rather than downloading an M3U, chances are you need your provider to enable VPN.
 
 ### Telly 1.0 or 1.1:
@@ -62,6 +62,8 @@ If you're using a file path, the path needs to be the **inside-the-container** p
 Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
 
 ### NOTE: THIS FILTER WILL ALMOST CERTAINLY NEED TO BE CHANGED FROM THE DEFAULT BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
+
+**If your filter results in a channel count higher than 420, telly will not load the channel list.  There will be a log entry to this effect.**
 
 ### Telly 1.0 [NOT RECOMMENDED]:
 
