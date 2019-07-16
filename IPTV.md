@@ -48,12 +48,14 @@ Telly 1.1 uses a config file, which will be written to `/opt/telly/telly.config.
 There are more settings available in the config file; all will be at their defaults except for the four above.  See the telly wiki for [config file details](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Config-File).
 
  * `streams` is the number of connections you want to use [some IPTV providers offer more than one]
- * `provider_name` is the name of your IPTV provider, and is used only cosmetically.
- * `m3u_url` is a link or path to your m3u playlist
- * `epg_url` is a link or path to your epg xml file
+ * `provider_name` is the name of your IPTV provider, and is used only cosmetically for logging.
+ * `m3u_url` is a link or path to your m3u playlist; it must be EITHER a URL OR a path, NOT both.
+ * `epg_url` is a link or path to your epg xml file; it must be EITHER a URL OR a path, NOT both.
  * `filter` is a regex as in 1.0, but it is always inclusive.
 
-The filter cannot be empty.
+**The filter cannot be empty.**
+
+**Both of the URLs [or paths] need to be specified.**
 
 Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
 
