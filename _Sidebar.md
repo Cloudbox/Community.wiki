@@ -14,6 +14,7 @@
 - [[Calibre-RDP and Calibre-WEB]]
 - [[Cloudplow]]
 - [[Deluge]]
+- [[DelugeVPN]]
 - [[Funkwhale]]
 - [[Goplaxt]]
 - [[IPTV]]
