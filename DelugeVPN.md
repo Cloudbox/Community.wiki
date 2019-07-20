@@ -1,0 +1,50 @@
+# DelugeVPN
+[DelugeVPN](https://github.com/binhex/arch-delugevpn) is a Torrent Client with OpenVPN to ensure a secure and private connection to the Internet, including use of iptables to prevent IP leakage when the tunnel is down.
+
+See [Deluge Wiki](https://github.com/Cloudbox/Community/wiki/Deluge) for how to use.
+Default password for the webui is "deluge", please change this before doing anything else.
+
+## Installation
+1. Edit Settings
+`cd ~/community/`
+
+`nano settings.yml`
+
+Add this block to the end of settings.yaml if not already present and edit values.
+ ```yaml
+delugevpn:
+   vpn_user: your_vpn_username
+   vpn_pass: your_vpn_password
+   vpn_prov: pia
+   vpn_endpoint: Netherlands.ovpn`
+```
+2. Run the DelugeVPN Role
+```
+cd ~/community
+sudo ansible-playbook community.yml --tags sonarrx
+```
+## Configuration
+**FOR PIA**
+
+  **vpn_user:** Your PIA user name
+
+  **vpn_pass:** Your PIA password
+
+  **vpn_prov:** pia
+
+  **vpn_endpoint:** Netherlands.ovpn
+
+Included PIA OpenVPN end point options are.
+
+* `AU Melbourne.ovpn  CA Montreal.ovpn     DE Berlin.ovpn      Hungary.ovpn   Luxembourg.ovpn     Romania.ovpn         UAE.ovpn              US Chicago.ovpn    US New York City.ovpn`
+* `AU Perth.ovpn      DE Frankfurt.ovpn    India.ovpn          Mexico.ovpn    Singapore.ovpn      UK London.ovpn       US Denver.ovpn        US Seattle.ovpn`
+* `Austria.ovpn       CA Toronto.ovpn      Denmark.ovpn        Ireland.ovpn   Netherlands.ovpn    South Africa.ovpn    UK Manchester.ovpn    US East.ovpn       US Silicon Valley.ovpn`
+* `AU Sydney.ovpn     CA Vancouver.ovpn    Finland.ovpn        Israel.ovpn    New Zealand.ovpn    Spain.ovpn           UK Southampton.ovpn   US Florida.ovpn    US Texas.ovpn`
+* `Belgium.ovpn       France.ovpn          Italy.ovpn          Norway.ovpn    Sweden.ovpn         US Atlanta.ovpn      US Houston.ovpn       US Washington DC.ovpn`
+* `Brazil.ovpn        Czech Republic.ovpn  Hong Kong.ovpn      Japan.ovpn     Poland.ovpn         Switzerland.ovpn     US California.ovpn    US Las Vegas.ovpn  US West.ovpn`
+
+
+
+
+
+
