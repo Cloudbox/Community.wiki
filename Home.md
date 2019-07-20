@@ -37,6 +37,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Custom python plexlibrary libraries]]
 - [[Speed up Plex]]
 - [[Tautulli Custom Scripts]]
+- [[Plex Scanners and Agents]]
 
 ## **Downloading**
 - [[AMZN Release Method]]
