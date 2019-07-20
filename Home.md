@@ -17,6 +17,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Calibre-RDP and Calibre-WEB]]
 - [[Cloudplow]]
 - [[Deluge]]
+- [[DelugeVPN]]
 - [[Funkwhale]]
 - [[Goplaxt]]
 - [[IPTV]]
