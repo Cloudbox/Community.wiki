@@ -21,7 +21,7 @@ delugevpn:
 2. Run the DelugeVPN Role
 ```
 cd ~/community
-sudo ansible-playbook community.yml --tags sonarrx
+sudo ansible-playbook community.yml --tags delugevpn
 ```
 ## Configuration
 **FOR PIA**
