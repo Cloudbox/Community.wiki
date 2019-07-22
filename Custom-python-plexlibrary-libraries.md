@@ -64,6 +64,7 @@ If you've deleted a library after creating one with a recipe, make sure to delet
 
 ***
 **Tip #5:**
+
 Formatting for multiple source libraries.
 
 ```yaml
