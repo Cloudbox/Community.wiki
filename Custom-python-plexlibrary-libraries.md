@@ -60,3 +60,19 @@ The plex docker container has set "/mnt/unionfs/Media/" to "/data/" . Keep that 
 **Tip #4:** 
 
 If you've deleted a library after creating one with a recipe, make sure to delete the corresponding folder in Google Drive to ensure you can make it again in the future without issue. For example, one could be found in `Media\Movies\Movies-1001_Must_See`
+
+
+***
+**Tip #5:**
+Formatting for multiple source libraries.
+
+```yaml
+source_libraries:
+  - name: 'Library1' # as set in Plex
+    folders:
+      - '/path/inside/library' # as set in Plex
+      - '/another/path/inside/the/same/library' # only if the plex library also has another path listed under it.
+  - name: 'A completely different Library' # as set in Plex
+    folders:
+      - '/path/within/this/different/library' # as set in Plex
+```
