@@ -66,7 +66,7 @@
 
     [![](https://i.imgur.com/F8YOMFE.png)](https://i.imgur.com/F8YOMFE.png)
 
-10. If you wanted to use the Content Server, go to Preferences > Sharing Over the Net and change the port to 8081 and apply - will need a restart via `docker restart calibre-rdp`
+10. If you wanted to use the Content Server, go to Preferences > Sharing Over the Net and change the port to 8081 and apply - will need a restart via `docker restart calibrerdp`
 
     [![](https://i.imgur.com/rAgSMWg.png)](https://i.imgur.com/rAgSMWg.png)
     
