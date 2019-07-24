@@ -43,3 +43,15 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    cd ~/community
    sudo ansible-playbook community.yml --tags bazarrx
    ```
+
+
+
+# Tips
+
+## Radarr
+
+### Caching
+
+If you use NZBHydra2 as an indexer in Radarr create a duplicate entry with [caching](https://github.com/theotherp/nzbhydra2/wiki/External-API,-RSS-and-cached-queries) enabled as an additional parameter. Repeat for Sonarr.
+
+![Radarr Index Example](https://imgur.com/a/3mamMrz)
