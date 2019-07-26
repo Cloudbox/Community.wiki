@@ -8,11 +8,11 @@ https://discordapp.com/channels/381077432285003776/486759605024587776/5619013476
 The gist of the process is:
 
 0. Download youtube-dl and set up ffmpeg
-1. Create a youtube-dl config file in _/opt/youtube-dl/youtube-dl.conf_
+1. Create a youtube-dl config file in _/opt/youtube-dl/youtube-dl.conf
 
 The most important configurations being:  
 `--download-archive _/opt/youtube-dl/youtube-dl-archive.txt_ ` --> This keeps track of the videos you've downloaded  
-`-a _/opt/youtube-dl/youtube-dl-channels.txt_` --> This is the list of channels/playlists you will scan/download
+`-a _/opt/youtube-dl/youtube-dl-channels.txt` --> This is the list of channels/playlists you will scan/download
 
 2. Create a script that performs youtube-dl into a temporary folder, then moves the downloaded files from that folder to a cloudplow managed directory (such as _/mnt/local/Media/Youtube_)
 
