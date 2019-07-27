@@ -7,25 +7,43 @@ https://discordapp.com/channels/381077432285003776/486759605024587776/5619013476
 
 The gist of the process is:
 
-0. Download youtube-dl and set up ffmpeg
-1. Create a youtube-dl config file in _/opt/youtube-dl/youtube-dl.conf
+1. Install youtube-dl and ffmpeg
 
-The most important configurations being:  
-`--download-archive _/opt/youtube-dl/youtube-dl-archive.txt ` --> This keeps track of the videos you've downloaded  
-`-a _/opt/youtube-dl/youtube-dl-channels.txt` --> This is the list of channels/playlists you will scan/download
+2. Create a youtube-dl config file in `/opt/youtube-dl/youtube-dl.conf`
 
-2. Create a script that performs youtube-dl into a temporary folder, then moves the downloaded files from that folder to a cloudplow managed directory (such as _/mnt/local/Media/Youtube_)
+3. Create a script that performs youtube-dl into a temporary folder, then moves the downloaded files from that folder to a cloudplow managed directory (such as _/mnt/local/Media/Youtube_)
+
+4. Install Plex Metadata Agents and configure Plex Library
+
+### Install youtube-dl and ffmpeg:
+youtube-dl:
+```
+curl https://yt-dl.org/latest/youtube-dl -o /usr/local/bin/youtube-dl
+chmod a+rx /usr/local/bin/youtube-dl
+```
+ffmpeg:
+```
+sudo apt update
+sudo apt install ffmpeg
+```
+These are the bare minimum install methods; there are of course other versions and install methods, which are left as an exercise for the reader.
+Some places to start:
+
+[youtube-dl install](https://www.tecmint.com/install-youtube-dl-command-line-video-download-tool/)
+
+[ffmpeg install](https://linuxize.com/post/how-to-install-ffmpeg-on-ubuntu-18-04/)
 
 
-
-### Contents of /opt/youtube-dl/youtube-dl.conf:
+### Contents of `/opt/youtube-dl/youtube-dl.conf`:
 
 ```
 -i
 -o "/mnt/local/downloads/YouTube/%(uploader)s/%(playlist)s (%(uploader)s)/%(playlist)s - S01E%(playlist_index)s - %(title)s [%(id)s].%(ext)s"
 
 # Archive Settings
+# This keeps track of the videos you've downloaded
 --download-archive /opt/youtube-dl/youtube-dl-archive.txt
+# This is the list of channels/playlists you will scan/download
 -a /opt/youtube-dl/youtube-dl-channels.txt
 
 # Uniform Format
@@ -42,25 +60,28 @@ The most important configurations being:
 --write-description
 --write-thumbnail
 
-#This flag may be necessary if you are getting a HTTP Error 429: Too Many Requests Error. This flag will force youtube-dl to use ipv4 instead of ipv6.
+# This flag may be necessary if you are getting a HTTP Error 429: Too Many Requests Error. 
+# This flag will force youtube-dl to use ipv4 instead of ipv6.
 -4
 
 # Debug
 -v
 ```
-### Contents of /opt/youtube-dl/script.sh:
+### Contents of `/opt/youtube-dl/script.sh`:
 
 ```
 #!/bin/bash
-cd /opt/youtube-dl
-youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
+
+/opt/youtube-dl/youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
 sudo rsync -a /mnt/local/downloads/YouTube/ /mnt/local/Media/YouTube/ --remove-source-files
-#Using rsync instead of mv to avoid "Directory not empty" error
+# Using rsync instead of mv to avoid "Directory not empty" error
 exit 0
 ```
-Don't forget to make it executable!
+
+Make the script executable:
 `sudo chmod +x /opt/youtube-dl/script.sh`
-### Example Contents of /opt/youtube-dl/youtube-dl-channels.txt:
+
+### Example Contents of `/opt/youtube-dl/youtube-dl-channels.txt`:
 
 [it is just a listing of the channels you want to download, or the individual videos]
 
@@ -79,22 +100,29 @@ https://www.youtube.com/channel/UCYJdpnjuSWVOLgGT9fIzL0g
 https://www.youtube.com/user/engineerguyvideo
 ```
 
-Everything above is assuming that the support files are located in the current directory when the script runs.  You can change those to fully-qualified paths [`/opt/youtube-dl/youtube-dl.conf`, for example] for clarity and safety, if you wish. Also, you will need the ffmpeg binary installed as well. Download here [ffmpeg binary](https://ffbinaries.com/downloads). Make a symbolic link to the binary in /bin folder. You can also just sudo apt-get install ffmpeg instead.
-
 ### Add this command to your crontab running once a day:
-
 
 ```
 /opt/youtube-dl/script.sh  #command to initiate
 ```
+For example:
+
+```
+@daily /opt/youtube-dl/script.sh
+```
 
 ### Install the Plex Metadata Agent for Youtube:
 
-https://forums.plex.tv/t/rel-youtube-metadata-agent/44574
-[Plex Forum Link]
+[Plex Forum Link](https://forums.plex.tv/t/rel-youtube-metadata-agent/44574)
+
+[gitub repo](https://github.com/ZeroQI/YouTube-Agent.bundle)
+
 ```
 [REL] YouTube Metadata Agent
-This is a Metadata Agent for downloaded YouTube videos. It works by looking up metadata on YouTube using the YouTube video id. It is important to have this id in the filename, otherwise this agent can’t do the lookup. You can change the way the id is found in your filenames.
+This is a Metadata Agent for downloaded YouTube videos. 
+It works by looking up metadata on YouTube using the YouTube video id. 
+It is important to have this id in the filename, otherwise this agent can’t do the lookup. 
+You can change the way the id is found in your filenames.
 ```
 
 ### Assign that agent to the Plex Library that contains these downloaded videos.
