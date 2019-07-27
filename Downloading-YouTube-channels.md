@@ -42,6 +42,9 @@ The most important configurations being:
 --write-description
 --write-thumbnail
 
+#This flag may be necessary if you are getting a HTTP Error 429: Too Many Requests Error. This flag will force youtube-dl to use ipv4 instead of ipv6.
+-4
+
 # Debug
 -v
 ```
