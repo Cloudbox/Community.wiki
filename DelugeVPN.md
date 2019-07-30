@@ -16,7 +16,7 @@ delugevpn:
    vpn_user: your_vpn_username
    vpn_pass: your_vpn_password
    vpn_prov: pia
-   vpn_endpoint: Netherlands.ovpn`
+   vpn_endpoint: Netherlands.ovpn
 ```
 2. Run the DelugeVPN Role
 ```
