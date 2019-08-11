@@ -3,9 +3,11 @@
 Log onto your server and do the following
 
 `cd ~/cloudbox`
+
 `sudo ansible-playbook cloudbox.yml --tags drive_strm`
 
 Once installed you need to edit the config file to match your setup
+
 I suggest creating a new google project and keys for this
 
 `Nano /opt/drive_strm/config.json`
@@ -16,9 +18,9 @@ I suggest creating a new google project and keys for this
 "google": {
 "allowed": {
 "file_paths": [
-"data/Media/Movies/Movies/", Edit this section for your own drive layout data is the name of my team drive
-"data/Media/TV/",
-"data2/Media/TV4K/"
+"teamdrive/Media/Movies/Movies/", 
+"teamdrive/Media/TV/",
+"teamdrive2/Media/TV4K/"
 ],
 "file_extensions": false,
 "file_extensions_list":[
@@ -42,21 +44,23 @@ I suggest creating a new google project and keys for this
 "server": {
 "listen_ip": "0.0.0.0",
 "listen_port": 7294,
-"direct_streams": true believe this allows is what allows to use google direct
+"direct_streams": true 
 },
 "strm": {
 "access_url": "https://strm.com/",
 "root_path": "/strm",
 "remove_empty_dirs": true,
 "empty_dir_depth": 4,
-"show_transcodes": true, this part creates 1080p 720p etc files
+"show_transcodes": true, 
 "chunk_size": 250000
 }
 }
 
 ```
 
-Once done restart the docker for your config to kick in
+Save the config. 
+
+Restart the docker for your config to kick in
 
 `Docker restart drive_strm`
 
