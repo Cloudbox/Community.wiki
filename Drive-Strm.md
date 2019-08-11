@@ -2,11 +2,11 @@
 
 Log onto your server and do the following
 
-`cd /cloudbox`
+`cd ~/cloudbox`
 `sudo ansible-playbook cloudbox.yml --tags drive_strm`
 
 Once installed you need to edit the config file to match your setup
-I sugest creating a new google project and keys for this
+I suggest creating a new google project and keys for this
 
 `Nano /opt/drive_strm/config.json`
 
@@ -81,4 +81,4 @@ choose your vlc or mx player and set to default.
 You should now be playing the stream direct from google enjoy
 
 ### Samsung tizen app
-Probably not worth using as its very slow loading images if you have a large library your going to struggle
+Probably not worth using as its very slow loading images if you have a large library you're going to struggle
