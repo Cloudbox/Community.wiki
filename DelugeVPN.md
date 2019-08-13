@@ -4,7 +4,7 @@
 See [Deluge Wiki](https://github.com/Cloudbox/Community/wiki/Deluge) for how to use.
 Default password for the webui is "deluge", please change this before doing anything else.
 
-## Installation
+## Installation - NOTE: Must be on DEV branch. 
 1. Edit Settings
 `cd ~/community/`
 
