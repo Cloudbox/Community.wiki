@@ -26,6 +26,7 @@
 - [[NZBGet]]
 - [[qBittorrent]]
 - [[SyncLounge]]
+- [[Telly]]
 - [[Varken]]
 - [[Wordpress]]
 
