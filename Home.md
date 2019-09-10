@@ -24,7 +24,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[InvoiceNinja]]
 - [[Mediabutler]]
 - [[Mellow Discord Bot]]
-- [[MyJDownloader]]
+- [[JDownloader2]]
 - [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
