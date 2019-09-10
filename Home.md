@@ -29,6 +29,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[NZBGet]]
 - [[qBittorrent]]
 - [[SyncLounge]]
+- [[Telly]]
 - [[Varken]]
 - [[Wordpress]]
 
