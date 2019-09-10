@@ -1,4 +1,3 @@
-# Install
 
 Installs the CloudBox Community Repository for extended functionality.
 
