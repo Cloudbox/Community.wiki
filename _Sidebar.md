@@ -21,7 +21,7 @@
 - [[InvoiceNinja]]
 - [[Mediabutler]]
 - [[Mellow Discord Bot]]
-- [[MyJDownloader]]
+- [[JDownloader2]]
 - [[Mylar]]
 - [[NZBGet]]
 - [[qBittorrent]]
