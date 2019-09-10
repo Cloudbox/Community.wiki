@@ -1,7 +1,7 @@
 
 Installs the CloudBox Community Repository for extended functionality.
 
-## Update
+## Install
 
 Run the following command:
 
