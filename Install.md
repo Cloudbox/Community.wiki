@@ -41,20 +41,20 @@ If you have setup an Ansible vault password file for Cloudbox, you will need to 
 2. Add entry for `vault_password_file` pointing to the path of your Cloudbox vault password file.
 
    ```ini
-   vault_password_file = ~/.ansible_vault
+   vault_password_file = $HOME/.ansible_vault
    ```
 
 3. Should now look like this:
 
    ```ini
    [defaults]
-   inventory = ~/cloudbox/inventories/local
+   inventory = $HOME/cloudbox/inventories/local
    callback_whitelist = profile_tasks
    command_warnings = False
    retry_files_enabled = False
    hash_behaviour = merge
-   roles_path = ~/cloudbox/roles
-   vault_password_file = ~/.ansible_vault
+   roles_path = $HOME/cloudbox/roles
+   vault_password_file = $HOME/.ansible_vault
    ```
 
 1. Save and exit: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>
