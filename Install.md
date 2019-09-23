@@ -1,7 +1,6 @@
+Installs the CloudBox Community repository for extended functionality.
 
-Installs the CloudBox Community Repository for extended functionality.
-
-## Install / Update
+# Install / Update
 
 Run the following command:
 
@@ -12,46 +11,19 @@ sudo ansible-playbook cloudbox.yml --tags community
 
 This will clone the repo in `/opt/community` and symlink the folder to `~/community`.
 
-## Switch to develop branch (optional)
+# Other useful commands
 
-Run the following commands:
+## Force update/fetch master branch (optional)
+
 ```bash
-cd ~/community
-git fetch
-git reset --hard @{u}
-git checkout develop
+cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
 git reset --hard @{u}
 ```
 
-## Setup Password File (if required)
-
-If you have setup an Ansible vault password file for Cloudbox, you will need to add its location to the Community Repo folder's `ansible.cfg` file.
-
-1. Open `~/community/ansible.cfg`
-
-   ```bash
-   nano ~/community/ansible.cfg
-   ```
-
-2. Add entry for `vault_password_file` pointing to the path of your Cloudbox vault password file.
-
-   ```ini
-   vault_password_file = $HOME/.ansible_vault
-   ```
-
-3. Should now look like this:
-
-   ```ini
-   [defaults]
-   inventory = $HOME/cloudbox/inventories/local
-   callback_whitelist = profile_tasks
-   command_warnings = False
-   retry_files_enabled = False
-   hash_behaviour = merge
-   roles_path = $HOME/cloudbox/roles
-   vault_password_file = $HOME/.ansible_vault
-   ```
-
-1. Save and exit: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>
+## Switch to develop branch (optional)
 
 
+```bash
+cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git reset --hard @{u} &> /dev/null
+git reset --hard @{u}
+```
