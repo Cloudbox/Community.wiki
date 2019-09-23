@@ -6,7 +6,7 @@
 - [[Install]]
 
 ## **Apps**
-- [[***arrX (Sonarr / Radarr / Bazarr)]]
+- [[***arrX (Sonarr Radarr Bazarr)]]
 - [[alltube]]
 - [[Beets]]
 - [[Bitwarden]]
