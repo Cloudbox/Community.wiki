@@ -9,7 +9,7 @@ cd ~/cloudbox
 sudo ansible-playbook cloudbox.yml --tags community
 ```
 
-This will clone the repo in `/opt/community` and symlink the folder to `~/community`.
+This will clone the repo into `/opt/community` and symlink the folder to `~/community`.
 
 # Other useful commands
 
