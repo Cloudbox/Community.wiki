@@ -5,8 +5,7 @@ Installs the CloudBox Community repository for extended functionality.
 Run the following command:
 
 ```bash
-cd ~/cloudbox
-sudo ansible-playbook cloudbox.yml --tags community
+cd ~/cloudbox; sudo ansible-playbook cloudbox.yml --tags community
 ```
 
 This will clone the repo into `/opt/community` and symlink the folder to `~/community`.
