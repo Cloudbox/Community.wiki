@@ -8,7 +8,7 @@ Run the following command:
 cd ~/cloudbox; sudo ansible-playbook cloudbox.yml --tags community
 ```
 
-This will clone the repo into `/opt/community` and symlink the folder to `~/community`.
+This will clone the repo into `/opt/community`, symlink the folder to `~/community`, and add the necessary `vault_password_file` line to `/opt/community/ansible.cfg`.  
 
 ## Other useful commands
 
