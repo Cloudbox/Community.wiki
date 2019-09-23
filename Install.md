@@ -1,6 +1,6 @@
 Installs the CloudBox Community repository for extended functionality.
 
-# Install / Update
+## Install / Update Community Repo
 
 Run the following command:
 
@@ -10,15 +10,15 @@ cd ~/cloudbox; sudo ansible-playbook cloudbox.yml --tags community
 
 This will clone the repo into `/opt/community` and symlink the folder to `~/community`.
 
-# Other useful commands
+## Other useful commands
 
-## Switch-to / force-update master branch
+### Switch-to / force-update master branch
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
 ```
 
-## Switch-to / force-update develop branch
+### Switch-to / force-update develop branch
 
 
 ```bash
