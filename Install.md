@@ -1,21 +1,16 @@
 
 Installs the CloudBox Community Repository for extended functionality.
 
-## Install
+## Install / Update
 
 Run the following command:
 
 ```bash
-curl -s https://cloudbox.works/scripts/cmrepo.sh | bash >/dev/null 2>&1; cd ~/community
+cd ~/cloudbox
+sudo ansible-playbook cloudbox.yml --tags community
 ```
 
-## Update
-
-Pull the latest changes:
-
-```bash
-curl -s https://cloudbox.works/scripts/cmrepo.sh | bash >/dev/null 2>&1; cd ~/community
-```
+This will clone the repo in `/opt/community` and symlink the folder to `~/community`.
 
 ## Switch to develop branch (optional)
 
