@@ -17,7 +17,6 @@ This will clone the repo into `/opt/community` and symlink the folder to `~/comm
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
-git reset --hard @{u}
 ```
 
 ## Switch-to / force-update develop branch
@@ -25,5 +24,4 @@ git reset --hard @{u}
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git reset --hard @{u} &> /dev/null
-git reset --hard @{u}
 ```
