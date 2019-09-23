@@ -13,14 +13,14 @@ This will clone the repo in `/opt/community` and symlink the folder to `~/commun
 
 # Other useful commands
 
-## Force update/fetch master branch (optional)
+## Force update/fetch master branch
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
 git reset --hard @{u}
 ```
 
-## Switch to develop branch (optional)
+## Switch to develop branch
 
 
 ```bash
