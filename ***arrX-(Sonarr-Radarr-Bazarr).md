@@ -73,7 +73,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    sudo ansible-playbook community.yml --tags sonarrx,radarrx
    ```
 
-1. Containers should be up and running again. With the same paths as were setup with CB. 
+1. Containers should be up and running again. With the same paths as were setup with CB, i.e. your data will have been migrated over.  
 
 # Tips
 
