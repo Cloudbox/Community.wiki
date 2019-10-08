@@ -4,7 +4,7 @@ NOTE: the names have to be compliant with both domain names and docker names, so
 
 ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarrs docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
 
-## Create multiple Sonarr v3 roles (experimental)
+## Create multiple Sonarr v3 roles
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
