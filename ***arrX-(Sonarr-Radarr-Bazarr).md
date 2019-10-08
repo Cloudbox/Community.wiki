@@ -46,7 +46,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
     roles: [1080webdl, 1080remux]
    ```
 
-. Run the bazarrx role as a normal community role.
+1. Run the bazarrx role as a normal community role.
 
    ```bash
    cd ~/community
