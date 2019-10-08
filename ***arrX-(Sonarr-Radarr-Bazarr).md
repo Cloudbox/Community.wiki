@@ -7,7 +7,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 ## Create multiple Sonarr v3 roles (experimental)
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
-   ```
+   ```yaml
    sonarrx:
     roles: [1080webdl, 1080remux]
    ```
@@ -20,7 +20,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 ## Create multiple Radarr roles
 1. Edit `settings.yml` and change the radarrx roles to what you want:
 
-   ```
+   ```yaml
    radarrx:
     roles: [1080webdl, 1080remux]
    ```
@@ -44,7 +44,27 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    sudo ansible-playbook community.yml --tags bazarrx
    ```
 
+## Get Sonarr4k and Radarr4k Containers Again
 
+1. Edit `settings.yml`.
+
+2. Add the following:
+
+   ```yaml
+   sonarrx:
+    roles: ['4k']
+   radarrx:
+    roles: ['4k']
+   ```
+
+3. Run the following tags:
+
+   ```bash
+   cd ~/community
+   sudo ansible-playbook community.yml --tags sonarrx,radarrx
+   ```
+
+4. Containers should be up and running again. With the same paths as were setup with CB. 
 
 # Tips
 
