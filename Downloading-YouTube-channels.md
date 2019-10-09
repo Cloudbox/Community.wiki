@@ -18,7 +18,7 @@ The gist of the process is:
 ### Install youtube-dl and ffmpeg:
 youtube-dl:
 ```
-curl https://yt-dl.org/latest/youtube-dl -o /usr/local/bin/youtube-dl
+curl https://yt-dl.org/latest/youtube-dl -Lo /usr/local/bin/youtube-dl
 chmod a+rx /usr/local/bin/youtube-dl
 ```
 ffmpeg:
