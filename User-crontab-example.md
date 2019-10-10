@@ -1,5 +1,7 @@
 Example user crontab for cloudbox users.
 
+Note that this is just one example, not a list of things that any particular user should have in their crontab.
+
 `crontab -e`
 
 ```
