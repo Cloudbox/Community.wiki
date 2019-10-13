@@ -27,7 +27,7 @@ There are 3 phases to the setup. They are broken down below.
 
    - Feederbox:
 
-     [![](https://i.imgur.com/7QgDDxj.png)](https://i.imgur.com/7QgDDxj.png)
+     [![](https://i.imgur.com/PlJ0ays.png)](https://i.imgur.com/PlJ0ays.png)
 
 ## NFS Server (Mediabox)
 
