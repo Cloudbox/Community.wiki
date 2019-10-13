@@ -29,7 +29,7 @@ There are 3 phases to the setup. They are broken down below.
 
      [![](https://i.imgur.com/7QgDDxj.png)](https://i.imgur.com/7QgDDxj.png)
 
-## NFS Server (i.e Mediabox)
+## NFS Server (Mediabox)
 
 1. Setup the Ansible role config.
 
@@ -55,7 +55,7 @@ There are 3 phases to the setup. They are broken down below.
    sudo ansible-playbook community.yml --tags hetzner_nfs_server
    ```
 
-## NFS Client (i.e Feederbox)
+## NFS Client (Feederbox)
 
 
 1. Setup the Ansible role config.
