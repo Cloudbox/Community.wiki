@@ -20,7 +20,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[DelugeVPN]]
 - [[Funkwhale]]
 - [[Goplaxt]]
-- [[Hetzner NFS VSwitch]]
+- [[Hetzner NFS VLAN]]
 - [[IPTV]]
 - [[InvoiceNinja]]
 - [[Mediabutler]]
