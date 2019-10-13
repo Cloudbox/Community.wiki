@@ -17,17 +17,17 @@ There are 3 phases to the setup. They are broken down below.
 
 1. Create a VLAN (_vSwitch_) and add servers to it. Note the VLAN ID.
 
-   ![](https://i.imgur.com/MOBrkTE.png)
+   [![](https://i.imgur.com/MOBrkTE.png)](https://i.imgur.com/MOBrkTE.png)
 
 1. Setup Firewall.
 
    - Mediabox:
 
-     ![](https://i.imgur.com/TzRhtmf.png)
+     [![](https://i.imgur.com/TzRhtmf.png)](https://i.imgur.com/TzRhtmf.png)
 
    - Feederbox:
 
-     ![](https://i.imgur.com/7QgDDxj.png)
+     [![](https://i.imgur.com/7QgDDxj.png)](https://i.imgur.com/7QgDDxj.png)
 
 ## NFS Server (i.e Mediabox)
 
