@@ -17,6 +17,7 @@
 - [[DelugeVPN]]
 - [[Funkwhale]]
 - [[Goplaxt]]
+- [[Hetzner NFS VSwitch]]
 - [[IPTV]]
 - [[InvoiceNinja]]
 - [[Mediabutler]]
