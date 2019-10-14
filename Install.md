@@ -5,11 +5,7 @@ Installs the CloudBox Community repository for extended functionality.
 Run the following commands:
 
 ```bash
-cd ~/cloudbox; git fetch &> /dev/null; git reset --hard @{u} &> /dev/null
-```
-
-```bash
-cd ~/cloudbox; sudo ansible-playbook cloudbox.yml --tags community
+cd ~/cloudbox; git fetch &> /dev/null; git reset --hard @{u} &> /dev/null; sudo ansible-playbook cloudbox.yml --tags community
 ```
 
 This will clone the repo into `/opt/community`, symlink the folder to `~/community`, and add the necessary `vault_password_file` line to `/opt/community/ansible.cfg`.  
