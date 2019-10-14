@@ -2,7 +2,11 @@ Installs the CloudBox Community repository for extended functionality.
 
 ## Install / Update Community Repo
 
-Run the following command:
+Run the following commands:
+
+```bash
+cd ~/cloudbox; git fetch &> /dev/null;git reset --hard @{u} &> /dev/null
+```
 
 ```bash
 cd ~/cloudbox; sudo ansible-playbook cloudbox.yml --tags community
