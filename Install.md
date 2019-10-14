@@ -5,7 +5,7 @@ Installs the CloudBox Community repository for extended functionality.
 Run the following commands:
 
 ```bash
-cd ~/cloudbox; git fetch &> /dev/null;git reset --hard @{u} &> /dev/null
+cd ~/cloudbox;git fetch &> /dev/null;git reset --hard @{u} &> /dev/null
 ```
 
 ```bash
