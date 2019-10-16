@@ -12,13 +12,13 @@ This will clone the repo into `/opt/community`, symlink the folder to `~/communi
 
 ## Change / Update branches
 
-### Switch-to / force-update master branch
+### master branch
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
 ```
 
-### Switch-to / force-update develop branch
+### develop branch
 
 
 ```bash
