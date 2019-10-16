@@ -10,7 +10,7 @@ cd ~/cloudbox; git fetch &> /dev/null; git reset --hard @{u} &> /dev/null; sudo 
 
 This will clone the repo into `/opt/community`, symlink the folder to `~/community`, and add the necessary `vault_password_file` line to `/opt/community/ansible.cfg`.  
 
-## Other useful commands
+## Change / Update branches
 
 ### Switch-to / force-update master branch
 
