@@ -2,9 +2,9 @@
 
 Log onto your server and do the following
 
-`cd ~/cloudbox`
+`cd ~/community`
 
-`sudo ansible-playbook cloudbox.yml --tags drive_strm`
+`sudo ansible-playbook community.yml --tags drive_strm`
 
 Once installed you need to edit the config file to match your setup
 
