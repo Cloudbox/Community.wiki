@@ -5,7 +5,7 @@
 ## **Repository**
 - [[Install]]
 
-## **Apps**
+## **Guides**
 - [[***arrX (Sonarr Radarr Bazarr)]]
 - [[alltube]]
 - [[Beets]]
