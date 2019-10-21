@@ -14,4 +14,4 @@ Sign up with any email address and password.
 
 To access the Admin Panel go to https://bitwarden.yourdomain.ltd/admin.
 
-You will need to enter an authentication key which you can find in /opt/bitwarden/env. Look for AUTH_TOKEN=. 
+You will need to enter an authentication key which you can find in /opt/bitwarden/env. Look for ADMIN_TOKEN=. 
