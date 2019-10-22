@@ -22,14 +22,14 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Coder]]
 - [[Deluge]]
 - [[DelugeVPN]]
-- [[Drive STRM]] (redundant, built into Cloudbox)
+- [[Drive STRM]]
 - [[EPMS]]
 - [[Filebot]]
 - [[Filebrowser]]
 - [[Funkwhale]]
 - [[Gazee]]
 - [[Gitea]]
-- [[Glances]] (redundant, built into Cloudbox)
+- [[Glances]] (web)
 - [[Goplaxt]]
 - [[Guacamole]]
 - [[Handbrake]]
