@@ -9,7 +9,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[Install]]
 
 ## **Apps**
-- [[arrX]] (SonarrX, RadarrX BazarrX)]]
+- [[arrX]] (SonarrX, RadarrX BazarrX)
 - [[airdcpp]]
 - [[alltube]]
 - [[Airsonic]]
