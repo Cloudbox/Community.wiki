@@ -83,7 +83,7 @@
     -For the option **Use Kindlegen** set the Path to convertertool to `/calibre-web/app/vendor/kindlegen`
       and at About you will see then kindlegen Amazon kindlegen(Linux) V2.9 build 1028-0897292
 
-    -For the option **Use calibre's ebook converter** ([recommended](https://github.com/janeczku/calibre-web/issues/730)) set the Path to convertertool to `/opt/calibre/ebook-convert`
+    -For the option **Use calibre's ebook converter** ([recommended](https://github.com/janeczku/calibre-web/issues/730)) set the Path to convertertool to `/usr/bin/ebook-convert`
 
     [![](https://i.imgur.com/u1PtiRe.png)](https://i.imgur.com/u1PtiRe.png)
 
