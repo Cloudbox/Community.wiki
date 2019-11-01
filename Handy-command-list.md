@@ -8,3 +8,5 @@ Do you have video files which show up like they are in the future and therefore 
 **Fix created at wrong**
 
 `sudo sqlite3 "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db" "UPDATE metadata_items SET created_at = originally_available_at WHERE DATETIME(created_at) > DATETIME('now');"`
+
+## **
