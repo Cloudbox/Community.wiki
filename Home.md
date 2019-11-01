@@ -95,6 +95,4 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [[IPTV]]
 - [[NZBGet]]
 - [[Varken]]
-
-## **Trouble**
 - [[Handy command list]]
