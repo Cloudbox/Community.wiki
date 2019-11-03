@@ -9,6 +9,7 @@
 - [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix) (By EnorMOZ)
 - [4K TV Series](https://trakt.tv/users/a925sw/lists/4k-tv-series) (By a925sw)
 - [NetGeo Series](https://trakt.tv/users/enormoz/lists/natgeo) (By EnorMOZ)
+- [Apple TV Plus](https://trakt.tv/users/enormoz/lists/appletvplus) (By EnorMOZ)
 
 ### Movies
 ***
@@ -20,6 +21,7 @@
 - [Latest Releases](https://trakt.tv/users/giladg/lists/latest-releases)
 - [Netflix Originals](https://trakt.tv/users/enormoz/lists/netflix-movies) (By EnorMOZ)
 - [Lists by decades](https://trakt.tv/users/opposite_lock/lists) (By opposite_lock)
+- [Apple TV Plus Movies](https://trakt.tv/users/enormoz/lists//appletvplus-movies) (By EnorMOZ)
 
 ### Themed Lists
 ***
