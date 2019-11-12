@@ -43,7 +43,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 
    ```
    bazarrx:
-    roles: [1080webdl, 1080remux]
+    roles: ["", 1080webdl, 1080remux]
    ```
 
 1. Run the bazarrx role as a normal community role.
@@ -52,6 +52,23 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    cd ~/community
    sudo ansible-playbook community.yml --tags bazarrx
    ```
+
+## Create a single Bazarr
+
+1. Edit `settings.yml` and change the bazarrx roles to what you want:
+
+   ```
+   bazarrx:
+    roles: [""]
+   ```
+
+1. Run the bazarrx role as a normal community role.
+
+   ```bash
+   cd ~/community
+   sudo ansible-playbook community.yml --tags bazarrx
+   ```
+
 
 ## Get Sonarr4k and Radarr4k Containers Again
 
