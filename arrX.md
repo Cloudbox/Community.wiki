@@ -1,10 +1,10 @@
-# Create multiple (Sonarr / Radarr / Bazarr) roles
+# Create multiple (Sonarr / Radarr / Bazarr) containers
 
 NOTE: the names have to be compliant with both domain names and docker names, so no funny business. Do not use anything but a-z and 0-9, no spaces, no commas, no colons, no dash, no exclamation marks, no nothing!
 
 ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarrs docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
 
-## Create multiple Sonarr v3 roles
+## Create multiple Sonarr v3 container
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
@@ -20,7 +20,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    sudo ansible-playbook community.yml --tags sonarrx
    ```
 
-## Create multiple Radarr roles
+## Create multiple Radarr containers
 
 1. Edit `settings.yml` and change the radarrx roles to what you want:
 
@@ -37,7 +37,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    ```
 
 
-## Create multiple Bazarr roles
+## Create multiple Bazarr containers
 
 1. Edit `settings.yml` and change the bazarrx roles to what you want:
 
@@ -53,7 +53,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
    sudo ansible-playbook community.yml --tags bazarrx
    ```
 
-## Create a single Bazarr
+## Create a single Bazarr container
 
 1. Edit `settings.yml` and change the bazarrx roles to what you want:
 
