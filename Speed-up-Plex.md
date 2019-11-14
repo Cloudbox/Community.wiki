@@ -9,6 +9,9 @@ Plex uses `sqlite3` for its database. It has default amount of data that it can 
 **I take zero responsibility if your library becomes corrupted as a result of running this tweak. Run at your own risk.**
 
 The `PRAGMA default_cache_size` default is `2000`.
+
+Type one line at a time.
+
 ```
 docker stop plex
 
