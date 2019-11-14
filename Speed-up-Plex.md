@@ -21,7 +21,7 @@ sqlite3 com.plexapp.plugins.library.db
 
 PRAGMA default_cache_size = 6000000;
 
-CTRL + D
+Press CTRL + D
 
 docker start plex
 ```
