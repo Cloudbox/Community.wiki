@@ -16,7 +16,7 @@ cd "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Data
 
 sqlite3 com.plexapp.plugins.library.db
 
-PRAGMA default_cache_size = 300000;
+PRAGMA default_cache_size = 6000000;
 
 CTRL + D
 
