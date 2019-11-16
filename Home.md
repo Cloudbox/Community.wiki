@@ -6,93 +6,93 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 # Install Guides
 
 ## **Repository**
-- [[Install]]
+- [Install](Install "An install guide for the Cloubox/Community repository.")
 
 ## **Apps**
-- [[arrX]] (SonarrX, RadarrX, BazarrX)
-- [[airdcpp]]
-- [[alltube]]
-- [[Airsonic]]
-- [[AssHama]] Plex HTTP Anidb Metadata Agent (HAMA) 
-- [[Beets]]
-- [[Booksonic]]
-- [[Bookstack]]
-- [[Bitwarden]]
-- [[Calibre-RDP and Calibre-WEB]]
-- [[Coder]]
-- [[Deluge]]
-- [[DelugeVPN]]
-- [[Drive STRM]]
-- [[EPMS]]
-- [[Filebot]]
-- [[Filebrowser]]
-- [[Funkwhale]]
-- [[Gazee]]
-- [[Gitea]]
-- [[Glances]] (web)
-- [[Goplaxt]]
-- [[Guacamole]]
-- [[Handbrake]]
-- [[Heimdall]]
-- [[Hetzner NFS VLAN]]
-- [[InvoiceNinja]]
-- [[Jellyfin]]
-- [[Jirafeau]]
-- [[JDownloader2]]
-- [[KCPTUN]]
-- [[Kitana]]
-- [[LazyLibrarian]]
-- [[Logarr]]
-- [[Mediabutler]]
-- [[Mellow]]
-- [[Minecraft]]
-- [[Monitorr]]
-- [[Nextcloud]]
-- [[NowShowing]]
-- [[NZBHydra (v1)]]
-- [[Organizr (v1)]]
-- [[Plex 2]]
-- [[Pyload]]
-- [[qBittorrent]]
-- [[Quassel]]
-- [[RadarrX]]
-- [[SonarrX]]
-- [[Speedtest]]
-- [[SSHswifty]]
-- [[Subsonic]]
-- [[SyncLounge]]
-- [[Telly]]
-- [[TheLounge]]
-- [[Unifi]]
-- [[Watchtower]]
-- [[Wordpress]]
-- [[Xteve]]
-- [[ZNC]]
+- [arrX](/Cloudbox/Community/wiki/arrX "Create multiple (Sonarr / Radarr / Bazarr) containers.") (SonarrX, RadarrX, BazarrX)
+- [airdcpp](airdcpp "AirDC++ is an easy way to share files between users. It is easy to adopt for new users but also includes many more advanced features.")
+- [alltube](alltube "HTML GUI for youtube-dl")
+- [Airsonic](Airsonic "Airsonic is free and open source media server. Its a self-hosted web-based media streamer that provides ubiquitous access to your music.")
+- [AssHama](AssHama "Plex HTTP Anidb Metadata Agent (HAMA).")
+- [Beets](Beets "Beets is a music tagger and library manager. It uses the MusicBrainz database and has many options for tagging and sorting music. It is used via the command line but does have a web interface for browsing your music library.")
+- [Booksonic](Booksonic "Booksonic is a Subsonic Server and Android client aimed at audiobooks.")
+- [Bookstack](Bookstack "BookStack is a simple, self-hosted, easy-to-use platform for organising and storing information. A platform to create documentation/wiki content built with PHP & Laravel")
+- [Bitwarden](Bitwarden "Solve your password management problems. The easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data.")
+- [Calibre-RDP and Calibre-WEB](Calibre-RDP-and-Calibre-WEB "")
+- [Coder](Coder "")
+- [Deluge](Deluge "")
+- [DelugeVPN](DelugeVPN "")
+- [Drive STRM](Drive-STRM "")
+- [EPMS](EPMS "")
+- [Filebot](Filebot "")
+- [Filebrowser](Filebrowser "")
+- [Funkwhale](Funkwhale "")
+- [Gazee](Gazee "")
+- [Gitea](Gitea "")
+- [Glances](Glances "")
+- [Goplaxt](Goplaxt "")
+- [Guacamole](Guacamole "")
+- [Handbrake](Handbrake "")
+- [Heimdall](Heimdall "")
+- [Hetzner NFS VLAN](Hetzner-NFS-VLAN "")
+- [InvoiceNinja](InvoiceNinja "")
+- [Jellyfin](Jellyfin "")
+- [Jirafeau](Jirafeau "")
+- [JDownloader2](JDownloader2 "")
+- [KCPTUN](KCPTUN "")
+- [Kitana](Kitana "")
+- [LazyLibrarian](LazyLibrarian "")
+- [Logarr](Logarr "")
+- [Mediabutler](Mediabutler "")
+- [Mellow](Mellow "")
+- [Minecraft](Minecraft "")
+- [Monitorr](Monitorr "")
+- [Nextcloud](Nextcloud "")
+- [NowShowing](NowShowing "")
+- [NZBHydra (v1)](NZBHydra-(v1) "")
+- [Organizr (v1)](Organizr-(v1) "")
+- [Plex 2](Plex-2 "")
+- [Pyload](Pyload "")
+- [qBittorrent](qBittorrent "")
+- [Quassel](Quassel "")
+- [RadarrX](RadarrX "")
+- [SonarrX](SonarrX "")
+- [Speedtest](Speedtest "")
+- [SSHswifty](SSHswifty "")
+- [Subsonic](Subsonic "")
+- [SyncLounge](SyncLounge "")
+- [Telly](Telly "")
+- [TheLounge](TheLounge "")
+- [Unifi](Unifi "")
+- [Watchtower](Watchtower "")
+- [Wordpress](Wordpress "")
+- [Xteve](Xteve "")
+- [ZNC](ZNC "")
 
 # Misc Guides
 
 ## **Plex**
-- [[Custom python plexlibrary libraries]]
-- [[Speed up Plex]]
-- [[Tautulli Custom Scripts]]
-- [[Plex Scanners and Agents]]
+- [Custom python plexlibrary libraries](/Cloudbox/Community/wiki/Custom-python-plexlibrary-libraries "")
+- [Speed up Plex](/Cloudbox/Community/wiki/Speed-up-Plex "")
+- [Tautulli Custom Scripts](/Cloudbox/Community/wiki/Tautulli-Custom-Scripts "")
+- [Plex Scanners and Agents](/Cloudbox/Community/wiki/Plex-Scanners-and-Agents "")
 
 ## **Downloading**
-- [[AMZN Release Method]]
-- [[Hardlinking Guide]]
-- [[Quality Release Groups]]
-- [[Silent's Naming Convention]]
-- [[Simple Renaming]]
-- [[Trakt Lists]]
-- [[You-Tube]]
+- [AMZN Release Method](/Cloudbox/Community/wiki/AMZN-Release-Method "")
+- [Hardlinking Guide](/Cloudbox/Community/wiki/Hardlinking-Guide "")
+- [Quality Release Groups](/Cloudbox/Community/wiki/Quality-Release-Groups "")
+- [Silent's Naming Convention](/Cloudbox/Community/wiki/Silent's-Naming-Convention "")
+- [Simple Renaming](/Cloudbox/Community/wiki/Simple-Renaming "")
+- [Trakt Lists](/Cloudbox/Community/wiki/Trakt-Lists "")
+- [YouTube Channels](/Cloudbox/Community/wiki/Downloading-YouTube-channels "")
 
 ## **Linux Stuff**
-- [[Cloudbox Aliases]]
-- [[User crontab example]]
+- [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
+- [User crontab example](/Cloudbox/Community/wiki/User-crontab-example "")
 
 ## **General Stuff**
 
-- [[IPTV]]
-- [[NZBGet]]
-- [[Varken]]
-- [[Handy command list]]
+- [IPTV](/Cloudbox/Community/wiki/IPTV "")
+- [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
+- [Varken](/Cloudbox/Community/wiki/Varken "")
+- [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
