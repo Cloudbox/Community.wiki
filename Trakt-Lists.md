@@ -28,7 +28,7 @@
 - [50 Best Christmas Movies](https://trakt.tv/users/quackster/lists/50-best-christmas)
 - [50 Best Christmas Movies - Rotten Tomatoes](https://trakt.tv/users/lish408/lists/rotten-tomatoes-50-best-christmas-movies-of-all-time)
 - [Many Christmas Movies](https://trakt.tv/users/quackster/lists/many-christmas-movies)
-- [Kids Christmas Movies](https://trakt.tv/users/enormoz/lists/xmas-movies)
+- [Many Christmas Movies](https://trakt.tv/users/enormoz/lists/christmas-movies)
 - [Halloween Movies](https://trakt.tv/users/petermesh/lists/halloween-movies)
 
 ### Misc/Users with many different lists
