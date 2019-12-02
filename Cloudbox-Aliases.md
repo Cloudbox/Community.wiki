@@ -87,6 +87,10 @@ community-update() {
   cd -;
 }
 ```
+Save and exit nano by pressing Ctrl+X, and then run `source ~/.bashrc` to make the aliases available.
+
+Now you can run `community-list` to see a list of all available tags or you can run `community radarrx` to install or update radarrx.
+
 ## Zsh
 
 Edit .zshrc with `nano ~/.zshrc` and add the following:
