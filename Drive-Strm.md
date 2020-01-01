@@ -10,7 +10,7 @@ Once installed you need to edit the config file to match your setup
 
 I suggest creating a new google project and keys for this
 
-`Nano /opt/drive_strm/config.json`
+`nano /opt/drive_strm/config.json`
 
 
 ```
