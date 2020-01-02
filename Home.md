@@ -61,6 +61,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [SSHswifty](SSHswifty "")
 - [Subsonic](Subsonic "")
 - [SyncLounge](SyncLounge "")
+- [Tdarr](/Cloudbox/Community/wiki/Tdarr "Audio/Video Library Analytics & Transcode/Remux Automation")
 - [Telly](Telly "")
 - [TheLounge](TheLounge "")
 - [Unifi](Unifi "")
