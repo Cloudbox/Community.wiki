@@ -1,7 +1,7 @@
 # Tdarr Beta - Audio/Video Library Analytics & Transcode/Remux Automation*
-Tdarr is a self hosted web-app for automating media library transcode/remux management and making sure your files are exactly how you need them to be in terms of codecs/streams/containers etc. Designed to work alongside Sonarr/Radarr and built with the aim of modularisation, parallelisation and scalability, each library you add has its own transcode settings, filters and schedule. Workers can be fired up and closed down as necessary, and are split into 3 types - 'general', 'transcode' and 'health check'. Worker limits can be managed by the scheduler as well as manually.*
+> Tdarr is a self hosted web-app for automating media library transcode/remux management and making sure your files are exactly how you need them to be in terms of codecs/streams/containers etc. Designed to work alongside Sonarr/Radarr and built with the aim of modularisation, parallelisation and scalability, each library you add has its own transcode settings, filters and schedule. Workers can be fired up and closed down as necessary, and are split into 3 types - 'general', 'transcode' and 'health check'. Worker limits can be managed by the scheduler as well as manually.*
 
-*_Information pulled from Tdarr github._
+_Ref: https://github.com/HaveAGitGat/Tdarr._
 
 # Tdarr on Cloudbox
 To utilize tdarr on Cloudbox you need the [community repo](https://github.com/Cloudbox/Community/wiki/Install). 
