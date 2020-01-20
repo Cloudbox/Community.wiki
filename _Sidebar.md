@@ -25,6 +25,7 @@
 - [[JDownloader2]]
 - [[Mylar]]
 - [[NZBGet]]
+- [[Ouroboros]]
 - [[qBittorrent]]
 - [[SyncLounge]]
 - [[Tdarr]]
