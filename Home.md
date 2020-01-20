@@ -51,6 +51,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [NowShowing](NowShowing "")
 - [NZBHydra (v1)](NZBHydra-(v1) "")
 - [Organizr (v1)](Organizr-(v1) "")
+- [[Ouroboros]]
 - [Plex 2](Plex-2 "")
 - [Pyload](Pyload "")
 - [qBittorrent](qBittorrent "")
