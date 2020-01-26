@@ -5,10 +5,10 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 ---
 # Install Guides
 
-## **Repository**
+## Repository
 - [Install](Install "An install guide for the Cloubox/Community repository.")
 
-## **Apps**
+## Apps
 - [arrX](/Cloudbox/Community/wiki/arrX "Create multiple (Sonarr / Radarr / Bazarr) containers.") (SonarrX, RadarrX, BazarrX)
 - [airdcpp](airdcpp "AirDC++ is an easy way to share files between users. It is easy to adopt for new users but also includes many more advanced features.")
 - [alltube](alltube "HTML GUI for youtube-dl")
@@ -73,13 +73,13 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 # Misc Guides
 
-## **Plex**
+## Plex
 - [Custom python plexlibrary libraries](/Cloudbox/Community/wiki/Custom-python-plexlibrary-libraries "")
 - [Speed up Plex](/Cloudbox/Community/wiki/Speed-up-Plex "")
 - [Tautulli Custom Scripts](/Cloudbox/Community/wiki/Tautulli-Custom-Scripts "")
 - [Plex Scanners and Agents](/Cloudbox/Community/wiki/Plex-Scanners-and-Agents "")
 
-## **Downloading**
+## Downloading
 - [AMZN Release Method](/Cloudbox/Community/wiki/AMZN-Release-Method "")
 - [Hardlinking Guide](/Cloudbox/Community/wiki/Hardlinking-Guide "")
 - [Quality Release Groups](/Cloudbox/Community/wiki/Quality-Release-Groups "")
@@ -88,11 +88,11 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [Trakt Lists](/Cloudbox/Community/wiki/Trakt-Lists "")
 - [YouTube Channels](/Cloudbox/Community/wiki/Downloading-YouTube-channels "")
 
-## **Linux Stuff**
+## Linux Stuff
 - [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
 - [User crontab example](/Cloudbox/Community/wiki/User-crontab-example "")
 
-## **General Stuff**
+## General Stuff
 
 - [IPTV](/Cloudbox/Community/wiki/IPTV "")
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
