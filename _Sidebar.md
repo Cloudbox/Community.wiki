@@ -1,7 +1,5 @@
 # [[Home]]
 
----
-
 # Install Guides
 
 ## Repository
