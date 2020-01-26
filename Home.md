@@ -73,11 +73,25 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 # Misc Guides
 
+## General Stuff
+
+- [IPTV](/Cloudbox/Community/wiki/IPTV "")
+- [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
+- [Varken](/Cloudbox/Community/wiki/Varken "")
+- [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
+
+## Linux Stuff
+- [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
+- [User crontab example](/Cloudbox/Community/wiki/User-crontab-example "")
+
 ## Plex
 - [Custom python plexlibrary libraries](/Cloudbox/Community/wiki/Custom-python-plexlibrary-libraries "")
 - [Speed up Plex](/Cloudbox/Community/wiki/Speed-up-Plex "")
 - [Tautulli Custom Scripts](/Cloudbox/Community/wiki/Tautulli-Custom-Scripts "")
 - [Plex Scanners and Agents](/Cloudbox/Community/wiki/Plex-Scanners-and-Agents "")
+
+## Organizr
+- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 
 ## Downloading
 - [AMZN Release Method](/Cloudbox/Community/wiki/AMZN-Release-Method "")
@@ -88,13 +102,5 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [Trakt Lists](/Cloudbox/Community/wiki/Trakt-Lists "")
 - [YouTube Channels](/Cloudbox/Community/wiki/Downloading-YouTube-channels "")
 
-## Linux Stuff
-- [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
-- [User crontab example](/Cloudbox/Community/wiki/User-crontab-example "")
 
-## General Stuff
 
-- [IPTV](/Cloudbox/Community/wiki/IPTV "")
-- [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
-- [Varken](/Cloudbox/Community/wiki/Varken "")
-- [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
