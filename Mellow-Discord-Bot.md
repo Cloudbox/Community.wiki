@@ -10,8 +10,7 @@ Follow these steps...
 
 1. `cd ~/community`
 2. `sudo ansible-playbook community.yml --tags mellow`
-3. Navigate to https://mellow.domain.com
-3a. username: `mellow` password `default`
+3. Navigate to https://mellow.domain.com (username: `mellow` password `default`)
 4. Set up administrator username + password.
 5. Go to [this link and log into Discord.](https://discordapp.com/developers/applications/)
 6. Create a `New Application`.
