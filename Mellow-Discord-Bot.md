@@ -3,7 +3,7 @@ Follow these steps...
 
 **DISCLAIMER: Ombi is the only supported platform right now. Sonarr + Radarr + Tautulli support to come later.**
 
-**AS OF JANUARY 31, 2020: Sonarr and Radarr are both fully supported for searching and adding new content. Please switch to the new `develop` branch or tag.**
+**AS OF JANUARY 31ST, 2020: Sonarr and Radarr are both fully supported for searching and adding new content. Please switch to the new `develop` branch or tag.**
 
 ***
 
