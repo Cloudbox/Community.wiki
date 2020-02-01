@@ -2,12 +2,16 @@
 Follow these steps...
 
 **DISCLAIMER: Ombi is the only supported platform right now. Sonarr + Radarr + Tautulli support to come later.**
+
+**AS OF JANUARY 31, 2020: Sonarr and Radarr are both fully supported for searching and adding new content. Please switch to the new `develop` branch or tag.**
+
 ***
 
 
 1. `cd ~/community`
 2. `sudo ansible-playbook community.yml --tags mellow`
 3. Navigate to https://mellow.domain.com
+3a. username: `mellow` password `default`
 4. Set up administrator username + password.
 5. Go to [this link and log into Discord.](https://discordapp.com/developers/applications/)
 6. Create a `New Application`.
