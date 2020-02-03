@@ -8,7 +8,7 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
-**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones.
+   _**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones._
 
    ```yaml
    sonarrx:
@@ -26,7 +26,8 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 
 1. Edit `settings.yml` and change the radarrx roles to what you want:
 
-**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones.
+   _**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones._
+
    ```yaml
    radarrx:
     roles: ["", 1080webdl, 1080remux]
