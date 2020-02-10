@@ -16,11 +16,13 @@ Now, copy the part after people/ and paste it into where the actors name should 
 
 `traktarr movies -t person -a 'christopher-lee-720aecc5-2da9-494e-8f93-12811e3e9487' -l 100`
 
-It will now pull down the correcto actors movie and load them into Radarr.
+It will now pull down the correct actors movie and load them into Radarr.
 
 _Note: For Mediabox/Feederbox setups, this can be install in either system._ 
 
 ## How To Set Up Multiple Instance Of Traktarr
+
+< desimaniac: could prob be replaced with a script that calls on different config files >
 
 _Note: You will only need this if you are running multiple instance of sonarrx or radarrx because this will point to different instances of sonarr, for example using it for animes specific sonarr or 1080remux radarr movies and we will use systemd no cron job. Also this is assuming you have installed [Traktarr](https://github.com/l3uddz/Traktarr) (by [l3uddz](https://github.com/l3uddz/))_
 
