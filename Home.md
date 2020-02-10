@@ -79,6 +79,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
 - [Varken](/Cloudbox/Community/wiki/Varken "")
 - [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
+- [[Traktarr Tips]]
 
 ## Linux Stuff
 - [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
@@ -104,6 +105,5 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 ## STRM
 - [[Drive Strm]]
-
 
 
