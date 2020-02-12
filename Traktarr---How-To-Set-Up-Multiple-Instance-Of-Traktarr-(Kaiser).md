@@ -1,6 +1,6 @@
-## How To Set Up Multiple Instance Of Traktarr (originally by Kaiser; modified by desimaniac)
+_Originally by Kaiser; modified by desimaniac_
 
-_< desimaniac: could prob be replaced with a script that calls on different config files >_
+_< desimaniac: could also be replaced with a script that calls on different config files >_
 
 _Note: You will only need this if you are running multiple instance of sonarrx or radarrx because this will point to different instances of sonarr, for example using it for animes specific sonarr or 1080remux radarr movies and we will use systemd, no cron job. Also this is assuming you have installed [Traktarr](https://github.com/l3uddz/Traktarr) (by [l3uddz](https://github.com/l3uddz/))_
 
