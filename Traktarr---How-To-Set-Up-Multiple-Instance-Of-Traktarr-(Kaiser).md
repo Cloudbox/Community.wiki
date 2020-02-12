@@ -11,10 +11,8 @@ _Note: You will only need this if you are running multiple instance of sonarrx o
    ```bash
    cp /opt/traktarr/config.json /opt/traktarr/config-animes.json
    ```
-activity-animes.log
-config-animes.json
 
-_Note: Don't forget to edit the new `config-animes.json` file to add your sonarrx or radarrx api key._
+   _Note: Don't forget to edit the new `config-animes.json` file to add your sonarrx or radarrx api key._
 
 ### Systemd Setup
 
