@@ -47,6 +47,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [Mellow](Mellow "")
 - [Minecraft](Minecraft "")
 - [Monitorr](Monitorr "")
+- [Mylar](Mylar "Mylar is an automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents. Also provides an OPDS server distribution.")
 - [Nextcloud](Nextcloud "")
 - [NowShowing](NowShowing "")
 - [NZBHydra (v1)](NZBHydra-(v1) "")
