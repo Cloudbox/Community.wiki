@@ -26,6 +26,7 @@ _Note: You will only need this if you are running multiple instance of sonarrx o
    ```bash
    sudo nano traktarr-animes.service
    ```
+
 1. Edit the `ExecStart=/usr/bin/python3 /opt/traktarr.py run` to `ExecStart=/usr/bin/python3 /opt/traktarr.py --config '/opt/trackarr/config-animes.json' --logfile '/opt/trackarr/activity-animes.log' run`.
 
    save the file by pressing
@@ -35,6 +36,14 @@ _Note: You will only need this if you are running multiple instance of sonarrx o
    Then to exit
    ```bash
    ctrl + x
+   ```
+
+1. Enable and start the service
+
+   ```bash
+   sudo systemctl daemon-reload
+   sudo systemctl enable traktarr-animes.service
+   sudo systemctl start traktarr-animes.service
    ```
 
 ### Shortcut
