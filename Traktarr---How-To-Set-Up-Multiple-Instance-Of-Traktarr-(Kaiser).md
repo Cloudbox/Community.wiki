@@ -55,7 +55,10 @@ Lastly we are going to make a shortcut called 'traktarr-animes' so that we can a
    ```bash
    #!/bin/bash
  
-   /usr/bin/python3 /opt/traktarr.py --config '/opt/trackarr/config-animes.json' --logfile '/opt/trackarr/activity-animes.log' "$@"
+   CONFIGFILE='config-animes.json'
+   LOGFILE='activity-animes.log'
+
+   /usr/bin/python3 /opt/traktarr.py --config "/opt/trackarr/$CONFIGFILE" --logfile "/opt/trackarr/$LOGFILE" "$@"
    ```
 
    save the file by pressing
