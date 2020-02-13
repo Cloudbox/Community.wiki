@@ -27,7 +27,7 @@ _Note: You will only need this if you are running multiple instance of sonarrx o
    sudo nano traktarr-animes.service
    ```
 
-1. Edit the `ExecStart=/usr/bin/python3 /opt/traktarr.py run` to `ExecStart=/usr/bin/python3 /opt/traktarr.py --config '/opt/trackarr/config-animes.json' --logfile '/opt/trackarr/activity-animes.log' run`.
+1. Edit the `ExecStart=/usr/bin/python3 /opt/traktarr.py run` to `ExecStart=/usr/bin/python3 /opt/traktarr/traktarr.py --config '/opt/traktarr/config-animes.json' --logfile '/opt/traktarr/activity-animes.log' run`.
 
    save the file by pressing
    ```bash
@@ -58,7 +58,7 @@ Lastly we are going to make a shortcut called 'traktarr-animes' so that we can a
    CONFIGFILE='config-animes.json'
    LOGFILE='activity-animes.log'
 
-   /usr/bin/python3 /opt/traktarr.py --config "/opt/trackarr/$CONFIGFILE" --logfile "/opt/trackarr/$LOGFILE" "$@"
+   /usr/bin/python3 /opt/traktarr/traktarr.py --config "/opt/traktarr/$CONFIGFILE" --logfile "/opt/traktarr/$LOGFILE" "$@"
    ```
 
    save the file by pressing
