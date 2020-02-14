@@ -1,8 +1,3 @@
-### listrr.pro
-This tool has been created by [TheUltimateC0der](https://github.com/TheUltimateC0der) to give something back to the awesome CB community for many hours of helping hands.
-
-With [listrr.pro](https://listrr.pro) you can create lists that get updated every 24 hours completely automated.
-
 ### TV
 ***
 - [TV Shows By Network](https://trakt.tv/users/aclo_networks/lists)
