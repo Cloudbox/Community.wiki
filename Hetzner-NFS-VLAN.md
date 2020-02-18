@@ -88,11 +88,13 @@ There are 3 phases to the setup. They are broken down below.
 
 Simply run the following commands on their respective servers:
 
+## NFS Server (Feederbox)
+
 ```
 sudo ansible-playbook community.yml --tags hetzner_nfs_server_uninstall
 ```
 
-and
+## NFS Client (Mediabox)
 
 ```
 sudo ansible-playbook community.yml --tags hetzner_nfs_client_unmount
