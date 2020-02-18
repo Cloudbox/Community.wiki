@@ -7,7 +7,7 @@ _Note 2: This setup has been tested to work with standard Unionfs/Rclone VFS set
 
 # Install
 
-In this example, we'll set our Mediabox as the NFS server and our Feederbox as the NFS client - this is so that the feeder data can be available to the media server.
+In this example, we'll set our Feederbox as the NFS server and our Mediabox as the NFS client - this is so that the feeder data can be available to the media server.
 
 There are 3 phases to the setup. They are broken down below. 
 
@@ -29,7 +29,7 @@ There are 3 phases to the setup. They are broken down below.
 
      [![](https://i.imgur.com/PlJ0ays.png)](https://i.imgur.com/PlJ0ays.png)
 
-## NFS Server (Mediabox)
+## NFS Server (Feederbox)
 
 1. Setup the Ansible role config.
 
@@ -55,7 +55,7 @@ There are 3 phases to the setup. They are broken down below.
    sudo ansible-playbook community.yml --tags hetzner_nfs_server
    ```
 
-## NFS Client (Feederbox)
+## NFS Client (Mediabox)
 
 
 1. Setup the Ansible role config.
