@@ -43,7 +43,13 @@ Included PIA OpenVPN end point options are.
 * `Belgium.ovpn       France.ovpn          Italy.ovpn          Norway.ovpn    Sweden.ovpn         US Atlanta.ovpn      US Houston.ovpn       US Washington DC.ovpn`
 * `Brazil.ovpn        Czech Republic.ovpn  Hong Kong.ovpn      Japan.ovpn     Poland.ovpn         Switzerland.ovpn     US California.ovpn    US Las Vegas.ovpn  US West.ovpn`
 
+## Tips
 
+* If you run into issues check settings.yml created/modified during installation step #1 above. 
+  * If your endpoint has spaces you can use single quotes in the settings.yml ex.)   `vpn_endpoint: 'CA Toronto.ovpn'` 
+* After checking/fixing settings.yml execute `sudo rm -rf /opt/delugevpn` 
+  * WARNING: this will delete all files and folder in /opt/delugevpn, backup first if you need anything)
+* Follow installation step #2 from above again 
 
 
 
