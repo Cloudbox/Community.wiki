@@ -9,73 +9,91 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 - [Install](Install "An install guide for the Cloubox/Community repository.")
 
 ## Apps
-- [arrX](/Cloudbox/Community/wiki/arrX "Create multiple (Sonarr / Radarr / Bazarr) containers.") (SonarrX, RadarrX, BazarrX)
-- [airdcpp](airdcpp "AirDC++ is an easy way to share files between users. It is easy to adopt for new users but also includes many more advanced features.")
-- [alltube](alltube "HTML GUI for youtube-dl")
-- [Airsonic](Airsonic "Airsonic is free and open source media server. Its a self-hosted web-based media streamer that provides ubiquitous access to your music.")
-- [AssHama](AssHama "Plex HTTP Anidb Metadata Agent (HAMA).")
-- [Beets](Beets "Beets is a music tagger and library manager. It uses the MusicBrainz database and has many options for tagging and sorting music. It is used via the command line but does have a web interface for browsing your music library.")
-- [Booksonic](Booksonic "Booksonic is a Subsonic Server and Android client aimed at audiobooks.")
-- [Bookstack](Bookstack "BookStack is a simple, self-hosted, easy-to-use platform for organising and storing information. A platform to create documentation/wiki content built with PHP & Laravel")
-- [Bitwarden](Bitwarden "Solve your password management problems. The easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data.")
-- [Calibre-RDP and Calibre-WEB](Calibre-RDP-and-Calibre-WEB "")
-- [Coder](Coder "")
-- [Deluge](Deluge "")
-- [DelugeVPN](DelugeVPN "")
-- [Drive STRM](Drive-STRM "")
-- [EPMS](EPMS "")
-- [Filebot](Filebot "")
-- [Filebrowser](Filebrowser "")
-- [Funkwhale](Funkwhale "")
-- [Gazee](Gazee "")
-- [Gitea](Gitea "")
-- [Glances](Glances "")
-- [Goplaxt](Goplaxt "")
-- [Guacamole](Guacamole "")
-- [Handbrake](Handbrake "")
-- [Heimdall](Heimdall "")
-- [Hetzner NFS VLAN](Hetzner-NFS-VLAN "")
-- [InvoiceNinja](InvoiceNinja "")
-- [Jellyfin](Jellyfin "")
-- [Jirafeau](Jirafeau "")
-- [JDownloader2](JDownloader2 "")
-- [KCPTUN](KCPTUN "")
-- [Kitana](Kitana "")
-- [LazyLibrarian](LazyLibrarian "")
-- [Logarr](Logarr "")
-- [Mediabutler](Mediabutler "")
-- [Mellow](Mellow "")
-- [Minecraft](Minecraft "")
-- [Monitorr](Monitorr "")
-- [Mylar](Mylar "Mylar is an automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents. Also provides an OPDS server distribution.")
-- [Nextcloud](Nextcloud "")
-- [NowShowing](NowShowing "")
-- [NZBHydra (v1)](NZBHydra-(v1) "")
-- [Organizr (v1)](Organizr-(v1) "")
-- [[Ouroboros]]
-- [Plex 2](Plex-2 "")
-- [Pyload](Pyload "")
-- [qBittorrent](qBittorrent "")
-- [Quassel](Quassel "")
-- [RadarrX](RadarrX "")
-- [SonarrX](SonarrX "")
-- [Speedtest](Speedtest "")
-- [SSHswifty](SSHswifty "")
-- [Subsonic](Subsonic "")
-- [SyncLounge](SyncLounge "")
-- [Tdarr](/Cloudbox/Community/wiki/Tdarr "Audio/Video Library Analytics & Transcode/Remux Automation")
-- [Telly](Telly "")
-- [TheLounge](TheLounge "")
-- [Unifi](Unifi "")
-- [Watchtower](Watchtower "")
-- [Wordpress](Wordpress "")
-- [Xteve](Xteve "")
-- [ZNC](ZNC "")
+| App Name         | Wiki                                                     | Official                                                     | Description                                                  |
+| ---------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| airdcpp          |                                                          | [gangefors/airdcpp-webclient](https://hub.docker.com/r/gangefors/airdcpp-webclient) | AirDC++ Web Client Docker image                              |
+| airsonic         |                                                          | [linuxserver/airsonic](https://hub.docker.com/r/linuxserver/airsonic) | web-based media streamer                                     |
+| alltube          |                                                          | [rudloff/alltube](https://hub.docker.com/r/rudloff/alltube)  | HTML GUI for youtube-dl                                      |
+| asshama          |                                                          | [ZeroQI/Hama.bundle](https://github.com/ZeroQI/Hama.bundle)  | HTTP Anidb Metadata Agent                                    |
+| bazarrx          |                                                          | [linuxserver/bazarr](https://hub.docker.com/r/linuxserver/bazarr) | Companion application to Sonarr and Radarr to manage and download subtitles |
+| beets            |                                                          | [linuxserver/beets](https://hub.docker.com/r/linuxserver/beets) | Music library manager                                        |
+| bitwarden        |                                                          | [bitwardenrs/server](https://hub.docker.com/r/bitwardenrs/server) | Bitwarden server API implementation written in Rust          |
+| booksonic        |                                                          | [linuxserver/booksonic](https://hub.docker.com/r/linuxserver/booksonic) | Subsonic compatible app to stream your audiobooks to any pc or android phone |
+| bookstack        |                                                          | [linuxserver/bookstack](https://hub.docker.com/r/linuxserver/bookstack) | Wiki designed for creating beautiful documentation           |
+| calibre-rdp      |                                                          | [cgspeck/docker-rdp-calibre](https://hub.docker.com/r/cgspeck/docker-rdp-calibre) | Calibre Server and Calibre X Web GUI                         |
+| calibre-web      |                                                          | [linuxserver/calibre-web](https://hub.docker.com/r/linuxserver/calibre-web) | Web interface for browsing, reading and downloading eBooks using an existing Calibre database |
+| coder            |                                                          | [cdr/code-server](https://github.com/cdr/code-server)        | VS Code running on a remote server, accessible through the browser. |
+| couchpotato      |                                                          | [linuxserver/couchpotato](https://hub.docker.com/r/linuxserver/couchpotato) | Automatic movie NZB and torrent downloader                   |
+| deezloader-remix |                                                          | [bocki/deezloaderrmx](https://hub.docker.com/r/bocki/deezloaderrmx) | Download songs, playlists and albums directly from Deezer's Server |
+| deluge           |                                                          | [linuxserver/deluge](https://hub.docker.com/r/linuxserver/deluge) | Lightweight BitTorrent client                                |
+| delugevpn        |                                                          | [binhex/arch-delugevpn](https://hub.docker.com/r/binhex/arch-delugevpn) | Arch Linux base running Deluge, OpenVPN and Privoxy          |
+| embystat         |                                                          | [uping/embystat](https://hub.docker.com/r/uping/embystat)    | Standalone Emby statistics server                            |
+| epms             |                                                          | [mjarends/extendedpersonalmedia-agent](https://bitbucket.org/mjarends/extendedpersonalmedia-agent.bundle.git) | Advanced Metadata Agent for personal media files             |
+| filebot          |                                                          | [jlesage/filebot](https://hub.docker.com/r/jlesage/filebot)  | Tool for organizing and renaming your movies, tv shows or anime, and music well as downloading subtitles and artwork |
+| filebrowser      |                                                          | [filebrowser/filebrowser](https://hub.docker.com/r/filebrowser/filebrowser) | File management web interface to upload, delete, preview, rename and edit your files |
+| filezilla        |                                                          | [jlesage/filezilla](https://hub.docker.com/r/jlesage/filezilla) | FileZilla is a cross-platform graphical FTP, SFTP, and FTPS file management tool with a vast list of features |
+| funkwhale        |                                                          | [thetarkus/funkwhale](https://hub.docker.com/r/thetarkus/funkwhale) | Modern, self-hosted, free and open-source music server       |
+| gazee            |                                                          | [linuxserver/gazee](https://hub.docker.com/r/linuxserver/gazee) | WebApp Comic Reader for your favorite digital comics         |
+| gitea            |                                                          | [gitea/gitea](https://hub.docker.com/r/gitea/gitea)          | Community managed painless self-hosted Git service           |
+| glances          |                                                          | [satzisa/glances](https://hub.docker.com/r/satzisa/glances)  | monitoring tool which aims to present a large amount of monitoring information through a curses or Web based interface |
+| goplaxt          |                                                          | [xanderstrike/goplaxt](https://hub.docker.com/r/xanderstrike/goplaxt) | Alternative way to log Plex media playback to a Trackt account |
+| gotify           |                                                          | [gotify/server](https://hub.docker.com/r/gotify/server)      | simple server for sending and receiving messages using web sockets |
+| guacamole        |                                                          | [jasonbean/guacamole](https://hub.docker.com/r/jasonbean/guacamole) | Clientless remote desktop gateway that supports standard protocols like VNC and RDP |
+| handbrake        |                                                          | [jlesage/handbrake](https://hub.docker.com/r/jlesage/handbrake) | Tool for converting video from nearly any format to a selection of modern, widely supported codecs |
+| heimdall         |                                                          | [linuxserver/heimdall](https://hub.docker.com/r/linuxserver/heimdall) | a way to organize all the links to your most used web sites and web applications in a simple way |
+| invoiceninja     |                                                          | [rxwatcher/docker-invoiceninja-nginx](https://hub.docker.com/r/rxwatcher/docker-invoiceninja-nginx) | open-source invoicing and time-tracking app                  |
+| jdownloader2     |                                                          | [jlesage/jdownloader-2](https://hub.docker.com/r/jlesage/jdownloader-2) | Download management tool that makes downloading as easy and fast as it should be. |
+| jellyfin         |                                                          | [linuxserver/jellyfin](https://hub.docker.com/r/linuxserver/jellyfin) | Alternative to the proprietary Emby and Plex, to provide media from a dedicated server to end-user devices via multiple apps |
+| jirafeau         |                                                          | [jgeusebroek/jirafeau](https://hub.docker.com/r/jgeusebroek/jirafeau) | Allows you to easily upload a file and generate an unique link to it |
+| kcptun-client    |                                                          | [horjulf/kcptun](https://hub.docker.com/r/horjulf/kcptun)    | A Stable & Secure Tunnel based on KCP. Fast, reliable and reduces tunnel latency by up to 40% by using just a little bit more bandwidth. |
+| kcptun-server    |                                                          | [horjulf/kcptun](https://hub.docker.com/r/horjulf/kcptun)    | A Stable & Secure Tunnel based on KCP. Fast, reliable and reduces tunnel latency by up to 40% by using just a little bit more bandwidth. |
+| kitana           |                                                          | [pannal/kitana](https://github.com/pannal/Kitana)            | Responsive Plex plugin web frontend                          |
+| lazylibrarian    |                                                          | [thraxis/lazylibrarian-calibre](https://hub.docker.com/r/thraxis/lazylibrarian-calibre) | follow authors and grab ebooks and associated metadata       |
+| logarr           |                                                          | [monitorr/logarr-alpha](https://hub.docker.com/r/monitorr/logarr-alpha) | Self-hosted, single-page, log consolidation tool written in PHP |
+| mariadb          |                                                          | [linuxserver/mariadb](https://hub.docker.com/r/linuxserver/mariadb) | one of the most popular database servers. Made by the original developers of MySQL |
+| mediabutler      |                                                          | [mediabutler/server](https://hub.docker.com/r/mediabutler/server) | personal media companion, providing a unified experience for several applications that you may be using |
+| medusa           |                                                          | [linuxserver/medusa](https://hub.docker.com/r/linuxserver/medusa) | Automatic TV show downloader                                 |
+| mellow           |                                                          | [voidp/mellow](https://hub.docker.com/r/voidp/mellow)        | Connects Discord with your internal API's like OMBI, Sonarr, Radarr, and Tautulli. |
+| minecraft        |                                                          | [itzg/minecraft-server](https://hub.docker.com/r/itzg/minecraft-server) | Minecraft Server that will automatically download the latest stable version at startup |
+| mongodb          |                                                          | [mongo](https://hub.docker.com/_/mongo)                      | MongoDB document databases provide high availability and easy scalability |
+| monitorr         |                                                          | [monitorr/monitorr](https://hub.docker.com/r/monitorr/monitorr) | Webfront to live display the status of any webapp or service |
+| mylar            |                                                          | [linuxserver/mylar](https://hub.docker.com/r/linuxserver/mylar) | automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents |
+| nextcloud        |                                                          | [linuxserver/nextcloud](https://hub.docker.com/r/linuxserver/nextcloud) | self-hosted productivity platform that keeps you in control  |
+| nowshowing       |                                                          | [ninthwalker/nowshowing](https://hub.docker.com/r/ninthwalker/nowshowing) | provides a summary of new media that has recently been added to Plex |
+| nzbhydra         |                                                          | [linuxserver/hydra](https://hub.docker.com/r/linuxserver/hydra) | meta search for NZB indexers                                 |
+| ombix            |                                                          | [hotio/ombi](https://hub.docker.com/r/hotio/ombi)            | automatically gives your shared Plex or Emby users the ability to request content by themselves |
+| organizrv1       |                                                          | [lsiocommunity/organizr](https://hub.docker.com/r/lsiocommunity/organizr) | one stop shop for your Servers Frontend                      |
+| ouroboros        |                                                          | [pyouroboros/ouroboros](https://hub.docker.com/r/pyouroboros/ouroboros) | Ouroboros will monitor (all or specified) running docker containers and  update them to the (latest or tagged) available image in the remote  registry |
+| plex2            |                                                          | [cloudb0x/plex](https://hub.docker.com/r/cloudb0x/plex)      | Enhanced version of the [plexinc/pms-docker](https://github.com/plexinc/pms-docker) Docker image |
+| pyload           |                                                          | [cobraeti/pyload](https://hub.docker.com/r/cobraeti/pyload)  | Download Manager written in pure Python                      |
+| qbittorrent      |                                                          | [linuxserver/qbittorrent](https://hub.docker.com/r/linuxserver/qbittorrent) | Torrent client                                               |
+| quassel          |                                                          | [linuxserver/quassel-core](https://hub.docker.com/r/linuxserver/quassel-core) | modern, cross-platform, distributed IRC client, meaning that one (or  multiple) client(s) can attach to and detach from a central core |
+| radarrx          |                                                          | [hotio/radarr](https://hub.docker.com/r/hotio/radarr)        | automatically downloads movies via Usenet and BitTorrent     |
+| resilio-sync     |                                                          | [resilio/sync](https://hub.docker.com/r/resilio/sync)        | Fast, private file sharing for teams and individuals         |
+| rocketchat       |                                                          | [rocketchat/rocket.chat](https://hub.docker.com/r/rocketchat/rocket.chat) | Ultimate Open Source WebChat Platform                        |
+| sickchill        |                                                          | [linuxserver/sickchill](https://hub.docker.com/r/linuxserver/sickchill) | Automatic Video Library Manager and Downloader for TV Shows  |
+| sonarrx          |                                                          | [hotio/sonarr](https://hub.docker.com/r/hotio/sonarr)        | Automatic Video Library Manager and Downloader for TV Shows  |
+| speedtest        |                                                          | [satzisa/html5-speedtest](https://hub.docker.com/r/satzisa/html5-speedtest) | very lightweight Speedtest implemented in Javascript, using XMLHttpRequest and Web Workers |
+| sshwifty         |                                                          | [niruix/sshwifty](https://hub.docker.com/r/niruix/sshwifty)  | SSH and Telnet connector made for the Web                    |
+| subsonic         |                                                          | [theultimatecoder/subsonic](https://hub.docker.com/r/theultimatecoder/subsonic) | Subsonic music streamer                                      |
+| synclounge       |                                                          | [starbix/synclounge](https://hub.docker.com/r/starbix/synclounge) | Enjoy Plex with your friends. In Sync. Together.             |
+| tdarr            | [Link](https://github.com/Cloudbox/Community/wiki/Tdarr) | [haveagitgat/tdarr_aio](https://hub.docker.com/r/haveagitgat/tdarr_aio) | Audio/Video library analytics + transcode automation using FFmpeg/HandBrake + video health checking |
+| telly            |                                                          | [tellytv/telly](https://hub.docker.com/r/tellytv/telly)      | IPTV proxy for Plex Live written in Golang. Makes IPTV appear as a TV tuner for Plex LiveTV and DVR functions. |
+| thelounge        |                                                          | [linuxserver/thelounge](https://hub.docker.com/r/linuxserver/thelounge) | web IRC client that you host on your own server              |
+| transmissionvpn  |                                                          | [haugene/transmission-openvpn](https://hub.docker.com/r/haugene/transmission-openvpn) | Torrent client with integrated VPN capabilities              |
+| unifi            |                                                          | [linuxserver/unifi-controller](https://hub.docker.com/r/linuxserver/unifi-controller) | Software is a powerful, enterprise wireless software engine  ideal for high-density WiFi client deployments requiring low latency and high uptime performance |
+| unmanic          |                                                          | [josh5/unmanic](https://hub.docker.com/r/josh5/unmanic)      | Simple tool for optimising your video library to a single format |
+| vnstat           |                                                          | [amarston/vnstat-dashboard](https://hub.docker.com/r/amarston/vnstat-dashboard) | Provides beautiful hourly, daily, and monthly network activity statistics |
+| watchtower       |                                                          | [containrrr/watchtower](https://hub.docker.com/r/containrrr/watchtower) | process for automating Docker container base image updates   |
+| wordpress        |                                                          | [wordpress](https://hub.docker.com/_/wordpress)              | The WordPress rich content management system can utilize plugins, widgets, and themes |
+| xteve            |                                                          | [dnsforge/xteve](https://hub.docker.com/r/dnsforge/xteve)    | xTeVe emulates a SiliconDust HDHomeRun OTA tuner, which allows it to  expose IPTV style channels to software, which would not normally support it |
+| znc              |                                                          | [horjulf/docker-znc](https://hub.docker.com/r/horjulf/docker-znc) | IRC network bouncer or BNC                                   |
+
 
 # Misc Guides
 
 ## General Stuff
-
+- [Multiple Radarr/Sonarr/Lidarr/etc](/Cloudbox/Community/wiki/arrX "")
 - [IPTV](/Cloudbox/Community/wiki/IPTV "")
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
 - [Varken](/Cloudbox/Community/wiki/Varken "")
