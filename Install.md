@@ -27,7 +27,7 @@ cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git r
 
 ## Installing individual apps, or "tags"
 
-This works in the same way as Cloudbox itself:
+Once the setup has been done as described above, This works in the same way as Cloudbox itself:
 
 ```bash
 cd ~/community && sudo ansible-playbook community.yml --tags "TAG"
