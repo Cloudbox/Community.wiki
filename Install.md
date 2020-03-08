@@ -24,3 +24,11 @@ cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git re
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git reset --hard @{u} &> /dev/null
 ```
+
+## Installing individual apps, or "tags"
+
+This works in the same way as Cloudbox itself:
+
+```bash
+cd ~/community && sudo ansible-playbook community.yml --tags "TAG"
+```
