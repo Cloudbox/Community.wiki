@@ -1,5 +1,5 @@
 ## IMPORTANT NOTE: 
-This is now built into Cloudbox's `adv_settings.yml`. You can change the value and _reinstall Plex_ and it will do it for you. The deprecated manual way is seen below.
+For the `Plex` role, this is now built into Cloudbox's `adv_settings.yml`. You can change the value and _reinstall Plex_ and it will do it for you. The deprecated manual way is seen below.
 
 ***
 
