@@ -25,3 +25,29 @@ Press CTRL + D
 
 docker start plex
 ```
+## Emby
+```
+docker stop emby
+cd /opt/emby/data/
+sqlite3 library.db
+pragma default_cache_size;
+# (this will show current size)
+pragma default_cache_size = 5000000;
+pragma default_cache_size;
+# (this will show current size, just to check it worked)
+.exit
+docker start emby
+```
+## Jellyfin
+```
+docker stop jellyfin
+cd /opt/jellyfin/data/data/
+sqlite3 library.db
+pragma default_cache_size;
+# (this will show current size)
+pragma default_cache_size = 5000000;
+pragma default_cache_size;
+# (this will show current size, just to check it worked)
+.exit
+docker start jellyfin
+```
