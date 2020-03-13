@@ -106,7 +106,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 
 ## Plex
 - [Custom python plexlibrary libraries](/Cloudbox/Community/wiki/Custom-python-plexlibrary-libraries "")
-- [Speed up Plex](/Cloudbox/Community/wiki/Speed-up-Plex "")
+- [Speed up Plex / Emby / Jellyfin](/Cloudbox/Community/wiki/Speed-up-Plex---Emby---Jellyfin "")
 - [Tautulli Custom Scripts](/Cloudbox/Community/wiki/Tautulli-Custom-Scripts "")
 - [Plex Scanners and Agents](/Cloudbox/Community/wiki/Plex-Scanners-and-Agents "")
 
