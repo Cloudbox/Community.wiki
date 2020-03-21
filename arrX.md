@@ -82,9 +82,9 @@ ALSO NOTE: All apps will prefix subdomain and docker container names with the na
 
    ```yaml
    sonarrx:
-    roles: ['4k']
+    roles: [4k]
    radarrx:
-    roles: ['4k']
+    roles: [4k]
    ```
 
 1. Run the following tags:
