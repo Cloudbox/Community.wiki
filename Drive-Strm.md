@@ -10,7 +10,7 @@ Once installed you need to edit the config file to match your setup
 
 I suggest creating a new google project and keys for this
 
-`nano /opt/drive_strm/config.json`
+`sudo nano /opt/drive_strm/config.json`
 
 
 ```
@@ -62,7 +62,7 @@ Save the config.
 
 Restart the docker for your config to kick in
 
-`Docker restart drive_strm`
+`sudo docker restart drive_strm`
 
 Now leave this to run for a while can take hrs depending on the size of library and if you are choosing to make transcoded
 options
