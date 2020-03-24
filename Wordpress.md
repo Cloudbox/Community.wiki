@@ -7,6 +7,8 @@ wordpress:
 ```
 You can change the subdomain to fit your own needs.
 
+If direct_domain is enabled, then subdomain wont be created. 
+
 2. Run the role as a normal community role.
 ```
 cd ~/community
