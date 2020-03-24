@@ -2,7 +2,8 @@
 1. Edit the `~/community/settings.yml` and add:
 ```
 wordpress:
-   subdomain: wordpress
+  direct_domain: no
+  subdomain: wordpress
 ```
 You can change the subdomain to fit your own needs.
 
