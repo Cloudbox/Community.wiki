@@ -16,13 +16,6 @@ Set your maxupload and storage location.   (There's currently a bug preventing u
 
 `sudo ansible-playbook community.yml --tags xbackbone`
 
-`docker stop xbackbone`
-
-`sudo chown -R 1000:1000 /opt/xbackbone`
-
-`docker restart xbackbone`
-
-
 Visit https://xbackbone.yourdomain.tld 
 
 Login info: admin:admin
