@@ -12,7 +12,9 @@ XBackBone is a simple, self-hosted, lightweight PHP file manager that support th
 
 `nano settings.yml`
 
-Set your maxupload and storage location.   (There's currently a bug preventing uploads longer than 30 seconds from completing)  [XBackBone Issue](https://github.com/SergiX44/XBackBone/issues/157)
+Set your maxupload and storage location.   
+There's currently a bug preventing uploads longer than 30 seconds from completing.  
+[XBackBone Issue](https://github.com/SergiX44/XBackBone/issues/157)
 
 `sudo ansible-playbook community.yml --tags xbackbone`
 
