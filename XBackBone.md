@@ -20,7 +20,7 @@ Set your maxupload and storage location.   (There's currently a bug preventing u
 
 `sudo chown -R 1000:1000 /opt/xbackbone`
 
-`docker start xbackbone`
+`docker restart xbackbone`
 
 
 Visit https://xbackbone.yourdomain.tld 
