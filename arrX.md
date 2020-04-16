@@ -1,8 +1,25 @@
 # Create multiple (Sonarr / Radarr / Bazarr) containers
 
+Read through this entire page, even if you are only installing one of the apps.  The instructions at the bottom of the page assume you have read the material at the top of the page.
+
 NOTE: the names have to be compliant with both domain names and docker names, so no funny business. Do not use anything but a-z and 0-9, no spaces, no commas, no colons, no dash, no exclamation marks, no nothing!
 
-ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarrs docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
+ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarr's docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
+
+In general terms:
+
+```yaml
+appname:
+  roles: ["", bing, bang. boing]
+```
+
+will create:
+  - appname
+  - appnamebing
+  - appnamebang
+  - appnameboing
+
+as docker containers, subdirectories, and data directories in `/opt`
 
 ## Create multiple Sonarr v3 container
 
