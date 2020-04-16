@@ -1,5 +1,7 @@
 Installs the CloudBox Community repository for extended functionality.
 
+**NOTE: It is assumed that you already have CloudBox installed and configured.**
+
 ## Install / Update Community Repo
 
 Run the following commands:
