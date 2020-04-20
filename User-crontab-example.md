@@ -41,17 +41,17 @@ This script deletes
 #####################################################
 
 # basic settings
-TARGET_FOLDER="/mnt/local/downloads/nzbs/{sabnzbd,nzbget}/complete/{radarr,sonarr}/" # find files in this folders
+TARGET_FOLDER="/mnt/local/downloads/nzbs/{sabnzbd,nzbget}/complete/{radarr,sonarr,lidarr}/" # find files in this folders
 FIND_SAMPLE_SIZE='100M' # files smaller then this are seen as samples and get deleted
 
 # advanced settings
 FIND=$(which find)
-FIND_BASE_CONDITION_WANTED='-type f -amin +600' #
+FIND_BASE_CONDITION_WANTED='-type f -amin +600'
 FIND_BASE_CONDITION_UNWANTED='-type f'
 FIND_ADD_NAME='-o -iname'
 FIND_DEL_NAME='! -iname'
-FIND_ACTION='-delete' # ''
-command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_WANTED} -size -${FIND_SAMPLE_SIZE} ${FIND_ACTION} > /dev/null 2>&1"
+FIND_ACTION='-not -path "*_UNPACK_*" -delete > /dev/null 2>&1'
+command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_WANTED} -size -${FIND_SAMPLE_SIZE} ${FIND_ACTION}"
 #echo "Executing ${command}"
 eval "${command}"
 
@@ -92,7 +92,7 @@ for ((i = 1; i < ${#UNWANTED_FILES[@]}; i++))
 do
     condition="${condition} ${FIND_ADD_NAME} '${UNWANTED_FILES[i]}'"
 done
-command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_UNWANTED} \( ${condition} \) ${FIND_ACTION} > /dev/null 2>&1"
+command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_UNWANTED} \( ${condition} \) ${FIND_ACTION}"
 #echo "Executing ${command}"
 eval "${command}"
 
@@ -100,11 +100,11 @@ for ((i = 0; i < ${#WANTED_FILES[@]}-1; i++))
 do
     condition2="${condition2} ${FIND_DEL_NAME} '${WANTED_FILES[i]}'"
 done
-command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_WANTED} \( ${condition2} \) ${FIND_ACTION} > /dev/null 2>&1"
+command="${FIND} ${TARGET_FOLDER} -mindepth 1 ${FIND_BASE_CONDITION_WANTED} \( ${condition2} \) ${FIND_ACTION}"
 #echo "Executing ${command}"
 eval "${command}"
 
-command="${FIND} ${TARGET_FOLDER} -mindepth 1 -type d -empty ${FIND_ACTION} > /dev/null 2>&1"
+command="${FIND} ${TARGET_FOLDER} -mindepth 1 -type d -empty ${FIND_ACTION}"
 #echo "Executing ${command}"
 eval "${command}"
 
