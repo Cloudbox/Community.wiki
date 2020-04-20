@@ -32,8 +32,7 @@ Note that this is just one example, not a list of things that any particular use
 
 Note that this script is specific to its author's setup when it was written.  It probably won't work for you as-is.  You'll need to edit the paths to match your situation.
 
-```
- more nzbget_cleanup.sh
+```Bash
 #!/bin/bash
 find /mnt/local/downloads/nzbget/completed/sonarr/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
 find /mnt/local/downloads/nzbget/completed/radarr/* -type d -mmin +60 -ls -exec rm -rf {} + 2>/dev/null
