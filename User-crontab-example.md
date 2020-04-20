@@ -29,6 +29,9 @@ Note that this is just one example, not a list of things that any particular use
 ***
 
 ### RXWatcher's cleanup.sh
+
+Note that this script is specific to its author's setup when it was written.  It probably won't work for you as-is.  You'll need to edit the paths to match your situation.
+
 ```
  more nzbget_cleanup.sh
 #!/bin/bash
