@@ -19,7 +19,7 @@ Note that this is just one example, not a list of things that any particular use
 
 **Line 3:** [Cloudbox repo.sh script to update Cloudbox and do auto-updates for you](https://github.com/Cloudbox/Cloudbox/wiki/Install%3A-Dependencies) - [Runs daily]
 
-**Line 4:** rxwatcher's cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute] `Note: Scroll down for script.`
+**Line 4:** cleanup script to remove left over junk in /downloads/nzbs/nzbget/completed/sonarr/* etc. - [Runs every minute] `Note: Scroll down for a couple ideas for this script.`
 
 **Line 5:** Script to optimize the Plex database. - [Runs daily @ 10AM **server time**] 
 `Note: Scroll down for script.`
