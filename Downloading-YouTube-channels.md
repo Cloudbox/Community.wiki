@@ -108,6 +108,12 @@ exit 0
 Make the script executable:
 `sudo chmod +x /opt/youtube-dl/script.sh`
 
+If you're planning to use this in a cron job, as detailed below, you may want to set the full path to youtube-dl:
+
+```
+/usr/local/bin/youtube-dl --config-location /opt/youtube-dl/youtube-dl.conf
+```
+
 ### Example Contents of `/opt/youtube-dl/youtube-dl-channels.txt`:
 
 [it is just a listing of the channels you want to download, or the individual videos]
