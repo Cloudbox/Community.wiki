@@ -21,6 +21,10 @@ will create:
 
 as docker containers, subdirectories, and data directories in `/opt`
 
+You will need to configure these new containers just as you did the stock containers.  One change; be sure each one gets a unique download category, so that each instance imports only those downloads meant for it.
+
+Also, you probably want to put some thought into the directory and library structure you want to use.  See ["Customizing Plex Libraries"](https://github.com/Cloudbox/Cloudbox/wiki/Customizing-Plex-Libraries).
+
 ## Create multiple Sonarr v3 container
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
@@ -111,7 +115,7 @@ as docker containers, subdirectories, and data directories in `/opt`
    sudo ansible-playbook community.yml --tags sonarrx,radarrx
    ```
 
-1. Containers should be up and running again. With the same paths as were setup with CB, i.e. your data will have been migrated over.  
+1. Containers should be up and running again. With the same paths as were setup with CB, i.e. your data will have been migrated over if you had the original "radarrx" and "sonarrx" installed.  
 
 # Tips
 
