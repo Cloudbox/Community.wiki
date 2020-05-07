@@ -10,6 +10,7 @@ To check if you need to do this, log into your server via SSH and try to retriev
 * You'll then need to add reliable EPG data to your new filtered channels list.  You can use your provider's EPG or a paid service like IPTV-EPG (500 channels subscription recommended) to add the correct EPG data. Use your m3u from Xtreme Editor with IPTV-EPG if you subscribe to both.
 * For IPTV-EPG: you'll need to contact them and ask them to enable VPN access for you to be able to add it to your Cloudbox.
 * For IPTV-EPG: With Telly 1.0, you can enable `Display LCN tag in EPG XML` in your account settings to get better channel numbers in Plex.
+* Telly reads the EPG when it starts up; if you are using telly-provided EPG, you will want to script a periodic restart of the telly container to refresh the EPG.  The specific period depends on how many days of EPG your provider sends in the EPG file.
 
 Before running the `telly` tag, you'll need to copy the `telly.yml` file in `~/community/`. If you don't already have this file, run the following command: 
 
@@ -64,8 +65,6 @@ Defining the filter is beyond the scope of this article.  See the [telly wiki ab
 ### NOTE: THIS FILTER WILL ALMOST CERTAINLY NEED TO BE CHANGED FROM THE DEFAULT BEFORE YOU USE TELLY. If you add telly to Plex and see no channels, what's probably happening is that this filter is filtering everything OUT.  If you are using IPTV-EPG.COM to set up your m3u, chances are you don't want it to be filtered any further.  Set the filter to ".*".
 
 **If your filter results in a channel count higher than 420, telly will not load the channel list.  There will be a log entry to this effect.**
-
-Telly reads the EPG when it starts up; if you are using telly-provided EPG, you will want to script a periodic restart of the telly container to refresh the EPG.  The specific period depends on how many days of EPG your provider sends in the EPG file.
 
 ### Telly 1.0 [NOT RECOMMENDED]:
 
