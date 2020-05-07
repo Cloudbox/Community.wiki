@@ -65,6 +65,8 @@ Defining the filter is beyond the scope of this article.  See the [telly wiki ab
 
 **If your filter results in a channel count higher than 420, telly will not load the channel list.  There will be a log entry to this effect.**
 
+Telly reads the EPG when it starts up; if you are using telly-provided EPG, you will want to script a periodic restart of the telly container to refresh the EPG.  The specific period depends on how many days of EPG your provider sends in the EPG file.
+
 ### Telly 1.0 [NOT RECOMMENDED]:
 
 The `telly.yml` config file contains all the available telly settings; you will not need to change most of these:
