@@ -28,7 +28,15 @@ Click Plugins and enable the labels plugin.
 
 ![Plugins Section Screenshot](https://i.imgur.com/sfDr8xc.png)
 
-You can change the settings in queue to match your preferred ratio requirements.
+You can change the settings in the queue to match your preferred ratio requirements.
+
+In order for Sonarr or Radarr to import media packaged within .rar files, they have to be extracted. In the same Plugins window, enable the "Extractor" plugin.
+
+![Extractor Plugin Enable Screenshot](https://imgur.com/pwhnHDg)
+
+After clicking "Apply", select the Extractor plugin on the left. Make sure the directory points to the `completed` folder within your Deluge data directory. Also, make sure that the `Create torrent name sub-folder` setting is selected.
+
+![Extractor Plugin Configuration Screenshot](https://imgur.com/gT3YeMh)
 
 
 # **Adding to Sonarr/Radarr**
