@@ -85,7 +85,7 @@
 
     -For the option **Use calibre's ebook converter** ([recommended](https://github.com/janeczku/calibre-web/issues/730)) set the Path to convertertool to `/usr/bin/ebook-convert`
 
-    [![](https://i.imgur.com/u1PtiRe.png)](https://i.imgur.com/u1PtiRe.png)
+    [![](https://i.ibb.co/4YF3LCW/image.png)](https://i.ibb.co/4YF3LCW/image.png)
 
 25. Hit Submit then Login.
     Default admin login:
