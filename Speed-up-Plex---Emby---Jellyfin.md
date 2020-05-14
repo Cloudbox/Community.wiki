@@ -14,14 +14,11 @@ Type one line at a time.
 
 ```
 docker stop plex
-
 cd "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases"
-
 sqlite3 com.plexapp.plugins.library.db
-
 PRAGMA default_cache_size = 6000000;
-
-Press CTRL + D
+PRAGMA default_cache_size; 
+.exit
 
 docker start plex
 ```
