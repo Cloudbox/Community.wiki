@@ -8,8 +8,8 @@
 2. Set the following... `nano settings.yml`
 ```
 downloads:
-  nzbs: /mnt/local/downloads/nzbs
-  torrents: /mnt/local/downloads/torrents
+  nzbs: /mnt/unionfs/downloads/nzbs
+  torrents: /mnt/unionfs/downloads/torrents
 ```
 
 ***
