@@ -6,6 +6,8 @@ NOTE: the names have to be compliant with both domain names and docker names, so
 
 ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarr's docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
 
+There is nothing magic about the example configs given below.  They represent some common use cases, but you can use whatever names you wish.
+
 In general terms:
 
 ```yaml
@@ -19,9 +21,9 @@ will create:
   - appnamebang
   - appnameboing
 
-as docker containers, subdirectories, and data directories in `/opt`
+as docker containers, subdomain, and data directories in `/opt`
 
-You will need to configure these new containers just as you did the stock containers.  One change; be sure each one gets a unique download category, so that each instance imports only those downloads meant for it.
+You will need to configure these new containers just as you did the stock containers.  One change; **be sure each one gets a unique download category**, so that each instance imports only those downloads meant for it.
 
 Also, you probably want to put some thought into the directory and library structure you want to use.  See ["Customizing Plex Libraries"](https://github.com/Cloudbox/Cloudbox/wiki/Customizing-Plex-Libraries).
 
@@ -29,7 +31,7 @@ Also, you probably want to put some thought into the directory and library struc
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
-   _**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
+   _**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones.  **If you do NOT want that to happen**, leave that empty entry out of this config._
 
    ```yaml
    sonarrx:
@@ -47,7 +49,7 @@ Also, you probably want to put some thought into the directory and library struc
 
 1. Edit `settings.yml` and change the radarrx roles to what you want:
 
-   _**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
+   _**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones.  **If you do NOT want that to happen**, leave that empty entry out of this config._
 
    ```yaml
    radarrx:
@@ -66,7 +68,7 @@ Also, you probably want to put some thought into the directory and library struc
 
 1. Edit `settings.yml` and change the bazarrx roles to what you want:
 
-   _**NOTE:** `""` is to create `bazarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use BazarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
+   _**NOTE:** `""` is to create `bazarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use BazarrX exclusively instead of the included Cloudbox ones.  **If you do NOT want that to happen**, leave that empty entry out of this config._
 
    ```
    bazarrx:
