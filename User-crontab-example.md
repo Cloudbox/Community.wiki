@@ -13,7 +13,7 @@ Note that this is just one example, not a list of things that any particular use
 0 * * * * PATH='/usr/bin:/bin:/usr/local/bin' cd /opt/SonarrSync/ ; /usr/bin/python SonarrSync.py
 ```
 
-**Line 1:** `python-plexlibrary` script to make Plex libraries. Installed automatically with run of Cloudbox role. - [Runs midnight daily **server time**]
+**Line 1:** `python-plexlibrary` script to make Plex libraries. - [Runs midnight daily **server time**]
 
 **Line 2:** Cloudbox backup. - [Runs every Sunday @ 7AM **server time**]
 
