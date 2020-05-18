@@ -6,7 +6,7 @@ NOTE: the names have to be compliant with both domain names and docker names, so
 
 ALSO NOTE: All apps will prefix subdomain and docker container names with the name of the app. For example the subdomain and names of sonarr's docker containers will, with the default settings, be sonarr1080webdl and sonarr1080remux.
 
-There is nothing magic about the example configs given below.  They represent some common use cases, but you can use whatever names you wish.
+There is nothing magic about the example configs [1080webdl, 1080remux] given below.  They represent some common use cases, but you can use whatever names you wish.
 
 In general terms:
 
