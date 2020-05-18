@@ -41,7 +41,7 @@ This script deletes
 #####################################################
 
 # basic settings
-TARGET_FOLDER="/mnt/local/downloads/nzbs/{sabnzbd,nzbget}/complete/{radarr,sonarr,lidarr}/" # find files in this folders
+TARGET_FOLDER="/mnt/local/downloads/nzbs/{sabnzbd,nzbget}/completed/{radarr,sonarr,lidarr}/" # find files in this folders
 FIND_SAMPLE_SIZE='100M' # files smaller then this are seen as samples and get deleted
 
 # advanced settings
