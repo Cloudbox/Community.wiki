@@ -29,7 +29,7 @@ Also, you probably want to put some thought into the directory and library struc
 
 1. Edit `settings.yml` and change the sonarrx roles to what you want:
 
-   _**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones._
+   _**NOTE:** `""` is to create `sonarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use SonarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
 
    ```yaml
    sonarrx:
@@ -47,7 +47,7 @@ Also, you probably want to put some thought into the directory and library struc
 
 1. Edit `settings.yml` and change the radarrx roles to what you want:
 
-   _**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones._
+   _**NOTE:** `""` is to create `radarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use RadarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
 
    ```yaml
    radarrx:
@@ -65,6 +65,8 @@ Also, you probably want to put some thought into the directory and library struc
 ## Create multiple Bazarr containers
 
 1. Edit `settings.yml` and change the bazarrx roles to what you want:
+
+   _**NOTE:** `""` is to create `bazarr.domain.com` so remember to stop & remove any existing Cloudbox containers if you want to use BazarrX exclusively instead of the included Cloudbox ones.  If you do NOT want that to happen, leave that empty entry out of this config._
 
    ```
    bazarrx:
