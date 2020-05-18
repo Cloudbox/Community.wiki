@@ -12,7 +12,7 @@ In general terms:
 
 ```yaml
 appname:
-  roles: ["", bing, bang. boing]
+  roles: ["", bing, bang, boing]
 ```
 
 will create:
