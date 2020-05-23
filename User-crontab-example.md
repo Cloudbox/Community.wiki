@@ -5,7 +5,7 @@ Note that this is just one example, not a list of things that any particular use
 `crontab -e`
 
 ```
-@daily /opt/python-plexlibrary/plexlibrary.sh
+@daily bash /opt/python-plexlibrary/plexlibrary.sh
 0 7 * * 7 sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' -v  >> '/home/seed/logs/cloudbox_backup.log' 2>&1
 @daily curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null && cd ~/cloudbox
 * * * * * /opt/scripts/nzbget/cleanup.sh
