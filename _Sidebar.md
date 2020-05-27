@@ -3,7 +3,8 @@
 # Install Guides
 
 ## Repository
-- [Install](Install "An install guide for the Cloubox/Community repository.")
+- [Install](Install "An install guide for the Cloudbox/Community repository.")
+- [Contribute](Contribute "Contributing to the Cloudbox/Community repository.")
 
 ## Apps
 - [arrX](/Cloudbox/Community/wiki/arrX "Create multiple (Sonarr / Radarr / Bazarr) containers.") (SonarrX, RadarrX, BazarrX)
@@ -61,12 +62,12 @@
 - [Subsonic](Subsonic "")
 - [SyncLounge](SyncLounge "")
 - [Tdarr](/Cloudbox/Community/wiki/Tdarr "Audio/Video Library Analytics & Transcode/Remux Automation")
-- [Telly](Telly "")
+- [Telly](Telly "Telly is an IPTV proxy for Plex")
 - [TheLounge](TheLounge "")
 - [Unifi](Unifi "")
 - [Watchtower](Watchtower "")
 - [Wordpress](Wordpress "")
-- [Xteve](Xteve "")
+- [Xteve](Xteve "Xteve is an IPTV proxy for Plex")
 - [ZNC](ZNC "")
 
 # Misc Guides
