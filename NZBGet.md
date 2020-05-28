@@ -24,7 +24,7 @@ This will remove subdirectories and put all downloaded files into the root downl
 
 This will delete "-sample" files found alongside downloaded files.
 
-[l3uddz's HashRenamer.py](https://github.com/Cloudbox/Cloudbox/blob/develop/roles/nzbget/tasks/files/HashRenamer.py)
+[l3uddz's HashRenamer.py](https://raw.githubusercontent.com/Cloudbox/Cloudbox/master/roles/nzbget/files/HashRenamer.py)
 
 Renames hashed filenames to the NZB's title.
 
