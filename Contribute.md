@@ -75,7 +75,7 @@ This file drives the ansible install system by providing the valid tags that you
 
 Again, it's a simple file, and it should be quite apparent what needs to be added for a new role.
 
-BE SURE TO TEST YOUR ROLE.
+**BE SURE TO TEST YOUR ROLE.**
 
 You want to make sure that your role works, so be sure you run it several times.  Run it on fresh installs, reinstalls, enlist someone else to run it for you.  The point of doing this is to add something to community for others to use; if you don't verify that it works, why are you doing it?
 
