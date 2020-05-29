@@ -46,10 +46,10 @@ Don't forget the header:
 
 ```
 #########################################################################
-# Title:            Community: YOUR ROLE NAME                           #
+# Title:            Community: YOUR COOL ROLE                           #
 # Author(s):        YOUR NAME HERE                                      #
 # URL:              https://github.com/Cloudbox/Community               #
-# Docker Image(s):  somebody/image                                      #
+# Docker Image(s):  SOMEBODY/IMAGENAME                                  #
 # --                                                                    #
 #         Part of the Cloudbox project: https://cloudbox.works          #
 #########################################################################
@@ -77,7 +77,7 @@ Again, it's a simple file, and it should be quite apparent what needs to be adde
 
 BE SURE TO TEST YOUR ROLE.
 
-You want to make sure that your role works, so be sure you run it several times.  Run it on fresh installs, reinstalls, enlist someone else to run it for you.
+You want to make sure that your role works, so be sure you run it several times.  Run it on fresh installs, reinstalls, enlist someone else to run it for you.  The point of doing this is to add something to community for others to use; if you don't verify that it works, why are you doing it?
 
 ## Creating the Pull Request:
 
@@ -95,10 +95,12 @@ Back at github.com, create a pull request against the "develop" branch of the co
 
 [screenshot here]
 
-This is a request for the Cloudbox team to "pull" your changes into their repo.
+This is a request for the Cloudbox team to "pull" your changes into their repo.  New roles like this should be created against `develop`, not `master`.
+
+If there are special instructions or details that your role needs, add them to the pull request comments.  If needed, create a wiki page for the role.
 
 Your pull request will be reviewed eventually, and may generate comments or change requests.
 
 You can address those change requests by making further commits to your feature branch; they will automagically show up here as part of this pull request.
 
-Eventually, if deemed a good or just reasonable fit, your pull request will be accepted and it will appear in the source community repo.  Some time after that, it may get merged over to the master branch.
+Eventually, if deemed a good or just reasonable fit, your pull request will be accepted and it will appear in the source community repo.  Some time after that, it may get merged over to the `master` branch.
