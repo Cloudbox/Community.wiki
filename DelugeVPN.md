@@ -5,7 +5,7 @@ See [Deluge Wiki](https://github.com/Cloudbox/Community/wiki/Deluge) for how to 
 Default password for the webui is "deluge", please change this before doing anything else.
 
 ## Installation 
-1. Edit Settings
+###**1. Edit Settings**
 `cd ~/community/`
 
 `nano settings.yml`
@@ -26,15 +26,43 @@ For Private Internet Access
 For other VPN providers
 * Add your user name and password
 * Change `vpn_prov` to `custom`
-* Leave vpn_endpoint as Netherlands.ovpn
-* Follow step 2 below then immediately follow step 3 (optional)
+* Leave `vpn_endpoint` as `Netherlands.ovpn`
+* Follow step 2 below then immediately follow step 3
 
 
-2. Run the DelugeVPN Role
+###**2. Run the DelugeVPN Role**
 ```
 cd ~/community
 sudo ansible-playbook community.yml --tags delugevpn
 ```
+
+###**3. Configuring Server for Custom VPN providers (only for non-pia)**
+
+Why you need to do this
+
+For custom VPN providers, delugevpn needs an ovpn file to complete the install properly. It can check for a custom file in the `/opt/delugevpn/openvpn` folder, but this folder does not yet exist. Therefore, we will first use PIA's `Netherlands.ovpn` file, which we will modify later to have our own VPN provider details.
+
+The steps above (step 2) have created some files in `/opt/delugevpn/openvpn`.
+* ca.rsa.2048.crt  - Leave this
+* crl.rsa.2048.pem  - Leave this  
+* credentials.conf  - Leave this. Your VPN username and password are stored here.  
+* Netherlands.ovpn  - Your server details are stored here. We will change this.
+
+```
+docker stop delugevpn
+cd /opt/delugevpn/openvpn
+rm Netherlands.ovpn
+```
+Now you can upload your own .ovpn file from your VPN provider, renamed as `Netherlands.ovpn`. If your VPN provider has also included a ca.crt file, upload that file as well. Upload one or both files into `/opt/delugevpn/openvpn`.
+
+### Note
+Do not rename the original `Netherlands.ovpn` file if you're using Filezilla. delugevpn will automatically use the renamed file instead of `Netherlands.ovpn` and your newly uploaded .ovpn file will still be ignored.
+
+Now you can restart the docker
+```
+docker start delugevpn
+```
+
 ## Configuration
 **FOR PIA**
 
@@ -56,33 +84,7 @@ Included PIA OpenVPN end point options are.
 * `Brazil.ovpn        Czech Republic.ovpn  Hong Kong.ovpn      Japan.ovpn     Poland.ovpn         Switzerland.ovpn     US California.ovpn    US Las Vegas.ovpn  US West.ovpn`
 
 
-3. Configuring Server for Custom VPN providers (optional)
 
-**Why you need to do this**
-For custom VPN providers, delugevpn needs an ovpn file to complete the install properly. It can check for a custom file in the /opt/delugevpn/openvpn folder, but this folder does not yet exist. Therefore, we will first use PIA's Netherlands.ovpn file, which we will modify later to have our own VPN provider details.
-
-The steps above (step 2) have created some files in /opt/delugevpn/openvpn.
-* ca.rsa.2048.crt  - Leave this
-* crl.rsa.2048.pem  - Leave this  
-* credentials.conf  - Leave this. Your VPN username and password are stored here.  
-* Netherlands.ovpn  - Your server details are stored here. We will change this.
-
-## Configuration
-
-```
-docker stop delugevpn
-cd /opt/delugevpn/openvpn
-rm Netherlands.ovpn
-```
-Now you can upload your own .ovpn file from your VPN provider, renamed as "Netherlands.ovpn". If your VPN provider has also included a ca.crt file, upload that file as well.
-
-### Note
-Do not rename the original "Netherlands.ovpn" file if you're using Filezilla. delugevpn will automatically use the renamed file instead of "Netherlands.ovpn" and your newly uploaded .ovpn file will still be ignored.
-
-Now you can restart the docker
-```
-docker start delugevpn
-```
 
 ## Tips
 
