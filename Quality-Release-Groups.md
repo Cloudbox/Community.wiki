@@ -39,7 +39,7 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 | No    | -FGT              | English+ | English+ |
 | No    | -LEGi0N           | English+ | English+ |
 
-### TV show groups (WEB-DL, 720p & 1080p)
+### TV show groups (WEB-DL/WEBRip 720p/1080p/2160p)
 
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group | Source | Type(s) | Audio language(s) | Subtitle language(s) |
 |:------|:------------------|:--------|:--------------|:---------------|:--------|
