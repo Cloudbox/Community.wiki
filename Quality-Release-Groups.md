@@ -43,9 +43,9 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group | Source | Type(s) | Audio language(s) | Subtitle language(s) |
 |:------|:------------------|:--------|:--------------|:---------------|:--------|
-| No    | -NTb              | AMZN    | WEB-DL        |                | English |
-| No    | -AJP69            | AMZN    | WEB-DL        |                | English |
-| No    | -monkee           | AMZN    | WEB-DL        |                | English |
+| No    | -NTb              | AMZN/Netflix   | WEB-DL/WEBRip        |                | English |
+| No    | -AJP69            | AMZN/Netflix   | WEB-DL        |                | English |
+| No    | -monkee           | AMZN/Netflix   | WEB-DL        |                | English |
 | Yes   | -STRIFE           | ?       | WEB           |                | ALL     |
 | Yes   | -DEFLATE          | ?       | WEBRip        |                | English |
 | Yes   | -QOQ              | Netflix | WEBRip        |                | English |
