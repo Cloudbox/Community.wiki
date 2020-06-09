@@ -44,11 +44,11 @@ It's easy to add them to Radarr preferred tags, while using them in Sonarr is a 
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group | Source | Type(s) | Audio language(s) | Subtitle language(s) |
 |:------|:------------------|:--------|:--------------|:---------------|:--------|
 | No    | -NTb              | AMZN/Netflix   | WEB-DL/WEBRip        |                | English |
-| No    | -AJP69            | AMZN/Netflix   | WEB-DL        |                | English |
-| No    | -monkee           | AMZN/Netflix   | WEB-DL        |                | English |
-| Yes   | -STRIFE           | ?       | WEB           |                | ALL     |
-| Yes   | -DEFLATE          | ?       | WEBRip        |                | English |
-| Yes   | -QOQ              | Netflix | WEBRip        |                | English |
+| No    | -AJP69            | AMZN/Netflix   | WEB-DL/WEBRip        |                | English |
+| No    | -monkee           | AMZN/Netflix   | WEB-DL/WEBRip        |                | English |
+| Yes   | -STRIFE           | AMZN/Netflix       | WEB-DL/WEBRip           |                | ALL     |
+| Yes   | -DEFLATE          | AMZN/Netflix       | WEB-DL/WEBRip        |                | English |
+| Yes   | -QOQ              | AMZN/Netflix | WEB-DL/WEBRip        |                | English |
 
 ### TV show groups (BluRay, 1080p & 720p)
 | [Scene](https://en.wikipedia.org/wiki/Warez_scene) | Release group     | Audio language(s) | Subtitle language(s) |
