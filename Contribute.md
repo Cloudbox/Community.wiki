@@ -4,11 +4,7 @@
 
 Start by making your own fork of the community repo by clicking on the "Fork" button up and to the right.
 
-![github buttons](https://i.imgur.com/nZm4pDh.png)
-
-This will take you to your own copy of the community repo:
-
-![github header](https://i.imgur.com/LOhZpJZ.png)
+This will take you to your own copy of the community repo.
 
 On your development machine [which should be a machine running cloudbox, as it makes things easier]:
 
