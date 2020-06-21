@@ -4,17 +4,28 @@
 
 Start by making your own fork of the community repo by clicking on the "Fork" button up and to the right.
 
-[screenshot here]
+![github buttons](https://i.imgur.com/nZm4pDh.png)
+
+This will take you to your own copy of the community repo:
+
+![github header](https://i.imgur.com/LOhZpJZ.png)
 
 On your development machine [which should be a machine running cloudbox, as it makes things easier]:
 
-1. clone your community fork
-1. switch to develop branch
-1. create your feature branch
+1. clone your community fork:
 
-If you like videos:
+     `git clone https://github.com/YOURNAMEHERE/Community.git community`
+1. go into that local community dir:
 
-[asciirec here]
+     `cd community`
+1. switch to develop branch:
+
+     `git checkout develop`
+1. create your feature branch:
+
+     `git checkout -b my-cool-role`
+
+You switch to develop branch before creating your branch because you want it based on develop, not master.
 
 ## Creating the role:
 
@@ -22,14 +33,16 @@ Now you're ready to start work on your new role.
 
 A good starting point is to find a role that is similar to the one you want to add and use it as a starting point.  For example, if your container requires mariadb and you want to create a database during setup, bookstack does that.
 
-1. copy the "starting point" role to your role
+1. copy the "starting point" role to your role:
 
-[asciirec here]
+     `cp -R roles/bookstack roles/my-cool-role`
 
+[of course, substitute whatever role you're using as your prototype for "bookstack"]
+ 
 Next step is to create the role.  At a minimum, you will need to modify:
 
 ```
-roles/YourCoolRole/tasks/main.yml
+roles/my-cool-role/tasks/main.yml
 appveyor.yml
 community.yml
 ```
@@ -37,7 +50,7 @@ community.yml
 ### What are those things?
 
 ```
-roles/YourCoolRole/tasks/main.yml
+roles/my-cool-role/tasks/main.yml
 ```
 
 This is the file that drives the install of your role.  The stuff in there should be self-explanatory or understandable with comparisons to existing roles; if it's not, then with all respect you probably shouldn't be creating a role right now.
@@ -46,7 +59,7 @@ Don't forget the header:
 
 ```
 #########################################################################
-# Title:            Community: YOUR COOL ROLE                           #
+# Title:            Community: MY COOL ROLE                             #
 # Author(s):        YOUR NAME HERE                                      #
 # URL:              https://github.com/Cloudbox/Community               #
 # Docker Image(s):  SOMEBODY/IMAGENAME                                  #
@@ -87,13 +100,11 @@ So now it's complete, and tested, and you want it to be added to community for o
 
 This will involve adding the files you changed or added and doing a `git commit` and `git push`.
 
-[asciirec here]
+This is standard git stuff, and again, with all respect, if you don't know these git basics you probably shouldn't be creating a role right now.
 
 ### Pull Request:
 
 Back at github.com, create a pull request against the "develop" branch of the community repo.
-
-[screenshot here]
 
 This is a request for the Cloudbox team to "pull" your changes into their repo.  New roles like this should be created against `develop`, not `master`.
 
