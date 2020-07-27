@@ -130,3 +130,12 @@ Also, you probably want to put some thought into the directory and library struc
 If you use NZBHydra2 as an indexer in Radarr create a duplicate entry with [caching](https://github.com/theotherp/nzbhydra2/wiki/External-API,-RSS-and-cached-queries) enabled as an additional parameter. Repeat for Sonarr.
 
 ![Radarr Index Example](https://i.imgur.com/E3HX4Ao.png)
+
+## Setting up Sonarr and Radarr
+During the initial install of Bazarr, use the following input to set up Sonarr and Radarr
+* Hostname or IP Address: domain of your Radarr/Sonarr instance, do not specify https (e.g., sonarr.example.com) 
+* Listening port: 443
+* Base URL: empty
+* SSL Enabled: yes
+* API Key: API Key retrieved from Sonarr/Radarr settings -> general
+
