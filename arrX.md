@@ -131,7 +131,7 @@ If you use NZBHydra2 as an indexer in Radarr create a duplicate entry with [cach
 
 ![Radarr Index Example](https://i.imgur.com/E3HX4Ao.png)
 
-## Setting up Sonarr and Radarr
+## Setting up Sonarr and Radarr in Bazarr
 During the initial install of Bazarr, use the following input to set up Sonarr and Radarr
 * Hostname or IP Address: domain of your Radarr/Sonarr instance, do not specify https (e.g., sonarr.example.com) 
 * Listening port: 443
