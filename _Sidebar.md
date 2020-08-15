@@ -4,7 +4,7 @@
 
 ## Repository
 - [Install](Install "An install guide for the Cloudbox/Community repository.")
-- [Remove Apps](Remove Apps "Remove individual apps from Cloudbox.")
+- [Remove](Remove "Remove individual apps from Cloudbox.")
 - [Contribute](Contribute "Contributing to the Cloudbox/Community repository.")
 
 ## Apps
