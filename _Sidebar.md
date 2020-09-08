@@ -17,7 +17,7 @@
 - [Booksonic](Booksonic "Booksonic is a Subsonic Server and Android client aimed at audiobooks.")
 - [Bookstack](Bookstack "BookStack is a simple, self-hosted, easy-to-use platform for organising and storing information. A platform to create documentation/wiki content built with PHP & Laravel")
 - [Bitwarden](Bitwarden "Solve your password management problems. The easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data.")
-- [Calibre-RDP and Calibre-WEB](Calibre-RDP-and-Calibre-WEB "")
+- [eBooks: Calibre and Calibre web (new)](eBooks: Calibre and Calibre web (new) "")
 - [Coder](Coder "")
 - [Deluge](Deluge "")
 - [DelugeVPN](DelugeVPN "")
