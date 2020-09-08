@@ -6,7 +6,11 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 # Install Guides
 
 ## Repository
-- [Install](Install "An install guide for the Cloubox/Community repository.")
+Install the Community repo following these [directions](Install "An install guide for the Cloubox/Community repository.").  
+
+Once you have the Repo installed, you can install any Community app with this command: 
+
+```cd ~/community && sudo ansible-playbook community.yml --tags "TAG"```
 
 ## Apps
 | App Name         | Wiki                                                     | Official                                                     | Description                                                  |
@@ -20,7 +24,7 @@ Welcome to the Community Wiki! A place for crowd-sourced guides.
 | bitwarden        |                                                          | [bitwardenrs/server](https://hub.docker.com/r/bitwardenrs/server) | Bitwarden server API implementation written in Rust          |
 | booksonic        |                                                          | [linuxserver/booksonic](https://hub.docker.com/r/linuxserver/booksonic) | Subsonic compatible app to stream your audiobooks to any pc or android phone |
 | bookstack        |                                                          | [linuxserver/bookstack](https://hub.docker.com/r/linuxserver/bookstack) | Wiki designed for creating beautiful documentation           |
-| calibre-rdp      |                                                          | [cgspeck/docker-rdp-calibre](https://hub.docker.com/r/cgspeck/docker-rdp-calibre) | Calibre Server and Calibre X Web GUI                         |
+| calibre          |                                                          | [linuxserver/calibre](https://docs.linuxserver.io/images/docker-calibre) | Calibre Server using a Guacamole interface                         |
 | calibre-web      |                                                          | [linuxserver/calibre-web](https://hub.docker.com/r/linuxserver/calibre-web) | Web interface for browsing, reading and downloading eBooks using an existing Calibre database |
 | coder            |                                                          | [cdr/code-server](https://github.com/cdr/code-server)        | VS Code running on a remote server, accessible through the browser. |
 | couchpotato      |                                                          | [linuxserver/couchpotato](https://hub.docker.com/r/linuxserver/couchpotato) | Automatic movie NZB and torrent downloader                   |
