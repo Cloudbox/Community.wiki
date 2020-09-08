@@ -1,7 +1,7 @@
 # Welcome to the Community Wiki!
 
 A place for crowd-sourced cloudbox apps and guides. 
-* Community apps are provided by Cloudbox members. They are not part of the standard Cloudbox install, but they are intended to work on a Cloudbox system.  
+* Community apps are [provided](https://github.com/Cloudbox/Community/wiki/Contribute) by Cloudbox members. They are not part of the standard Cloudbox install, but they are intended to work on a Cloudbox system.  
 * Community Guides are also written by Cloudbox users to help others make the most of their system. 
 
 # How to Install Community Apps 
@@ -13,7 +13,13 @@ Once you have the Repo installed, you can install any Community app with this co
 ```cd ~/community && sudo ansible-playbook community.yml --tags "TAG"```
 
 ## Apps
-| App Name         | Wiki                                                     | Official                                                     | Description                                                  |
+
+You can always get the most up-to-date list of apps available by looking at the roles in the code section. Click on a role name, look at the code, and you can see what docker image is used, the subdomain that will be setup, and what volumes are mounted to the docker (/mnt, etc). 
+* Master: https://github.com/Cloudbox/Community/tree/master/roles
+* Develop: https://github.com/Cloudbox/Community/tree/develop/roles
+
+
+| Tag         | Wiki                                                     | Official                                                     | Description                                                  |
 | ---------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | airdcpp          |                                                          | [gangefors/airdcpp-webclient](https://hub.docker.com/r/gangefors/airdcpp-webclient) | AirDC++ Web Client Docker image                              |
 | airsonic         |                                                          | [linuxserver/airsonic](https://hub.docker.com/r/linuxserver/airsonic) | web-based media streamer                                     |
@@ -24,8 +30,8 @@ Once you have the Repo installed, you can install any Community app with this co
 | bitwarden        |                                                          | [bitwardenrs/server](https://hub.docker.com/r/bitwardenrs/server) | Bitwarden server API implementation written in Rust          |
 | booksonic        |                                                          | [linuxserver/booksonic](https://hub.docker.com/r/linuxserver/booksonic) | Subsonic compatible app to stream your audiobooks to any pc or android phone |
 | bookstack        |                                                          | [linuxserver/bookstack](https://hub.docker.com/r/linuxserver/bookstack) | Wiki designed for creating beautiful documentation           |
-| calibre          |                                                          | [linuxserver/calibre](https://docs.linuxserver.io/images/docker-calibre) | Calibre Server using a Guacamole interface                         |
-| calibre-web      |                                                          | [linuxserver/calibre-web](https://hub.docker.com/r/linuxserver/calibre-web) | Web interface for browsing, reading and downloading eBooks using an existing Calibre database |
+| calibre          | [Setup](https://github.com/Cloudbox/Community/wiki/eBooks:-Calibre-and-Calibre-web-(new)) | [linuxserver/calibre](https://docs.linuxserver.io/images/docker-calibre) | Calibre Server using a Guacamole interface                         |
+| calibre-web      | [Setup](https://github.com/Cloudbox/Community/wiki/eBooks:-Calibre-and-Calibre-web-(new)) | [linuxserver/calibre-web](https://hub.docker.com/r/linuxserver/calibre-web) | Web interface for browsing, reading and downloading eBooks using an existing Calibre database |
 | coder            |                                                          | [cdr/code-server](https://github.com/cdr/code-server)        | VS Code running on a remote server, accessible through the browser. |
 | couchpotato      |                                                          | [linuxserver/couchpotato](https://hub.docker.com/r/linuxserver/couchpotato) | Automatic movie NZB and torrent downloader                   |
 | deezloader-remix |                                                          | [bocki/deezloaderrmx](https://hub.docker.com/r/bocki/deezloaderrmx) | Download songs, playlists and albums directly from Deezer's Server |
