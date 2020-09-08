@@ -1,4 +1,4 @@
-*a.k.a. Cloudy with a Chance of Ratio*
+a.k.a. *Cloudy with a Chance of Ratio*
 
 Cloudseeding is the art of long-term seeding your torrent files from a mounted teamdrive. With unlimited storage on Google Drive, there is no reason to stop seeding files just to clear space. Nor do you need to pay for add-on hard drives for your server just to keep seeding.
 
@@ -7,7 +7,7 @@ Cloudseeding is the art of long-term seeding your torrent files from a mounted t
 >Do not take this on if you do not have a complete understanding of the process.
 ******************** 
 
-There are many ways you can approach this. I will give an outline of what you need and a suggested workflow, then you can modify the details to suit your needs.   
+There are many ways you can approach this. I will give an outline of what you need then you can modify the details to suit your needs.   
 
 ## Qbittorrent
 
@@ -97,6 +97,7 @@ If you are switching to qbit, here are the basic steps:
 You can import in hundreds at a time. If you do too many qbit will start throwing errors at you.  
 
 **Dealing with subfolders**
+
 If you use labels and have completed torrents in subfolders, then you need a way to tell qbit where to look for the completed file. For instance, I have an audiobooks label, and the files are in /completed/audiobooks. I made a watch folder specific to audiobooks (watched_abooks), and mapped the location to `/mnt/torrents/completed/audiobooks`.  Now when I put a .torrent in the watched_abooks folder, qbit knows to look in that specific location for the file. Similarly, I have watch folders that correspond to other subfolders (movies, tv, ebooks). I export/import by label to make life easier.
 
 
