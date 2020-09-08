@@ -1,6 +1,6 @@
-Installs the CloudBox Community repository for extended functionality.
+Installs the Cloudbox Community repository for extended functionality.
 
-**NOTE: It is assumed that you already have CloudBox installed and configured.**
+**NOTE: It is assumed that you already have Cloudbox installed and configured.**
 
 ## Install / Update Community Repo
 
@@ -26,6 +26,8 @@ cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git re
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git reset --hard @{u} &> /dev/null
 ```
+You can use the Develop branch of Community even if you are using the Master branch of Cloudbox.  The Develop branch will have the latest new additions and edits, but some roles could be untested.
+
 
 ## Installing individual apps, or "tags"
 
