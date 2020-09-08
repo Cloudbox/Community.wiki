@@ -1,11 +1,11 @@
-# Community Wiki
+# Welcome to the Community Wiki!
 
-Welcome to the Community Wiki! A place for crowd-sourced guides.
+A place for crowd-sourced cloudbox apps and guides. 
+* Community apps are provided by Cloudbox members. They are not part of the standard Cloudbox install, but they are intended to work on a Cloudbox system.  
+* Community Guides are also written by Cloudbox users to help others make the most of their system. 
 
----
-# Install Guides
+# How to Install Community Apps 
 
-## Repository
 Install the Community repo following these [directions](Install "An install guide for the Cloubox/Community repository.").  
 
 Once you have the Repo installed, you can install any Community app with this command: 
