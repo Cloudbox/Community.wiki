@@ -77,7 +77,7 @@ When install completes successfully, go to the app:
 
 ## Calibre-web Set-up
 
-On the initial setup screen, you can either enter as your calibre library location `/Books/name_of_library_folder`, replacing `name_of_library_folder` with the actual folder name (`/Books` points to `/mnt/unionfs/Media/Books`), or you can use any location under `/mnt`.
+On the initial setup screen, you can either enter as your calibre library location `/books/name_of_library_folder`, replacing `name_of_library_folder` with the actual folder name (`/books` points to `/mnt/unionfs/Media/Books`), or you can use any location under `/mnt`.
 
 **Default admin login:** Username: `admin` Password: `admin123` 
 * Don't forget to change this first thing after set-up. 
