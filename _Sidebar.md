@@ -12,6 +12,7 @@
 - [airdcpp](airdcpp "AirDC++ is an easy way to share files between users. It is easy to adopt for new users but also includes many more advanced features.")
 - [alltube](alltube "HTML GUI for youtube-dl")
 - [Airsonic](Airsonic "Airsonic is free and open source media server. Its a self-hosted web-based media streamer that provides ubiquitous access to your music.")
+- [Apprise](/Cloudbox/Community/wiki/Apprise)
 - [AssHama](AssHama "Plex HTTP Anidb Metadata Agent (HAMA).")
 - [Beets](Beets "Beets is a music tagger and library manager. It uses the MusicBrainz database and has many options for tagging and sorting music. It is used via the command line but does have a web interface for browsing your music library.")
 - [Booksonic](Booksonic "Booksonic is a Subsonic Server and Android client aimed at audiobooks.")
