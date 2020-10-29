@@ -8,9 +8,17 @@
    cd ~/cloudbox
    git fetch && git checkout feature/varken && sudo ansible-playbook cloudbox.yml --tags varken
    ```
-2. Visit grafana https://grafana.domain.com - default login is admin and your default CB password. 
+2. Add your Maxmind API key to varken.ini:
+   ```bash
+   nano /opt/varken/varken.ini
+   ```
+3. Restart Varken:
+   ```bash
+   docker restart varken
+   ```
+4. Visit grafana https://grafana.domain.com - default login is admin and your default CB password. 
 
-3. Add data source InfluxDB named InfluxDB:
+5. Add data source InfluxDB named InfluxDB:
 
    **HTTP**: URL = http://influxdb:8086
 
@@ -18,7 +26,7 @@
 
    Save & Test
 
-3. Add data source InfluxDB named Telegraf:
+6. Add data source InfluxDB named Telegraf:
 
    **HTTP**: URL = http://influxdb:8086
 
@@ -26,7 +34,7 @@
 
    Save & Test
 
-4. Grafana Example from Organizrr Discord  (imported via Dashboards > Manage > Import) :
+7. Grafana Example from Organizrr Discord  (imported via Dashboards > Manage > Import) :
 
    from: GilbN -- Plex dashboard for Grafana
    @Grafana-Group for anyone using Varken (https://github.com/Boerderij/Varken) Thought I'd share the dashboard I made 
@@ -40,7 +48,7 @@
     https://github.com/grafana/worldmap-panel.git && docker restart grafana`
 
    ![](https://grafana.com/api/dashboards/9558/images/5941/image)
-5. Grafana Examples from Varken Discord:
+8. Grafana Examples from Varken Discord:
 
    **Varken Official Supported Dashboards:** https://grafana.com/dashboards?search=varken%20%5Bofficial%5D
    
