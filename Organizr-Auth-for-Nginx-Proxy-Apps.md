@@ -17,11 +17,14 @@ _e.g. sonarr.my-domain.com_location_
 ## Add these block in content of file just created
 
 _e.g. for Sonarr app_
+
+**Update 11/16/2020 for v2**
+
 ```
 ## Auth block - Organizr ##
 location ~ ^/auth-(.*) {
     ## Has to be local ip or local DNS name
-    proxy_pass http://organizr:80/api/?v1/auth&group=$1;
+    proxy_pass http://organizr:80/api/v2/auth&group=$1;
     proxy_pass_request_body off;
     proxy_set_header Content-Length "";
 
