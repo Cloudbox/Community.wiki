@@ -23,7 +23,7 @@ On your development machine [which should be a machine running cloudbox, as it m
 
 You switch to develop branch before creating your branch because you want it based on develop, not master.
 
-## Creating the role:
+## Creating a role:
 
 Now you're ready to start work on your new role.
 
@@ -42,6 +42,9 @@ roles/my-cool-role/tasks/main.yml
 appveyor.yml
 community.yml
 ```
+## Editing an existing role:
+
+If you want to make a change to an existing role [for example, changing the docker image it uses], you don't have [or want to] to create a new role.  You just need to edit the existing role file.  There are no changes required in `appveyor.yml` or `community.yml`.
 
 ### What are those things?
 
