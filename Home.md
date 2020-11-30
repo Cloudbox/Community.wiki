@@ -14,7 +14,7 @@ Once you have the Repo installed, you can install any Community app with this co
 
 ## Apps
 
-You can always get the most up-to-date list of apps available by looking at the roles in the code section. Click on a role name, look at the code, and you can see what docker image is used, the subdomain that will be setup, and what volumes are mounted to the docker (/mnt, etc). 
+The list below is probably out of date.  You can always get the most up-to-date list of apps available by looking at the roles in the code section. Click on a role name, look at the code, and you can see what docker image is used, the subdomain that will be setup, and what volumes are mounted to the docker (/mnt, etc). 
 * Master: https://github.com/Cloudbox/Community/tree/master/roles
 * Develop: https://github.com/Cloudbox/Community/tree/develop/roles
 
