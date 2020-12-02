@@ -17,6 +17,9 @@ On your development machine [which should probably be a machine running cloudbox
 1. switch to develop branch:
 
      `git checkout develop`
+1. make sure your local repo is up-to-date:
+
+     `git pull`
 1. create your feature branch:
 
      `git checkout -b my-cool-role`
@@ -42,6 +45,9 @@ roles/my-cool-role/tasks/main.yml
 appveyor.yml
 community.yml
 ```
+
+There may be other things required; there may be templates or sub-tasks or what have you.  Those three files are the **absolute bare minimum** that would need to be created to add a new role.
+
 ## Editing an existing role:
 
 If you want to make a change to an existing role [for example, changing the docker image it uses], you don't have [or want to] to create a new role.  You just need to edit the existing role file.  There are no changes required in `appveyor.yml` or `community.yml`.
@@ -99,9 +105,9 @@ Now it's complete, and tested, and you want it to be added to community for othe
 
 First, commit your changes to your fork.
 
-This will involve adding the files you changed or added and doing a `git commit` and `git push`.
-
 **BE SURE YOU DO NOT COMMIT FILES CONTAINING SECRETS LIKE API KEYS OR TOKENS.**
+
+This will involve adding the files you changed or added and doing a `git commit` and `git push`.
 
 This is standard git stuff, and again, with all respect, if you don't know these git basics you probably shouldn't be creating a role right now.
 
