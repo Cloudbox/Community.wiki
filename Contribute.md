@@ -54,6 +54,8 @@ roles/my-cool-role/tasks/main.yml
 
 This is the file that drives the install of your role.  The stuff in there should be self-explanatory or understandable with comparisons to existing roles; if it's not, then with all respect you probably shouldn't be creating a role right now.
 
+There is a wiki article on adding new containers [here](https://github.com/Cloudbox/Cloudbox/wiki/Add-Your-Own-Docker-Container-Into-Cloudbox); this may be of some use.
+
 Don't forget the header:
 
 ```
@@ -93,11 +95,13 @@ You want to make sure that your role works, so be sure you run it several times.
 
 ## Creating the Pull Request:
 
-So now it's complete, and tested, and you want it to be added to community for other users to enjoy.
+Now it's complete, and tested, and you want it to be added to community for other users to enjoy.
 
-1. commit your changes to your fork.
+First, commit your changes to your fork.
 
 This will involve adding the files you changed or added and doing a `git commit` and `git push`.
+
+**BE SURE YOU DO NOT COMMIT FILES CONTAINING SECRETS LIKE API KEYS OR TOKENS.**
 
 This is standard git stuff, and again, with all respect, if you don't know these git basics you probably shouldn't be creating a role right now.
 
@@ -105,12 +109,17 @@ This is standard git stuff, and again, with all respect, if you don't know these
 
 Back at github.com, create a pull request against the "develop" branch of the community repo.
 
+You do this by switching to your feature branch in your repo and clicking "Pull request" at the top where it says something like:
+`This branch is 2 commits ahead of Cloudbox:develop.`
+
 This is a request for the Cloudbox team to "pull" your changes into their repo.  New roles like this should be created against `develop`, not `master`.
 
 If there are special instructions or details that your role needs, add them to the pull request comments.  If needed, create a wiki page for the role.
 
+**BE SURE YOU DO NOT COMMIT FILES CONTAINING SECRETS LIKE API KEYS OR TOKENS.**
+
 Your pull request will be reviewed eventually, and may generate comments or change requests.
 
-You can address those change requests by making further commits to your feature branch; they will automagically show up here as part of this pull request.
+You can address those change requests by making further commits to your feature branch; they will automatically be added to this pull request.
 
 Eventually, if deemed a good or just reasonable fit, your pull request will be accepted and it will appear in the source community repo.  Some time after that, it may get merged over to the `master` branch.
