@@ -6,7 +6,7 @@ Start by making your own fork of the community repo by clicking on the "Fork" bu
 
 This will take you to your own copy of the community repo.
 
-On your development machine [which should be a machine running cloudbox, as it makes things easier]:
+On your development machine [which should probably be a machine running cloudbox, as it makes things easier with regard to testing]:
 
 1. clone your community fork:
 
