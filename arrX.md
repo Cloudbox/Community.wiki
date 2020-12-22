@@ -62,7 +62,11 @@ Also, you probably want to put some thought into the directory and library struc
 
 ## Overwriting the stock container
 
-The example above shows a `""` config entry.  For those apps which are also found in the stock cloudbox install, this will *overwrite* the existing container.  Then, when you rerun the cloudbox tag, this container will get overwritten by the stock one again.  You probably don't want that.  These "arrX" roles may be based on different images than the stock images.  For example for a while this role installed Radarr v3 while the stock role installed v2.
+The example above shows a `""` config entry.  For those apps which are also found in the stock cloudbox install, this will *overwrite* the existing container.  Then, when you rerun the cloudbox tag, this container will get overwritten by the stock one again.  You probably don't want that.  
+
+For one thing, these "arrX" roles _may_ be based on different images than the stock images.  For example, for a while the `radarrx` role installed Radarr v3 while the stock role installed v2.  You should pick one: use this role to replace the stock one, or not.
+
+You probably want to overwrite your existing role with this one; that will ensure that all your instances of Sonarr are based on the same image and get updated in the same way.  It's up to you, though, how you want to manage them.
 
 ### If you want to use this to overwrite your existing Sonarr/Radarr/etc container:
 
