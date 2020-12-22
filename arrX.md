@@ -28,13 +28,13 @@ appnamex:
   roles: ["", bing, bang, boing]
 ```
 
-will create:
+That will create:
   - appname
   - appnamebing
   - appnamebang
   - appnameboing
 
-as docker containers, subdomain, and data directories in `/opt`
+as docker containers, subdomain, and data directories in `/opt`  when you run the relevant tag.
 
 For example, with this configuration:
 
