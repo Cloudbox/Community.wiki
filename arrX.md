@@ -21,7 +21,7 @@ This started as a generalized replacement for the `radarr4k` and `sonarr4k` role
 
 They are all configured in the same way.
 
-In general terms:
+In general terms, you'll enter the instances you want into `settings.yml`:
 
 ```yaml
 appnamex:
