@@ -152,7 +152,7 @@ The variants from above which are on the `develop` branch are not discussed in t
    sudo ansible-playbook community.yml --tags sonarrx
    ```
 
-Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `sonarrkids.YOURDOMAIN.TLD` to kids' movies aside from the configuration that you are going to give it.
+Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `sonarrreality.YOURDOMAIN.TLD` to reality TV aside from the configuration that you are going to give it.
 
 ## Create multiple Radarr containers
 
@@ -179,12 +179,12 @@ Remember that all those names are arbitrary and purely cosmetic for your own use
    </details>
 
    <details>
-     <summary>I want to replace my existing version and add reality and kids versions.</summary>
+     <summary>I want to replace my existing version and add documentary and kids versions.</summary>
      <br />
 
    ```yaml
    radarrx:
-     roles: [ "", reality, kids ]
+     roles: [ "", documentary, kids ]
    ```
    **Refer to the notes above about overwriting the default container.**
 
@@ -197,7 +197,7 @@ Remember that all those names are arbitrary and purely cosmetic for your own use
    sudo ansible-playbook community.yml --tags radarrx
    ```
 
-Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `radarrkids.YOURDOMAIN.TLD` to kids' movies aside from the configuration that you are going to give it.
+Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `radarrdocumentary.YOURDOMAIN.TLD` to documentary movies aside from the configuration that you are going to give it.
 
 ## Create multiple Bazarr containers
 
@@ -224,12 +224,12 @@ Remember that all those names are arbitrary and purely cosmetic for your own use
    </details>
 
    <details>
-     <summary>I want to replace my existing version and add reality and kids versions.</summary>
+     <summary>I want to replace my existing version and add documentary and kids versions.</summary>
      <br />
 
    ```yaml
    bazarrx:
-     roles: [ "", reality, kids ]
+     roles: [ "", documentary, kids ]
    ```
    **Refer to the notes above about overwriting the default container.**
 
@@ -241,7 +241,7 @@ Remember that all those names are arbitrary and purely cosmetic for your own use
    cd ~/community
    sudo ansible-playbook community.yml --tags bazarrx
    ```
-Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `bazarrkids.YOURDOMAIN.TLD` to kids' movies aside from the configuration that you are going to give it.
+Remember that all those names are arbitrary and purely cosmetic for your own use.  There is nothing that ties `bazarrdocumentary.YOURDOMAIN.TLD` to documentary movies aside from the configuration that you are going to give it.
 
 ## Create a single Bazarr container
 
