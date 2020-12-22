@@ -3,7 +3,7 @@
 Read through this entire page, even if you are only installing one of the apps.  The instructions at the bottom of the page assume you have read the material at the top of the page.
 
 ## Background
-There are several roles in the community repo which can be used to create arbitrary numbers of a given application.  As of this writing, they are:
+There are several roles in the community repo which can be used to create an arbitrary number of instances of a given application.  As of this writing, they are:
 
 | Role          | Branch       | Description                 |
 | ------------- | ------------ | --------------------------- |
