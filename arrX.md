@@ -45,7 +45,7 @@ sonarrx:
 
 Running the community `sonarrx` tag would produce:
 
-| config entry  | Container    | Config directory   | Subdomain                    | Note                         |
+| entry         | Container    | Config dir         | Subdomain                    | Note                         |
 | ------------- | ------------ | ------------------ | ---------------------------- | ---------------------------- |
 | ""            | sonarr       | `/opt/sonarr`      | sonarr.YOURDOMAIN.TLD        | Replaces the stock container |
 | bing          | sonarrbing   | `/opt/sonarrbing`  | sonarrbing.YOURDOMAIN.TLD    |                              |
