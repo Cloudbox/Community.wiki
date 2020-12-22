@@ -14,6 +14,7 @@
 - [Airsonic](Airsonic "Airsonic is free and open source media server. Its a self-hosted web-based media streamer that provides ubiquitous access to your music.")
 - [Apprise](/Cloudbox/Community/wiki/Apprise)
 - [AssHama](AssHama "Plex HTTP Anidb Metadata Agent (HAMA).")
+- [Bazarrx](Bazarrx "")
 - [Beets](Beets "Beets is a music tagger and library manager. It uses the MusicBrainz database and has many options for tagging and sorting music. It is used via the command line but does have a web interface for browsing your music library.")
 - [Booksonic](Booksonic "Booksonic is a Subsonic Server and Android client aimed at audiobooks.")
 - [Bookstack](Bookstack "BookStack is a simple, self-hosted, easy-to-use platform for organising and storing information. A platform to create documentation/wiki content built with PHP & Laravel")
