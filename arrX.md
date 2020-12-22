@@ -43,6 +43,8 @@ sonarrx:
   roles: ["", bing, bang, boing]
 ```
 
+Running the community `sonarrx` tag would produce:
+
 | config entry  | Container    | Config directory   | Subdomain                    | Note                         |
 | ------------- | ------------ | ------------------ | ---------------------------- | ---------------------------- |
 | ""            | sonarr       | `/opt/sonarr`      | sonarr.YOURDOMAIN.TLD        | Replaces the stock container |
