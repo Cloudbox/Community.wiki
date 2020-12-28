@@ -53,3 +53,14 @@ e.g. `docker restart nginx-proxy sonarr`
 _You can now test it by using private browsing, access your app directly, you will be denied by a forbidden message, login in organizr and return to your app, access will now be allowed._
 
 **Enjoy it :)**
+
+## Bypass Internal App Authentication ##
+
+For any apps that have their own authentication using HTTP Basic Auth (username/password popup in browser, not in form) you can configure nginx-proxy to inject authorization headers. This allows the app itself to be secured behind a username/password if somehow it were to be accessed directly and not through the reverse proxy.
+
+In `/opt/nginx-proxy/vhost.d/sub.domain.tld_location`
+```
+proxy_set_header Authorization "Basic <encodedtoken>";
+proxy_pass_header Authorization;
+```
+Where `<encodedtoken>` is Base64 encoded `user:pass`. i.e. for `seed:seed` the token would be `c2VlZDpzZWVk`.
