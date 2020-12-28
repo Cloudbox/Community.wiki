@@ -56,7 +56,7 @@ _You can now test it by using private browsing, access your app directly, you wi
 
 ## Bypass Internal App Authentication ##
 
-For any apps that have their own authentication using HTTP Basic Auth (username/password popup in browser, not in form) you can configure nginx-proxy to inject authorization headers. This allows the app itself to be secured behind a username/password if somehow it were to be accessed directly and not through the reverse proxy.
+For any apps that have their own authentication using HTTP Basic Auth (username/password popup in browser, not in form) you can configure nginx-proxy to inject authorization headers. This allows the app itself to be secured behind a username/password if somehow it were to be accessed directly and not through the reverse proxy while avoiding double authentication annoyances.
 
 In `/opt/nginx-proxy/vhost.d/sub.domain.tld_location`
 ```
