@@ -27,7 +27,7 @@
 - [EPMS](EPMS "")
 - [Filebot](Filebot "")
 - [Filebrowser](Filebrowser "")
-- [FlareSolverr](FlareSolverr "")
+- [FlareSolverr](FlareSolverr "Helps Jackett resolves captchas for the trackers that require it")
 - [Funkwhale](Funkwhale "")
 - [Gazee](Gazee "")
 - [Gitea](Gitea "")
