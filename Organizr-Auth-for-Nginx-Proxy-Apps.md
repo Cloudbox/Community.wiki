@@ -24,7 +24,7 @@ _e.g. for Sonarr app_
 ## Auth block - Organizr ##
 location ~ ^/auth-(.*) {
     ## Has to be local ip or local DNS name
-    proxy_pass http://organizr:80/api/v2/auth&group=$1;
+    proxy_pass http://organizr:80/api/v2/auth?group=$1;
     proxy_pass_request_body off;
     proxy_set_header Content-Length "";
 
