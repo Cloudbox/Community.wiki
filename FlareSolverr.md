@@ -9,7 +9,4 @@ https://github.com/FlareSolverr/FlareSolverr
 cd ~/community
 sudo ansible-playbook community.yml --tags flaresolverr
 ```
-2. In Jackett, locate the `FlareSolverr API URL` setting, input the following URL and apply:
-```
-http://flaresolverr:8191
-```
+2. In Jackett, locate the _FlareSolverr API URL_ setting, input `http://flaresolverr:8191` and apply the settings.
