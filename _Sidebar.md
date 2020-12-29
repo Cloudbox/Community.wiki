@@ -27,6 +27,7 @@
 - [EPMS](EPMS "")
 - [Filebot](Filebot "")
 - [Filebrowser](Filebrowser "")
+- [FlareSolverr](FlareSolverr "")
 - [Funkwhale](Funkwhale "")
 - [Gazee](Gazee "")
 - [Gitea](Gitea "")
