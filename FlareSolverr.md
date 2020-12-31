@@ -1,4 +1,4 @@
-Helps Jackett resolves captchas for the trackers that require it.
+Helps Jackett resolve captchas for the trackers that require it.
 
 https://github.com/FlareSolverr/FlareSolverr
 
