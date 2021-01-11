@@ -19,4 +19,3 @@ sudo ansible-playbook community.yml --tags filebrowser
 user: admin
 pass: admin
 ```
-#### NOTE: The [Filebrowser](https://github.com/filebrowser/filebrowser) github project is no longer being updated.
