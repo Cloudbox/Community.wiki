@@ -16,7 +16,7 @@ delugevpn:
    vpn_user: your_vpn_username
    vpn_pass: your_vpn_password
    vpn_prov: pia
-   vpn_endpoint: Netherlands.ovpn
+   vpn_endpoint: netherlands.ovpn
 ```
 
 For Private Internet Access
@@ -26,7 +26,7 @@ For Private Internet Access
 For other VPN providers
 * Add your user name and password
 * Change `vpn_prov` to `custom`
-* Leave `vpn_endpoint` as `Netherlands.ovpn`
+* Leave `vpn_endpoint` as `netherlands.ovpn`
 * Follow step 2 below then immediately follow step 3
 
 
@@ -40,7 +40,7 @@ sudo ansible-playbook community.yml --tags delugevpn
 
 Why you need to do this
 
-For custom VPN providers, delugevpn needs an ovpn file to complete the install properly. It can check for a custom file in the `/opt/delugevpn/openvpn` folder, but this folder does not yet exist. Therefore, we will first use PIA's `Netherlands.ovpn` file, which we will modify later to have our own VPN provider details.
+For custom VPN providers, delugevpn needs an ovpn file to complete the install properly. It can check for a custom file in the `/opt/delugevpn/openvpn` folder, but this folder does not yet exist. Therefore, we will first use PIA's `netherlands.ovpn` file, which we will modify later to have our own VPN provider details.
 
 The steps above (step 2) have created some files in `/opt/delugevpn/openvpn`.
 * ca.rsa.2048.crt  - Leave this
@@ -53,10 +53,10 @@ docker stop delugevpn
 cd /opt/delugevpn/openvpn
 rm Netherlands.ovpn
 ```
-Now you can upload your own .ovpn file from your VPN provider, renamed as `Netherlands.ovpn`. If your VPN provider has also included a ca.crt file, upload that file as well. Upload one or both files into `/opt/delugevpn/openvpn`.
+Now you can upload your own .ovpn file from your VPN provider, renamed as `netherlands.ovpn`. If your VPN provider has also included a ca.crt file, upload that file as well. Upload one or both files into `/opt/delugevpn/openvpn`.
 
 ### Note
-Do not rename the original `Netherlands.ovpn` file if you're using Filezilla. delugevpn will automatically use the renamed file instead of `Netherlands.ovpn` and your newly uploaded .ovpn file will still be ignored.
+Do not rename the original `netherlands.ovpn` file if you're using Filezilla. delugevpn will automatically use the renamed file instead of `Netherlands.ovpn` and your newly uploaded .ovpn file will still be ignored.
 
 Now you can restart the docker
 ```
@@ -72,16 +72,21 @@ docker start delugevpn
 
   **vpn_prov:** pia
 
-  **vpn_endpoint:** Netherlands.ovpn
+  **vpn_endpoint:** netherlands.ovpn
 
 Included PIA OpenVPN end point options are.
 
-* `AU Melbourne.ovpn  CA Montreal.ovpn     DE Berlin.ovpn      Hungary.ovpn   Luxembourg.ovpn     Romania.ovpn         UAE.ovpn              US Chicago.ovpn    US New York City.ovpn`
-* `AU Perth.ovpn      DE Frankfurt.ovpn    India.ovpn          Mexico.ovpn    Singapore.ovpn      UK London.ovpn       US Denver.ovpn        US Seattle.ovpn`
-* `Austria.ovpn       CA Toronto.ovpn      Denmark.ovpn        Ireland.ovpn   Netherlands.ovpn    South Africa.ovpn    UK Manchester.ovpn    US East.ovpn       US Silicon Valley.ovpn`
-* `AU Sydney.ovpn     CA Vancouver.ovpn    Finland.ovpn        Israel.ovpn    New Zealand.ovpn    Spain.ovpn           UK Southampton.ovpn   US Florida.ovpn    US Texas.ovpn`
-* `Belgium.ovpn       France.ovpn          Italy.ovpn          Norway.ovpn    Sweden.ovpn         US Atlanta.ovpn      US Houston.ovpn       US Washington DC.ovpn`
-* `Brazil.ovpn        Czech Republic.ovpn  Hong Kong.ovpn      Japan.ovpn     Poland.ovpn         Switzerland.ovpn     US California.ovpn    US Las Vegas.ovpn  US West.ovpn`
+* `albania.ovpn algeria.ovpn andorra.ovp argentina.ovpn armenia.ovpn au_melbourne.ovpn au_perth.ovpn au_sydney.ovp austria.ovpn`
+* `bahamas.ovpn bangladesh.ovpn belgium.ovpn brazil.ovpn bulgaria.ovpn ca_montreal.ovpn ca_ontario.ovpn ca_toronto.ovpn ca_vancouver.ovpn`
+* `cambodia.ovpn china.ovpn cyprus.ovpn czech_republic.ovpn de_berlin.ovpn de_frankfurt.ovpn denmark.ovpn egypt.ovpn finland.ovpn`
+* `france.ovpn georgia.ovpn greece.ovpn greenland.ovpn hong_kong.ovpn hungary.ovpn iceland.ovpn india.ovpn ireland.ovpn`
+* `isle_of_man.ovpn israel.ovpn italy.ovpn japan.ovpn kazakhstan.ovpn latvia.ovpn liechtenstein.ovpn lithuania.ovp luxembourg.ovpn`
+* `macao.ovpn macedonia.ovpn malta.ovpn mexico.ovpn moldova.ovpn monaco.ovpn mongolia.ovpn montenegro.ovpn morocco.ovpn`
+* `netherlands.ovpn new_zealand.ovpn nigeria.ovpn norway.ovpn panama.ovpn philippines.ovpn poland.ovpn portugal.ovpn qatar.ovpn`
+* `romania.ovpn saudi_arabia.ovpn serbia.ovpn singapore.ovpn slovakia.ovpn south_africa.ovpn spain.ovpn sri_lanka.ovpn sweden.ovpn`
+* `switzerland.ovpn taiwan.ovpn turkey.ovpn uk_london.ovp uk_manchester.ovpn uk_southampton.ovpn ukraine.ovpn united_arab_emirates.ovpn us_atlanta.ovpn`
+* `us_california.ovpn us_chicago.ovpn us_denver.ovpn us_east.ovpn us_florida.ovpn us_houston.ovpn us_las_vegas.ovpn us_new_york.ovpn us_seattle.ovpn`
+* `us_silicon_valley.ovpn us_texas.ovpn us_washington_dc.ovpn us_west.ovpn venezuela.ovpn vietnam.ovpn
 
 As of July 4, 2020, the PIA servers that allow port forwarding, and DelugeVPN to work properly, are: CA Toronto, CA Montreal, CA Vancouver, Czech Republic, DE Berlin, DE Frankfurt, France, Israel, Romania, Spain, Switzerland, Sweden.  Check the PIA website for changes if these servers do not work.
 
