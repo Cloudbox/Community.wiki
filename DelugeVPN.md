@@ -46,17 +46,17 @@ The steps above (step 2) have created some files in `/opt/delugevpn/openvpn`.
 * ca.rsa.2048.crt  - Leave this
 * crl.rsa.2048.pem  - Leave this  
 * credentials.conf  - Leave this. Your VPN username and password are stored here.  
-* Netherlands.ovpn  - Your server details are stored here. We will change this.
+* netherlands.ovpn  - Your server details are stored here. We will change this.
 
 ```
 docker stop delugevpn
 cd /opt/delugevpn/openvpn
-rm Netherlands.ovpn
+rm netherlands.ovpn
 ```
 Now you can upload your own .ovpn file from your VPN provider, renamed as `netherlands.ovpn`. If your VPN provider has also included a ca.crt file, upload that file as well. Upload one or both files into `/opt/delugevpn/openvpn`.
 
 ### Note
-Do not rename the original `netherlands.ovpn` file if you're using Filezilla. delugevpn will automatically use the renamed file instead of `Netherlands.ovpn` and your newly uploaded .ovpn file will still be ignored.
+Do not rename the original `netherlands.ovpn` file if you're using Filezilla. delugevpn will automatically use the renamed file instead of `netherlands.ovpn` and your newly uploaded .ovpn file will still be ignored.
 
 Now you can restart the docker
 ```
