@@ -75,18 +75,35 @@ docker start delugevpn
   **vpn_endpoint:** netherlands.ovpn
 
 Included PIA OpenVPN end point options are.
+|  Endpoint | Endpoint |  Endpoint |  Endpoint |
+| ------------- | ------------- | ------------- | ------------- |
+| albania.ovpn | egypt.ovpn | monaco.ovpn | uk_london.ovp |
+| algeria.ovpn | finland.ovpn | mongolia.ovpn | uk_manchester.ovpn |
+| andorra.ovpn | france.ovpn | montenegro.ovpn | uk_southampton.ovpn |
+| argentina.ovpn | georgia.ovpn | morocco.ovpn | ukraine.ovpn |
+| armenia.ovpn | greece.ovpn | netherlands.ovpn | united_arab_emirates.ovpn |
+| au_melbourne.ovpn | greenland.ovpn | new_zealand.ovpn | us_atlanta.ovpn |
+| au_perth.ovpn | hong_kong.ovpn | nigeria.ovpn | us_california.ovpn |
+| au_sydney.ovpn | hungary.ovpn | norway.ovpn | us_chicago.ovpn |
+| austria.ovpn | iceland.ovpn | panama.ovpn | us_denver.ovpn |
+| bahamas.ovpn | india.ovpn | philippines.ovpn | us_east.ovpn |
+| bangladesh.ovpn | ireland.ovpn | poland.ovpn | us_florida.ovpn |
+| belgium.ovpn | isle_of_man.ovpn | portugal.ovpn | us_houston.ovpn |
+| brazil.ovpn | israel.ovpn | qatar.ovpn | us_las_vegas.ovpn |
+| bulgaria.ovpn | italy.ovpn | romania.ovpn | us_new_york.ovpn |
+| ca_montreal.ovpn | japan.ovpn | saudi_arabia.ovpn | us_seattle.ovpn |
+| ca_ontario.ovpn | kazakhstan.ovpn | serbia.ovpn | us_silicon_valley.ovpn |
+| ca_toronto.ovpn | latvia.ovpn | singapore.ovpn | us_texas.ovpn |
+| ca_vancouver.ovpn | liechtenstein.ovpn | slovakia.ovpn | us_washington_dc.ovpn |
+| cambodia.ovpn | lithuania.ovpn | south_africa.ovpn | us_west.ovpn |
+| china.ovpn | luxembourg.ovpn | spain.ovpn | venezuela.ovpn |
+| cyprus.ovpn | macao.ovpn | sri_lanka.ovpn | vietnam.ovpn |
+| czech_republic.ovpn | macedonia.ovpn | sweden.ovpn |
+| de_berlin.ovpn | malta.ovpn | switzerland.ovpn |
+| de_frankfurt.ovpn | mexico.ovpn | taiwan.ovpn |
+| denmark.ovpn | moldova.ovpn | turkey.ovpn |
 
-* `albania.ovpn algeria.ovpn andorra.ovp argentina.ovpn armenia.ovpn au_melbourne.ovpn au_perth.ovpn au_sydney.ovp austria.ovpn`
-* `bahamas.ovpn bangladesh.ovpn belgium.ovpn brazil.ovpn bulgaria.ovpn ca_montreal.ovpn ca_ontario.ovpn ca_toronto.ovpn ca_vancouver.ovpn`
-* `cambodia.ovpn china.ovpn cyprus.ovpn czech_republic.ovpn de_berlin.ovpn de_frankfurt.ovpn denmark.ovpn egypt.ovpn finland.ovpn`
-* `france.ovpn georgia.ovpn greece.ovpn greenland.ovpn hong_kong.ovpn hungary.ovpn iceland.ovpn india.ovpn ireland.ovpn`
-* `isle_of_man.ovpn israel.ovpn italy.ovpn japan.ovpn kazakhstan.ovpn latvia.ovpn liechtenstein.ovpn lithuania.ovpn luxembourg.ovpn`
-* `macao.ovpn macedonia.ovpn malta.ovpn mexico.ovpn moldova.ovpn monaco.ovpn mongolia.ovpn montenegro.ovpn morocco.ovpn`
-* `netherlands.ovpn new_zealand.ovpn nigeria.ovpn norway.ovpn panama.ovpn philippines.ovpn poland.ovpn portugal.ovpn qatar.ovpn`
-* `romania.ovpn saudi_arabia.ovpn serbia.ovpn singapore.ovpn slovakia.ovpn south_africa.ovpn spain.ovpn sri_lanka.ovpn sweden.ovpn`
-* `switzerland.ovpn taiwan.ovpn turkey.ovpn uk_london.ovp uk_manchester.ovpn uk_southampton.ovpn ukraine.ovpn united_arab_emirates.ovpn us_atlanta.ovpn`
-* `us_california.ovpn us_chicago.ovpn us_denver.ovpn us_east.ovpn us_florida.ovpn us_houston.ovpn us_las_vegas.ovpn us_new_york.ovpn us_seattle.ovpn`
-* `us_silicon_valley.ovpn us_texas.ovpn us_washington_dc.ovpn us_west.ovpn venezuela.ovpn vietnam.ovpn`
+
 
 As of July 4, 2020, the PIA servers that allow port forwarding, and DelugeVPN to work properly, are: CA Toronto, CA Montreal, CA Vancouver, Czech Republic, DE Berlin, DE Frankfurt, France, Israel, Romania, Spain, Switzerland, Sweden.  Check the PIA website for changes if these servers do not work.
 
