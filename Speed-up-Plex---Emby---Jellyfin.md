@@ -38,7 +38,7 @@ docker start emby
 ## Jellyfin
 ```
 docker stop jellyfin
-cd /opt/jellyfin/data/data/
+cd /opt/jellyfin/app/data/data/
 sqlite3 library.db
 pragma default_cache_size;
 # (this will show current size)
