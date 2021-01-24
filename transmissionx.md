@@ -4,4 +4,4 @@ Suggested desktop client is [Transmission Remote GUI](https://github.com/transmi
 
 /watch is hard-coded in the software and not editable from the settings.json, see [related issue](https://github.com/linuxserver/docker-transmission/issues/100). To get around this the folder is mounted to `/mnt/local/downloads/torrents/transmission{{ rolename }}/watch`
 
-Do not change the published ports.
+Do not change the published ports if you want to be connectable.
