@@ -82,6 +82,7 @@
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
 - [Varken](/Cloudbox/Community/wiki/Varken "")
 - [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
+- [Chaz' Guides](/Cloudbox/Community/wiki/chaz-guides "")
 
 ## Linux Stuff
 - [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
