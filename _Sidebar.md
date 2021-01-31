@@ -69,6 +69,7 @@
 - [Telly](Telly "Telly is an IPTV proxy for Plex")
 - [TheLounge](TheLounge "")
 - [Unifi](Unifi "")
+- [Varken](Varken "")
 - [Watchtower](Watchtower "")
 - [Wordpress](Wordpress "")
 - [Xteve](Xteve "Xteve is an IPTV proxy for Plex")
@@ -80,7 +81,6 @@
 
 - [IPTV](/Cloudbox/Community/wiki/IPTV "")
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
-- [Varken](/Cloudbox/Community/wiki/Varken "")
 - [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
 - [Chaz' Guides](/Cloudbox/Community/wiki/chaz-guides "")
 
