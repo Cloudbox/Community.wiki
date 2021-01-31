@@ -1,4 +1,4 @@
-Varken](https://github.com/Boerderij/Varken) (by DirtyCajunRice/samwiseg0) is a standalone command-line utility to aggregate data from the Plex ecosystem into InfluxDB. Examples use Grafana for a frontend.
+[Varken](https://github.com/Boerderij/Varken) (by DirtyCajunRice/samwiseg0) is a standalone command-line utility to aggregate data from the Plex ecosystem into InfluxDB. Examples use Grafana for a frontend.
 
 
 1. Run the cloudbox varken feature to install varken/influxdb/telegraf/grafana:
