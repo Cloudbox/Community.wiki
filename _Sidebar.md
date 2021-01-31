@@ -82,7 +82,7 @@
 - [IPTV](/Cloudbox/Community/wiki/IPTV "")
 - [NZBGet](/Cloudbox/Community/wiki/NZBGet "")
 - [Handy command list](/Cloudbox/Community/wiki/Handy-command-list "")
-- [Chaz' Guides](/Cloudbox/Community/wiki/chaz-guides "")
+- [chazlarson Guides](/Cloudbox/Community/wiki/Various-guides-from-chazlarson "")
 
 ## Linux Stuff
 - [Cloudbox Aliases](/Cloudbox/Community/wiki/Cloudbox-Aliases "")
