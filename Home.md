@@ -18,6 +18,10 @@ The list below is probably out of date.  You can always get the most up-to-date 
 * Master: https://github.com/Cloudbox/Community/tree/master/roles
 * Develop: https://github.com/Cloudbox/Community/tree/develop/roles
 
+The `--list-tags` command will also list all available tags.
+```
+cd ~/community && sudo ansible-playbook community.yml --list-tags
+```
 
 | Tag         | Wiki                                                     | Official                                                     | Description                                                  |
 | ---------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
