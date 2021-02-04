@@ -1,3 +1,5 @@
+# _NOTE: changes at Google have led to this no longer being a viable setup.  Page left up for historical review_
+
 # This is a quick guide to setting up strm with emby
 
 Log onto your server and do the following
