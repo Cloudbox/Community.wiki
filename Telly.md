@@ -9,3 +9,5 @@ Included:
 - Telly 1.1 dev branch (Needs settings from the `telly11` section in `telly.yml`)
 
 - Telly 1.5 unsupported alpha build (does not need any settings from `telly.yml`)
+
+Setup details [here](https://github.com/Cloudbox/Community/wiki/IPTV).
