@@ -118,3 +118,41 @@ community-update() {
 Save and exit nano by pressing Ctrl+X, and then run `source ~/.zshrc` to make the aliases available.
 
 Now you can run `community-list` to see a list of all available tags or you can run `community radarrx` to install or update RadarrX.
+
+## Other useful commands
+
+To edit/add; `nano ~/.bash_aliases` followed by Ctrl+X to save and exit.
+
+```
+#mkcd
+mkcd ()
+{
+  mkdir -p -- "$1" && cd -P -- "$1"
+}
+
+#fail2ban log summary
+f2blog() {
+  sudo awk '($(NF-1) = /Ban/){print $NF,"("$NF")"}' /var/log/fail2ban.log* | sort | logresolve | uniq -c | sort -n
+}
+
+#lets encrypt docker domain certificates
+lehosts() {
+  docker inspect $(docker ps -q)  | grep -e "LETSENCRYPT_HOST" | sed 's/ *"LETSENCRYPT_HOST=\(.*\)",/\1/' | sort | uniq
+}
+
+#docker status
+alias dstatus="docker ps -a --format=\"table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}\" | sed -r 's/(127|0)\.0\.0\.[01]:[0-9\-]+->//g'"
+
+#local disk usage excluding gdrive
+alias dusage="ncdu -x / --exclude /mnt/remote/ --exclude /mnt/unifonfs/ --exclude /lost+found"
+
+#general cloudbox aliases
+alias cplog="tail -n 50 -F /opt/cloudplow/cloudplow.log | awk '{\$3=\$4=\$5=\$6=\$7=\$8=\$9=\"\"; print \$0}'"
+alias paslog="tail /opt/plex_autoscan/plex_autoscan.log -f -n 50"
+alias lerenew="docker exec letsencrypt /app/force_renew"
+
+alias bulog="tail -n 22 ~/logs/cloudbox_backup.log"
+```
+
+To enable this you will have to perform a `source ~/.bashrc`.
+Edit as required to suite your needs.
