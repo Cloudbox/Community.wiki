@@ -123,7 +123,7 @@ Now you can run `community-list` to see a list of all available tags or you can 
 
 To edit/add; `nano ~/.bash_aliases` followed by Ctrl+X to save and exit.
 
-```
+```shell
 #mkcd
 mkcd ()
 {
