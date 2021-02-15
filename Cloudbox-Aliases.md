@@ -119,7 +119,7 @@ Save and exit nano by pressing Ctrl+X, and then run `source ~/.zshrc` to make th
 
 Now you can run `community-list` to see a list of all available tags or you can run `community radarrx` to install or update RadarrX.
 
-## Other useful commands
+## Other useful aliases
 
 To edit/add; `nano ~/.bash_aliases` followed by Ctrl+X to save and exit.
 
