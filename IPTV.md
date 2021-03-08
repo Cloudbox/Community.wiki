@@ -1,7 +1,7 @@
 Summarizing the steps taken to enable IPTV in Plex via the built in DVR:
 
 ### Any IPTV proxy [Telly, xTeve, etc.]:
-* Subscribe to an IPTV service that provides an m3u playlist for their streams (like Iris, Vaders etc).  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
+* Subscribe to an IPTV service that provides an m3u playlist for their streams.  Specifics as to what telly requires are over at the [telly wiki](https://github.com/tellytv/telly/wiki/Prerequisites%3A-IPTV-Account).
 * You'll probably need to contact your IPTV provider and ask them to enable VPN access so that you can use it on Hetzner, OVH etc. Some IPTV providers will not enable their version of this feature and will not work from a datacenter server.  
 To check if you need to do this, log into your server via SSH and try to retrieve your M3U file: `curl -fLv -o test.m3u <YOUR M3U URL>`. If the transcript that will show up shows an error of some kind rather than downloading an M3U, chances are you need your provider to enable VPN.
 
@@ -59,6 +59,8 @@ There are more settings available in the config file; all will be at their defau
 **Both of the URLs [or paths] need to be specified.**
 
 If you're using a file path, the path needs to be the **inside-the-container** path.  Put your m3u/xml files into `/opt/telly/`, and then in your config file refer to them as `/etc/telly/filename.m3u`.
+
+These URLs or paths need to point **directly** to your M3U file.  Telly won't follow links inside the M3U until it finds a valid M3U.
 
 Defining the filter is beyond the scope of this article.  See the [telly wiki about filtering](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Filtering) for lots of detail and a link to some test scripts you can use to fine-tune your filter.
 
@@ -133,6 +135,8 @@ That command must be run in the `community` directory.
 ### Troubleshooting:
 
 If you can add the telly DVR to Plex, then telly is running.  If you can add it and there are no channels, that is almost certainly a filtering problem.  Typically, telly has read the m3u, then applied the filter which filtered everything OUT.  This can also happen when telly cannot find or read its config file, but that's unlikely in the controlled environment of Cloudbox.  The [telly wiki](https://github.com/tellytv/telly/wiki) has a page that describes how you can know if that is the case.
+
+Another cause of "can add it but there are no channels" is that the M3U telly sees doesn't contain channels, but links to another M3U.
 
 If you cannot add telly to Plex, then telly isn't running; a common cause is a channel list > 420 channels.  Telly 1.1 will quit when your channel list is too big.
 
