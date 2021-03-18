@@ -4,7 +4,8 @@
 
 # Setup
 ## Create User Account
-1. You will be asked to create a user account. Choose an email and password, then click on Create User Account.
+1. Navigate to https://komga.yourdomain.com
+2. You will be asked to create a user account. Choose an email and password, then click on Create User Account.
 ## Storage
 * Komga expects comics to be stored in `/mnt/unionfs/Media/Comics` on your server and `/comics` on the container. 
 * `/mnt` is accessible to the container as well. 
