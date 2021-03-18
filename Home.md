@@ -102,6 +102,7 @@ cd ~/community && sudo ansible-playbook community.yml --list-tags
 | organizrv1       |  | [lsiocommunity/organizr](https://hub.docker.com/r/lsiocommunity/organizr) | one stop shop for your Servers Frontend                      |
 | ouroboros        | [Setup](https://github.com/Cloudbox/Community/wiki/Ouroboros) | [pyouroboros/ouroboros](https://hub.docker.com/r/pyouroboros/ouroboros) | Ouroboros will monitor (all or specified) running docker containers and  update them to the (latest or tagged) available image in the remote  registry |
 | overseerr        |  | [sctx/overseerr](https://hub.docker.com/r/sctx/overseerr) | Plex request management and media discovery tool
+| overseerrx       |  | [sctx/overseerr](https://hub.docker.com/r/sctx/overseerr) | Role to create multiple roles (default is one).
 | plex2            |  | [cloudb0x/plex](https://hub.docker.com/r/cloudb0x/plex)      | Enhanced version of the [plexinc/pms-docker](https://github.com/plexinc/pms-docker) Docker image |
 | pyload           |  | [cobraeti/pyload](https://hub.docker.com/r/cobraeti/pyload)  | Download Manager written in pure Python                      |
 | qbittorrent      | [Setup](https://github.com/Cloudbox/Community/wiki/qBittorrent) | [linuxserver/qbittorrent](https://hub.docker.com/r/linuxserver/qbittorrent) | Torrent client                                               |
