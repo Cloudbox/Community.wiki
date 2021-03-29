@@ -14,17 +14,12 @@ On your development machine [which should probably be a machine running cloudbox
 1. go into that local community dir:
 
      `cd community`
-1. switch to develop branch:
-
-     `git checkout develop`
 1. make sure your local repo is up-to-date:
 
      `git pull`
 1. create your feature branch:
 
      `git checkout -b my-cool-role`
-
-You switch to develop branch before creating your branch because you want it based on develop, not master.
 
 ## Creating a role:
 
@@ -113,12 +108,12 @@ This is standard git stuff, and again, with all respect, if you don't know these
 
 ### Pull Request:
 
-Back at github.com, create a pull request against the "develop" branch of the community repo.
+Back at github.com, create a pull request against the "master" branch of the community repo.
 
 You do this by switching to your feature branch in your repo and clicking "Pull request" at the top where it says something like:
-`This branch is 2 commits ahead of Cloudbox:develop.`
+`This branch is 2 commits ahead of Community:master.`
 
-This is a request for the Cloudbox team to "pull" your changes into their repo.  New roles like this should be created against `develop`, not `master`.
+This is a request for the Cloudbox team to "pull" your changes into their repo.
 
 If there are special instructions or details that your role needs, add them to the pull request comments.  If needed, create a wiki page for the role.
 
@@ -128,4 +123,4 @@ Your pull request will be reviewed eventually, and may generate comments or chan
 
 You can address those change requests by making further commits to your feature branch; they will automatically be added to this pull request.
 
-Eventually, if deemed a good or just reasonable fit, your pull request will be accepted and it will appear in the source community repo.  Some time after that, it may get merged over to the `master` branch.
+Eventually, if deemed a good or just reasonable fit, your pull request will be accepted and it will appear in the source community repo.
