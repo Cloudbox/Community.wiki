@@ -13,6 +13,6 @@ Your cloudplow settings may delete empty directories. If this is the case, you w
 To do this:
 1. `cd /opt/cloudplow`
 2. `nano config.json`
-3. Find rclone_excludes and add `"Documents/consume/**` (Ensure json is formatted correctly. Remember to add comma to line above if extending the list.
+3. Find rclone_excludes and add `"Documents/paperless/consume/**` (Ensure json is formatted correctly. Remember to add comma to line above if extending the list.
 4. Ctrl X, Y to save
 5. `sudo systemctl restart cloudplow`
