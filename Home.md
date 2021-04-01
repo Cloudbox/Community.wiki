@@ -49,6 +49,7 @@ cd ~/community && sudo ansible-playbook community.yml --list-tags
 | comixed         | | [comixed/comixed](https://github.com/comixed/comixed) | An application for managing digital comics.                                     |
 | conreq         | | [roxedus/conreq](https://github.com/Archmonger/Conreq) | Conreq, a Content Requesting platform.                                     |
 | couchpotato      |  | [linuxserver/couchpotato](https://hub.docker.com/r/linuxserver/couchpotato) | Automatic movie NZB and torrent downloader                   |
+| dashmachine    |[Setup](https://github.com/Cloudbox/Community/wiki/Dashmachine)| [rmountjoy/DashMachine](https://github.com/rmountjoy92/DashMachine) | Another web application bookmark dashboard, with fun features.                                   |
 | deemix         | | [bockiii/deemix-docker](https://gitlab.com/Bockiii/deemix-docker) | More about it on the link.                                     |
 | deemixrr         | | [theultimatecoder/deemixrr](https://hub.docker.com/r/theultimatecoder/deemixrr) |  Deemixrr manages your artists and playlists completely automated. You add your favorite artists and playlists, and Deemixrr does the rest for you.                                    |
 | deezloader-remix |  | [bocki/deezloaderrmx](https://hub.docker.com/r/bocki/deezloaderrmx) | Download songs, playlists and albums directly from Deezer's Server |
@@ -116,6 +117,7 @@ Automatically downloads movies via Usenet and BitTorrent. Role to create multipl
 | requestrrx         | | [darkalfx/requestrr](https://hub.docker.com/r/darkalfx/requestrr) | Role to create multiple roles (default is one).                                     |
 | resilio-sync     |  | [resilio/sync](https://hub.docker.com/r/resilio/sync)        | Fast, private file sharing for teams and individuals         |
 | rocketchat       |  | [rocketchat/rocket.chat](https://hub.docker.com/r/rocketchat/rocket.chat) | Ultimate Open Source WebChat Platform                        |
+| searx          | [Setup](https://github.com/Cloudbox/Community/wiki/Searx) | [searx/searx](https://hub.docker.com/r/searx/searx)        | Searx is a privacy-respecting metasearch engine, aggregating the results of other search engines while not storing information about its users  |
 | sickchill        |  | [linuxserver/sickchill](https://hub.docker.com/r/linuxserver/sickchill) | Automatic Video Library Manager and Downloader for TV Shows  |
 | smokeping         | [Setup](https://github.com/Cloudbox/Community/wiki/Smokeping) | [linuxserver/smokeping](https://hub.docker.com/r/linuxserver/smokeping) | Smokeping keeps track of your network latency.                                     |
 | sonarrx          | [Setup](https://github.com/Cloudbox/Community/wiki/SonarrX) | [hotio/sonarr](https://hub.docker.com/r/hotio/sonarr)        | Automatic Video Library Manager and Downloader for TV Shows. Role to create multiple roles (default is one).  |
