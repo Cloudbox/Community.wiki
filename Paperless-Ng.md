@@ -1,4 +1,3 @@
-# DRAFT PAPERLESS ROLE NOT YET ADDED
 # Paperless-Ng
 
 ## User Creation
