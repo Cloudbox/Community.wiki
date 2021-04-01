@@ -80,6 +80,7 @@
 - [Organizr (v1)](Organizr-(v1) "")
 - [ouroboros](Ouroboros "master")
 - [overseerr](Overseerr "master")
+- [paperless-ng](/Cloudbox/Community/wiki/Paperless-Ng)
 - [plex2](Plex2 "master")
 - [Pyload](Pyload "")
 - [qBittorrent](qBittorrent "")
