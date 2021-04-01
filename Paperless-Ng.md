@@ -2,10 +2,9 @@
 # Paperless-Ng
 
 ## User Creation
-By default the paperless-ng tag will attempt to create the default user for you with your cloudbox defaults. If this has not worked, or you notice this in the console:
-![](https://i.ibb.co/hM7rzqn/Screenshot-from-2021-03-31-20-24-18.png)
+**Your Cloudbox username and password are set up in paperless by default. Only do the following if you want additional users**
 
-Run the command: `docker exec -it paperless-ng python manage.py createsuperuser` and follow the prompts.
+To add a user run the command: `docker exec -it paperless-ng python manage.py createsuperuser` and follow the prompts.
 
 ## Ensure the consume directory is not deleted
 
