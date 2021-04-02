@@ -11,6 +11,8 @@ These are the settings for the cron job.
 * `cron_time` can be annually, daily, hourly, monthly, reboot, weekly, yearly
 * `state` can be 'present' or 'absent'. Absent deletes the cron job, for if you'd prefer to run the script manually.
 
+If you changed these settings, re run the tag.
+
 _Note: for more control over the cron time, just edit the entry at `crontab -e`. If you do edit this however, please remove the Ansible header above it and set 'state' to absent in settings.yml to ensure it does not get added on update._
 
 ### Step 2 - Config
