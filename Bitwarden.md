@@ -1,6 +1,6 @@
 ## Bitwarden
 
-This community role installs a [Bitwarden](https://bitwarden.com/) server utilizing the [bitwardenrs/server](https://hub.docker.com/r/bitwardenrs/server) docker image.
+This community role installs a [Bitwarden](https://bitwarden.com/) server utilizing the [vaultwarden/server](https://hub.docker.com/r/vaultwarden/server) docker image.
 
 Run the role as a normal community role.
 
