@@ -14,19 +14,13 @@ This will clone the repo into `/opt/community`, symlink the folder to `~/communi
 
 ## Change / Update branches
 
+Master is the only branch of Community. Community used to have both a Master and Develop branch, but the Develop branch has been removed. Run the below to either install Community for the first time or to update from the previous Develop to the current Master branch. 
+
 ### master branch
 
 ```bash
 cd ~/community; git fetch &> /dev/null; git checkout master &> /dev/null; git reset --hard @{u} &> /dev/null
 ```
-
-### develop branch
-
-
-```bash
-cd ~/community; git fetch &> /dev/null; git checkout develop &> /dev/null; git reset --hard @{u} &> /dev/null
-```
-You can use the Develop branch of Community even if you are using the Master branch of Cloudbox.  The Develop branch will have the latest new additions and edits, but some roles could be untested.
 
 
 ## Installing individual apps, or "tags"
