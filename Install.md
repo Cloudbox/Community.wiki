@@ -14,7 +14,7 @@ This will clone the repo into `/opt/community`, symlink the folder to `~/communi
 
 ## Change / Update branches
 
-Master is the only branch of Community. Community used to have both a Master and Develop branch, but the Develop branch has been removed. Run the below to either install Community for the first time or to update from the previous Develop to the current Master branch. 
+Master is the only branch of Community and is what is installed from the code above. Community used to have both a Master and Develop branch, but the Develop branch has been removed. Run the below to update from the previous Develop to the current Master branch. 
 
 ### master branch
 
