@@ -1,0 +1,1 @@
+https://github.com/Cloudbox/autoscan/blob/master/README.md
