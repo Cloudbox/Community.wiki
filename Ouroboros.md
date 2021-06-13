@@ -13,3 +13,4 @@ The Ouroboros role will import ouroboros.env into /opt/ouroboros for persistent 
 SELF_UPDATE=true
 CLEANUP=true
 ```
+Run the command to install the role again for any changes to ouroboros.env to take effect.
