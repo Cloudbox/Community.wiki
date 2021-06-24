@@ -66,6 +66,7 @@
 - [LazyLibrarian](LazyLibrarian "")
 - [lidarrx](Lidarrx "master")
 - [Logarr](Logarr "")
+- [Mango](Mango "")
 - [Mediabutler](Mediabutler "")
 - [medusa](Medusa "master")
 - [Mellow](Mellow "")
