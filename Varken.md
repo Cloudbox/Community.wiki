@@ -3,8 +3,8 @@
 
 1. Run the cloudbox varken feature to install varken/influxdb/telegraf/grafana:
    ```bash
-   cd ~/cloudbox
-   sudo ansible-playbook cloudbox.yml --tags varken
+   cd ~/community
+   sudo ansible-playbook community.yml --tags varken
    ```
 2. Add your Maxmind API key to varken.ini:
    ```bash
