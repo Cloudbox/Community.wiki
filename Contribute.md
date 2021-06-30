@@ -75,7 +75,7 @@ Don't forget the header:
 Be sure you edit this to reflect your role, name, and image
 
 ```
-appveyor.yml
+[COMMUNITY REPO ROOT]/.github/workflows/ci.yml
 ```
 
 This file drives the automated testing system.  It's a simple file, and again, it should be glaringly obvious what needs to be added for a new role.
