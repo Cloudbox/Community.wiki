@@ -9,12 +9,11 @@ Gather those things first.
 
 ## Initial setup
 
-Set up the data dir and get a copy of the stock config:
+Go to the data dir and make a copy of the stock config:
 
 ```
-mkdir -p /opt/plex-meta-manager/config
 cd /opt/plex-meta-manager/config
-curl -fLvo config.yml https://raw.githubusercontent.com/meisnate12/Plex-Meta-Manager/master/config/config.yml.template
+cp config.yml.template config.yml
 ```
 
 Edit the file:
