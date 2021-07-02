@@ -2,8 +2,8 @@
 
 You need three things minimum:
 1. Plex URL [`http://plex:32400`]
-1. Plex Token [`/opt/scripts/plex/plex_token.sh`]
-1. TMDB API Key [get this at https://www.themoviedb.org/settings/api ]
+1. Plex Token [run `/opt/scripts/plex/plex_token.sh` in a terminal]
+1. TMDB API Key [get this at the [TMDB site](https://www.themoviedb.org/settings/api) ]
 
 Gather those things first.
 
@@ -70,5 +70,11 @@ cd ~/community && sudo ansible-playbook community.yml --tags plex-meta-manager
 ```
 
 It will complete with a note asking you to run a command to check the config.  Do so.  Address any problems.
+
+This is of course the *bare minimum* set up required.  There are lots of options you can set in `config.yml`, all detailed [here](https://github.com/meisnate12/Plex-Meta-Manager/wiki/Configuration-File).
+
+You can define your own collections in local metadata files, which are discussed [here](https://github.com/meisnate12/Plex-Meta-Manager/wiki/Metadata-File).
+
+## What's next
 
 That's it.  Plex-meta-manager will now run at 3:00 each day [or whatever you set in the settings.yml].
