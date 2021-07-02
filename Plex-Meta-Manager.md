@@ -40,9 +40,35 @@ tmdb:
   language: en
 ...
 ```
+At the top of the file, change the library names [Movies, TV Shows, Anime] to match yours if need be:
+```
+libraries:                                      # Library mappings must have a colon (:) placed after them
+    Movies:
+        metadata_path:
+          - file: config/Movies.yml
+          - git: meisnate12/MovieCharts
+          - git: meisnate12/Studios
+          - git: meisnate12/IMDBGenres
+          - git: meisnate12/People
+    TV Shows:
+        metadata_path:
+          - file: config/TV Shows.yml
+          - git: meisnate12/ShowCharts
+          - git: meisnate12/Networks
+    Anime:
+        metadata_path:
+          - file: config/Anime.yml
+          - git: meisnate12/AnimeCharts
+```
+
+If you don't have an Anime library, you can delete that section or just ignore the error.
 
 Save that file and run the tag:
 
 ```
 cd ~/community && sudo ansible-playbook community.yml --tags plex-meta-manager
 ```
+
+It will complete with a note asking you to run a command to check the config.  Do so.  Address any problems.
+
+That's it.  Plex-meta-manager will now run at 3:00 each day [or whatever you set in the settings.yml].
