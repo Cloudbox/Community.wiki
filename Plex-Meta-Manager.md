@@ -8,6 +8,11 @@ You need three things minimum:
 Gather those things first.
 
 ## Initial setup
+Run the tag one time.  It will fail with an error about your config file.
+
+```
+cd ~/community && sudo ansible-playbook community.yml --tags plex-meta-manager
+```
 
 Go to the data dir and make a copy of the stock config:
 
