@@ -1,9 +1,9 @@
 ## Prerequisites
 
-You need three things minimum:
-1. Plex URL [`http://plex:32400`]
-1. Plex Token [run `/opt/scripts/plex/plex_token.sh` in a terminal]
-1. TMDB API Key [get this at the [TMDB site](https://www.themoviedb.org/settings/api) ]
+You need three things at a minimum:
+1. Plex URL [ for cloudbox `http://plex:32400` ]
+1. Plex Token [ run `/opt/scripts/plex/plex_token.sh` in a terminal ]
+1. TMDB API Key [ get this at the [TMDB site](https://www.themoviedb.org/settings/api); it's free ]
 
 Gather those things first.
 
