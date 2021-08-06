@@ -1,5 +1,11 @@
 # Contributing a new role:
 
+Note: If you just want to install a container into the Cloudbox system without creating a role, see [this article](https://github.com/Cloudbox/Cloudbox/wiki/Add-Your-Own-Docker-Container-Into-Cloudbox).
+
+That work will also help you determine what you will need to do in a Community role, so starting there would not be wasted effort.
+
+If you want to create a Community role to allow others to install your role, keep reading.
+
 ## Preparatory work:
 
 Start by making your own fork of the community repo by clicking on the "Fork" button up and to the right.
