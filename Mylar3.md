@@ -1,16 +1,16 @@
-[Mylar](https://github.com/evilhero/mylar) is an automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents. Also provides an OPDS server distribution.
+[Mylar3](https://github.com/mylar3/mylar3) is an automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents. Also provides an OPDS server distribution.
 
 # **Installing**
-To install Mylar, enter the following commands:
+To install Mylar3, enter the following commands:
 
 1. `cd ~/community`
-2. `sudo ansible-playbook community.yml --tags mylar`
+2. `sudo ansible-playbook community.yml --tags mylar3`
 
 # **Configuration**
 
-Access Mylar at https://mylar.yourdomain.com
+Access Mylar3 at https://mylar3.yourdomain.com
 
-It's highly unlikely your mylar install is up to date. Press the Update link on the dialog in the bottom right hand corner. Mylar will update and then restart.
+It's highly unlikely your mylar install is up to date. Press the Update link on the dialog in the bottom right hand corner. Mylar3 will update and then restart.
 
 ## Settings
 ### Web Interface
