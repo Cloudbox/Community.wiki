@@ -136,6 +136,8 @@ If you (or your users) want to have books sent directly to a Kindle from calibre
     * Add your kindle email address and save
     * Your Kindle email address will be something like name_79@kindle.com.  Every Kindle device and mobile app has its own unique address, however, you can send to any of your devices and it will still be available on all of them.  You can find this email address either in the Settings of the device/app, or copy it from the Devices page
 
+Note: Kindle has started sending verification emails on every document sent if your Kindle's email is the one they generated for you.  While you are on your settings page, go ahead and make up a new Kindle email address. 
+
 Enjoy!
 
 ## Advanced Method of Library Storage
