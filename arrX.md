@@ -5,16 +5,17 @@ Read through this entire page, even if you are only installing one of the apps. 
 ## Background
 There are several roles in the community repo which can be used to create an arbitrary number of instances of a given application.  As of this writing, they are:
 
-| Role          | Description                 |
-| ------------- | --------------------------- |
-| bazarrx       | Subtitle downloading        |
-| lidarrx       | Music management            |
-| ombix         | Request management          |
-| radarrx       | Movie management            |
-| readarrx      | Ebook management            |
-| requestrrx    | Discord request bot         |
-| sonarrx       | TV management               |
-| transmissionx | Torrent client              |
+| Role          | Description                         |
+| ------------- | ----------------------------------- |
+| alternatrrx   | Sonarr alternative title management |
+| bazarrx       | Subtitle downloading                |
+| lidarrx       | Music management                    |
+| ombix         | Request management                  |
+| radarrx       | Movie management                    |
+| readarrx      | Ebook management                    |
+| requestrrx    | Discord request bot                 |
+| sonarrx       | TV management                       |
+| transmissionx | Torrent client                      |
 
 They're all named something*X* because they allow creation of *X* number of *something*.
 
