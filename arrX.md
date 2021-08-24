@@ -1,4 +1,4 @@
-# Create multiple (Sonarr / Radarr / Bazarr) containers
+# Create multiple (Sonarr / Radarr / Bazarr / etc.) containers
 
 Read through this entire page, even if you are only installing one of the apps.  The instructions at the bottom of the page assume you have read the material at the top of the page.
 
