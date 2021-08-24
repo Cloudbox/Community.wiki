@@ -8,7 +8,7 @@ Calibre and calibre-web are two different apps.
 
 Calibre and Calibre-web do NOT need to be on the same server. But you do need to have a local copy of the Calibre `metadata.db` and a path to the books for calibre-web to operate (more info below).
 
-> Note: CalibreRDP and Calibre are two different roles found in the Cloudbox Community. CalibreRDP is old, deprecated, and no longer updated. Calibre is the latest version that uses Guacamole as a front-end. If you are using CalibreRDP you should replace it with Calibre.
+> Note: CalibreRDP and Calibre are two different roles found in the Cloudbox Community. CalibreRDP is old, deprecated, and no longer updated. The CalibreRDP role was removed in October 2020, so if it is still available in your setup, update your Community repo as shown below. Calibre is the latest version that uses Guacamole as a front-end. If you are using CalibreRDP you should replace it with Calibre.
 
 # Considerations before Install
 
