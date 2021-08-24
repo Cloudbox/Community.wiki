@@ -34,7 +34,7 @@ git reset --hard @{u}
 Install:
 
 ```shell
-sudo ansible-playbook community.yml --tags calibre
+sudo ansible-playbook community.yml --tags calibre-rdp
 ```
 
 When install completes successfully, go to the app:
