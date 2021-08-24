@@ -22,19 +22,17 @@ Both Calibre and Calibre-web expect to find your library in `/mnt/unionfs/Media/
 
 If you already have an existing Calibre library, you can copy it into `/mnt/local/Media/Books` before the install begins. If you don't do this before install, then Calibre will create a new, empty database for you.
 
-You need to be on the Community develop branch. Run each line separately:
-
 ```shell
 cd ~/community
 git fetch
-git checkout develop
+git checkout master
 git reset --hard @{u}
 ```
 
 Install:
 
 ```shell
-sudo ansible-playbook community.yml --tags calibre-rdp
+sudo ansible-playbook community.yml --tags calibre
 ```
 
 When install completes successfully, go to the app:
