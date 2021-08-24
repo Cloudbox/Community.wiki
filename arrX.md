@@ -5,15 +5,16 @@ Read through this entire page, even if you are only installing one of the apps. 
 ## Background
 There are several roles in the community repo which can be used to create an arbitrary number of instances of a given application.  As of this writing, they are:
 
-| Role          | Branch       | Description                 |
-| ------------- | ------------ | --------------------------- |
-| bazarrx       | Master       | Subtitle downloading        |
-| lidarrx       | Develop      | Music management            |
-| ombix         | Master       | Request management          |
-| radarrx       | Master       | Movie management            |
-| requestrrx    | Develop      | Discord request bot         |
-| sonarrx       | Master       | TV management               |
-| transmissionx | Develop      | Torrent client              |
+| Role          | Description                 |
+| ------------- | --------------------------- |
+| bazarrx       | Subtitle downloading        |
+| lidarrx       | Music management            |
+| ombix         | Request management          |
+| radarrx       | Movie management            |
+| readarrx      | Ebook management            |
+| requestrrx    | Discord request bot         |
+| sonarrx       | TV management               |
+| transmissionx | Torrent client              |
 
 They're all named something*X* because they allow creation of *X* number of *something*.
 
@@ -80,7 +81,7 @@ You probably want to overwrite your existing role with this one; that will ensur
    cd ~/community
    sudo ansible-playbook community.yml --tags sonarrx
    ```
-3. Add the tag to the `[skip]` section in `~/cloudbox/ansible.cfg`:
+3. Add the stock tag to the `[skip]` section in `~/cloudbox/ansible.cfg`:
    ```
    [tags]
    skip = sonarr,whatever,whatever
@@ -102,12 +103,6 @@ The same thing holds for every `arrX` variant discussed here.
 That's all.  Your existing `sonarr` container will not be touched.
 
 Again, the same thing holds for every `arrX` variant discussed here.
-
-## Develop branch versions not discussed here
-
-You'll note that there are only three variants specifically discussed below, and more than 3 variants in the table above.
-
-The variants from above which are on the `develop` branch are not discussed in this article.  However, the keen eye will discern that the three sets of instructions below are identical in every way but role name, so one should be able to extrapolate how those `develop` roles may work.  If not, perhaps skip installing those things for now.
 
 ## Create multiple Sonarr v3 containers
 
