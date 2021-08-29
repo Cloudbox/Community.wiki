@@ -1,4 +1,4 @@
-Proxy server that provides you with a cookie to bypass CloudFlare protection on some indexers.
+Proxy server that provides cookies to bypass CloudFlare protection on some indexers.
 
 https://github.com/FlareSolverr/FlareSolverr
 
