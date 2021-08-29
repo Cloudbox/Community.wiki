@@ -9,8 +9,8 @@ cd ~/community
 sudo ansible-playbook community.yml --tags flaresolverr
 ```
 ## Jackett 
-* Locate the _FlareSolverr API URL_ field and input `http://flaresolverr:8191`.
+* Locate the _FlareSolverr API URL_ field in the main page.
 * Input `http://flaresolverr:8191` and apply the settings.
 ## Prowlarr 
-* Add an Indexer Proxy and select FlareSolverr.
+* In the settings, add an Indexer Proxy and select FlareSolverr.
 * _Host_ should be `http://flaresolverr:8191`.
