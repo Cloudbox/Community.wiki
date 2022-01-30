@@ -3,6 +3,11 @@ From Stupifier - Discord
 https://discordapp.com/channels/381077432285003776/486759605024587776/561901347629301790
 
 
+NOTE: You probably want to use yt-dlp instead of youtube-dl these days.
+https://github.com/yt-dlp/yt-dlp
+
+You'll want to adjust paths and URLs below as required.  Perhaps this will get updated at some point.
+
 ***
 
 The gist of the process is:
