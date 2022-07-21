@@ -15,14 +15,23 @@ Type one line at a time.
 Plex no longer supports using the stock SQLite binary to edit its database.  They have a version embedded in the Plex Media Server binary that you should use instead.
 
 ```
+sqplex="/opt/plexsql/Plex Media Server"
+plexdbpath="/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases"
+
 docker stop plex
+docker cp plex:/usr/lib/plexmediaserver/ /opt/plexsql
+
 cd "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases"
-sqlite3 com.plexapp.plugins.library.db
-PRAGMA default_cache_size = 6000000;
-PRAGMA default_cache_size; 
-.exit
+cp com.plexapp.plugins.library.db com.plexapp.plugins.library.db.original
+
+"${sqplex}" --sqlite com.plexapp.plugins.library.db "pragma page_size=32768; vacuum;"
+"${sqplex}" --sqlite com.plexapp.plugins.library.db "pragma default_cache_size = 20000000; vacuum;"
 
 docker start plex
+```
+You can delete that backup after deciding that the edit didn't break anything:
+```
+rm -f "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db.original"
 ```
 ## Emby
 ```
