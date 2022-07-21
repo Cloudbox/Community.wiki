@@ -12,6 +12,8 @@ The `PRAGMA default_cache_size` default is `2000`.
 
 Type one line at a time.
 
+Plex no longer supports using the stock SQLite binary to edit its database.  They have a version embedded in the Plex Media Server binary that you should use instead.
+
 ```
 docker stop plex
 cd "/opt/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases"
