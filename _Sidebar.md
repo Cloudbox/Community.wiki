@@ -63,6 +63,7 @@
 - [KCPTUN](KCPTUN "")
 - [Kitana](Kitana "")
 - [komga](Komga "master")
+- [Krusader](Krusader "")
 - [LazyLibrarian](LazyLibrarian "")
 - [lidarrx](Lidarrx "master")
 - [Logarr](Logarr "")
